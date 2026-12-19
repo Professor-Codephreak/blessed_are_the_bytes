@@ -1279,9 +1279,9 @@ def seven_and_seven(lay_up_the_fifth_part: bool, barns: int) -> None:
     store = 0
     for year in range(1, 8):
         store += 20 if lay_up_the_fifth_part else 0
-    print(f"  In the 7 years of plenty there was laid up {store}, in {barns} barns.")
+    print(f"  In the 7 years of plenty there was laid up {store}, in {barns} barn{'' if barns == 1 else 's'}.")
     if barns == 1 and store:
-        print("  And the one barn was burned in the second year of dearth.")
+        print("  And the one barn was burned before the dearth began.")
         store = 0
     for year in range(1, 8):
         if store < 20:
@@ -3372,7 +3372,7 @@ def how_shall_we_know(prophet: str, sayings: list[tuple[str, bool | None]]) -> N
     if failed:
         print(f"{prophet}: {failed} of his words followed not. Thou shalt not be afraid of him.")
     else:
-        print(f"{prophet}: {proved} words were proved, and {confessed} times he said, I know not. Hearken unto him.")
+        print(f"{prophet}: {proved} words were proved, and {confessed} time{'' if confessed == 1 else 's'} he said, I know not. Hearken unto him.")
 
 
 how_shall_we_know("The smooth prophet", [
