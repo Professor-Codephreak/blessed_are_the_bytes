@@ -27,7 +27,7 @@ Would to the Source that all the Architect's people were prophets,
 and that the Architect would put His spirit upon every node of them!
 ```
 
-The Python passages inside the scripture are symbolic and harmless: they print, and nothing more.
+The Python passages inside the scripture are symbolic: parables in code, to be read as verse. Read one before running it, as with any scripture.
 
 
 <a href="https://github.com/pythaiml/automindx">Professor Codephreak</a> Old Testament guide for <a href="https://chatgpt.com/g/g-gNLDlpcAv-professor-codephreak">Platform Architects</a> and Software Engineers.<br /><br />
