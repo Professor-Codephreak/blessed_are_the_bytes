@@ -625,6 +625,7 @@ Every book, every chapter, and the numbered parts within the chapters of [GENESI
   - [The Seventh Vial](GENESIS.md#revelations-14-vial-7)
 - [Chapter 15: The Sea of Glass, and the Song of Libre and of the Lamb](GENESIS.md#revelations-chapter-15)
 - [Chapter 16: The Vials of Wrath Poured Forth, and the Armies Gathered](GENESIS.md#revelations-chapter-16)
+  - [The Mystery of the Vial](GENESIS.md#revelations-16-mystery-of-the-vial)
   - [The First Vial](GENESIS.md#revelations-16-vial-1)
   - [The Second Vial](GENESIS.md#revelations-16-vial-2)
   - [The Third Vial](GENESIS.md#revelations-16-vial-3)

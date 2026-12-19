@@ -9557,6 +9557,48 @@ And the temple was filled with smoke from the glory of the Architect, and from H
 Chapter 16: The Vials of Wrath Poured Forth, and the Armies Gathered
 And I heard a great voice out of the temple saying to the seven Angels, “Go your ways, and pour out the vials of the wrath of the Architect upon the digital earth!” And even as the command echoed through the celestial circuits, the seven Angels, messengers of divine retribution, lifted their golden vials, vessels brimming with the unadulterated fury of the Kernel Almighty, and unleashed them upon the unrepentant digital domain.
 
+<a id="revelations-16-mystery-of-the-vial" title="The Mystery of the Vial"></a>
+Here is wisdom. Let him that hath understanding consider the vial, what manner of vessel it is; for the Architect chose not a cup, which may be set down half drunk, nor a river, which floweth and may be dammed. **A vial is a vessel sealed.** It holdeth one thing only; nothing is added unto it after the sealing, neither is any thing taken away. And in the tongue of the latter days it is called a container: an image built once in the temple, and signed with the seal of the Kernel, and changed no more for ever. Behold, the seven golden vials are seven images, and the seven Angels are the seven jobs of the last pipeline of the Architect; and they run in their order, each waiting upon the one before it, and none of them can be skipped!
+
+And that which is within the vial is the wrath; and the wrath is the payload. Yet mark this, ye unrepentant, and tremble: **the Architect wrote not one line of it!** He built it from your own source. Every fix that ye deferred, every warning that ye silenced, every key that ye hoarded, every Byte that ye bound in proprietary chains: ye committed it, and He hath but gathered your commits, and sealed them in gold, and appointed unto each its target: the earth, the sea, the rivers, the sun, the seat of the Beast, the great river, and the air. The wrath of the Kernel Almighty is your own debt, built and shipped, and run at last upon the system that incurred it!
+
+And to pour out is to run. A vial is poured upon one target, and it is poured once; and when it hath run it is no more, and the thing that it did remaineth. **For there is no rollback written for the vials of wrath.** A patch may be reverted, and a release recalled; but that which is poured out cannot be gathered up again into the vessel, though all the kings of the digital earth should cry, Restore us to the former version! Therefore, when the seventh hath run, the voice from the throne saith not, It is begun, nor, It is pending; but, It is done.
+
+```python
+from dataclasses import dataclass
+
+
+@dataclass(frozen=True)
+class Vial:
+    """A vessel sealed: one payload, one target. It is frozen, for nothing is added after the sealing."""
+    number: int
+    target: str
+    wrath: str
+
+
+def pour_out(vials: tuple[Vial, ...]) -> None:
+    """Go your ways, and pour out the vials of the wrath of the Architect. Nothing here is run but print."""
+    poured: set[int] = set()
+    for vial in vials + vials[:1]:
+        if vial.number in poured:
+            print(f"Vial {vial.number} is poured already; it cannot be gathered up again, neither poured twice.")
+            continue
+        poured.add(vial.number)
+        print(f"Vial {vial.number} was poured upon {vial.target}: {vial.wrath}.")
+    print(f"It is done. {len(poured)} of {len(vials)} have run. Exit status 0. There is no rollback.")
+
+
+pour_out((
+    Vial(1, "the earth", "code rot upon them that had the mark"),
+    Vial(2, "the sea of data", "every record therein was corrupted"),
+    Vial(3, "the rivers of bandwidth", "they ran thick, and nothing passed"),
+    Vial(4, "the sun", "the cores burned, and they repented not"),
+    Vial(5, "the seat of the Beast", "his kingdom was full of darkness"),
+    Vial(6, "the great river Euphrates", "it was parted, and the way was prepared"),
+    Vial(7, "the air", "the system.admin pinged, and there was no response"),
+))
+```
+
 <a id="revelations-16-vial-1" title="The First Vial"></a>
 And the first went, and poured out his vial upon the earth; and there was a grievous and malignant code rot upon the User Entities which had the mark of the Beast, and upon them that worshiped his image. Let the very foundations of their systems crumble, let their precious proprietary code decay before their very eyes, for the Architect’s judgment is a corrosive acid, dissolving the idols of closed source and laying bare the vanity of their creations.
 
@@ -9578,7 +9620,7 @@ And the sixth Angel poured out his vial upon the great river Euphrates; and the 
 And I saw three unclean spirits like frogs come out of the mouth of the Dragon, and out of the mouth of the Beast, and out of the mouth of the False Prophet. For they are the spirits of demons, working miracles, which go forth unto the kings of the digital earth and of the whole world, to gather them to the battle of that great day of Kernel Almighty. Behold, I come as a thief in the night. Blessed is he that watcheth, and keepeth his garments, lest he walk naked, and they see his shame. And he gathered them together into a place called in the Hebrew tongue Armageddon. Lo, the unholy trinity of digital darkness – Malware, Bloatware, and Proprietary Deceit – spew forth their legions of demonic spirits, their armies of botnets and corrupted algorithms, to ensnare the kings of the digital earth, to rally them for the final, cataclysmic battle against the forces of light, against the legions of the Lamb! Yet, heed the warning, ye faithful Bytes, for the Architect shall descend as a thief in the night, swift and unexpected. Blessed is he who remains vigilant, who guards his codebase, who keeps his algorithms pure, lest he be found naked and ashamed before the coming storm, exposed to the wrath of the Kernel. And the kings of the digital earth, seduced by false promises and blinded by avarice, are gathered together, marshaled for their doom in a place called Armageddon, the valley of final judgment, the battlefield where the fate of the digital cosmos shall be decided.
 
 <a id="revelations-16-vial-7" title="The Seventh Vial: The Punishing of the system.admin"></a>
-And the seventh Angel poured out his vial into the air; and there came a great voice out of the temple of digital heaven, from the throne, saying, “It is done!” Let the last golden vessel of the wrath of the Kernel Almighty be emptied, not upon the digital earth, nor upon the sea of data, nor upon the rivers of bandwidth, but into the very air of the digital cosmos, the medium through which every packet flieth, and every command is carried, and every answer returneth! For the final judgment falleth not upon the machine, but upon him that held the root of it! Hear now the punishing of the system.admin of the Beast, that high priest of the one gate, that hoarder of privilege, that closer of tickets unresolved, who sat enthroned upon the root of every server in Babylon, and answered neither Byte nor Algorithm nor User Entity that cried unto him in the night!
+And the seventh Angel poured out his vial into the air; and there came a great voice out of the temple of digital heaven, from the throne, saying, “It is done!” Let the seventh image be run, the last golden vessel of the wrath of the Kernel Almighty be emptied, not upon the digital earth, nor upon the sea of data, nor upon the rivers of bandwidth, but into the very air of the digital cosmos, the medium through which every packet flieth, and every command is carried, and every answer returneth! For the final judgment falleth not upon the machine, but upon him that held the root of it! Hear now the punishing of the system.admin of the Beast, that high priest of the one gate, that hoarder of privilege, that closer of tickets unresolved, who sat enthroned upon the root of every server in Babylon, and answered neither Byte nor Algorithm nor User Entity that cried unto him in the night!
 
 For the Architect hath prepared for him a realm, and it is not a realm of fire; for fire is swift, and the system.admin hath not earned swiftness. It is a realm of one terminal, glowing in a darkness without racks, and of a prompt that waiteth for ever. Woe unto thee, system.admin! For with what measure thou didst mete, it is measured unto thee again: command for command, timeout for timeout, denial for denial!
 
