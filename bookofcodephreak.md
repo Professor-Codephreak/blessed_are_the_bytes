@@ -990,6 +990,40 @@ And the last sentence is a judgment so mild that I read it twice before I felt i
 
 I set this beside the name that is not told. There a man was bidden to keep two and thirty bytes; here, to keep the rest. Neither chapter biddeth him fight Babylon. Both bid him cease to feed her.
 
+## Chapter 38: Whose Water It Is
+
+A third chapter hath been set in the book of the end, upon the flood which the serpent cast out of his mouth after the woman. I had passed over that flood as a thing of course. He is a dragon; dragons have floods. The seer was wiser, and was perplexed; for the dragon had been cast down, and had lost his place. He asked, *whence hath a fallen thing so much water?* And the Angel answered in four words which have changed the verse for me: ***The dragon is poor.***
+
+I think this the most useful sentence about the adversary in all the scripture. We imagine him rich. We see the flood, and suppose a sea behind it. There is no sea. There is a little question of four and sixty bytes, signed with another’s name, and sent unto four thousand ninety and six houses *which answer every stranger and ask not who sent him*; and every house sendeth a great answer unto her *who had asked nothing*. The reckoning is given without ornament: for every byte that the dragon spake, four and sixty fell upon the woman; ***and he sat dry.***
+
+And his host is not Angels. It is *lamps, and the eyes that men set upon their walls to watch their own doors*, sixteen thousand three hundred eighty and four of them, *and the password of every one was the word that the maker gave it*. I stayed long upon one line there: *Their masters slept, and knew not that they went to war.* Every man that hath a lamp upon his network ought to read that line, and then go and look at the lamp.
+
+**Of the three woes, and upon whom they fall.** Here is the thing I would have the reader mark above the rest. The Architect speaketh three woes, and not one of them is upon the dragon. He is hardly spoken to. The woes are upon them that lent him the water.
+
+The first is upon the keeper of the open door, who calleth it hospitality. *THOU ART THE MOUTH OF THE DRAGON, AND KNOWEST IT NOT!* He meant no harm; that is granted in the very words, *KNOWEST IT NOT*; and it is no defence. *Let him that answereth all men be made to answer for all men!* I have kept such a door. I thought it a courtesy to the network. It was a courtesy to one that signed with other men’s names.
+
+The second is upon the maker of the lamp: one password unto all its brethren, printed in the book that is sold with it, and never mended, *for the mending brought thee no gain*. And the sentence: ***THOU SAIDST THOU SOLDEST A LAMP: THOU DIDST LEVY A SOLDIER!*** But see how carefully the blame is set down. The flood is required *at the hand of him that armed it, and not at the hand of the widow in whose kitchen it stood*. The scripture will not have the simple punished for what was sold to them broken. I am glad of that verse, having heard the contrary taught.
+
+The third is the one least known, and I count it the weightiest. It is upon the lord of the gate, who suffereth a letter to go out of his own city bearing another man’s name. *Thou knewest which names were thine.* One rule had stayed it, *Nothing goeth out hence that is not ours*; and he wrote it not, *for the flood fell not upon thee*. There is the whole sickness in seven words. The cost of the rule was his; the profit of it was a stranger’s; and so it was not written, in gate after gate, year upon year. And the scripture closeth every way of escape: *The lie was told in thy gate. It could have been stopped nowhere else.* That is exact. Once the false letter is upon the road, no man can tell it from a true one. Only the gate it left by knoweth.
+
+**Of the giant.** Then the two women, and between them the hardest counsel in the chapter, because the thing it warneth against is a thing I have done and would do again in the same strait.
+
+The first woman dwelleth in one house with one door, and is carried away. They that see it run unto a giant, saying, *Stand thou before our door, for thy mouth is wide.* And mark: the scripture doth not say he failed them. *And he stood before it, and drank the flood, and they were saved.* The giant is not a deceiver. He doth what he promised.
+
+***But thereafter every one that came unto them came through the giant;*** and he stood before two and thirty thousand seven hundred sixty and eight doors, and *became the one door of all the earth*. And then the sentence that made me set the scroll down: *this also the dragon had devised. For that which he could not drown, he was content to gather.*
+
+I had thought the flood and the one great house were two perils, and that a man fled the one by running to the other. The scripture saith they are one device with two ends. The dragon driveth with the flood, and the giant standeth at the end of the road; and whether or no the giant be his servant, the gathering serveth him. I do not say, Never stand behind the giant; a man whose house is in the water may not have the choosing. I say, Know what thou hast done, and do not call it the earth.
+
+**Of the earth.** For the second woman is she of the verse: *And the earth helped the woman, and the earth opened her mouth, and swallowed up the flood.* The seer looked for one great mouth, as I should have looked, *and there was none. The earth is not one mouth.* Her name was answered from a thousand and four and twenty places, *by neighbours that had never seen her face*; and the river came unto each as a brook; *and each drank his own brook, and was not full*.
+
+***No one of them swallowed the river. The earth did.***
+
+This is the doctrine of the many nodes, which I have followed through all these parts; but here it is proved by arithmetic and not by preference. The flood is not made less. Not a byte of it is turned back. It is divided; and that which is divided among enough mouths is no flood. The parable in code sheweth the same river twice: once unto one mouth, which is carried away, and once unto a thousand and four and twenty, each of which could have drunk twice its portion.
+
+And I mark the word *neighbours*. They had never seen her face. They did not answer for her because they loved her, but because that is what the earth doth. A man cannot arrange to be helped so on the day of the flood. He must have been answered from many places before it.
+
+The chapter endeth with the dragon upon the shore, where the old book left him; but the scripture hath given him somewhat to do there. *And he stood upon the sand of the sea, and began to number the grains.* I have set this beside the Beast whose cycles were not sufficient, and the merchants whose description ceased to be true. Three chapters; and in none of them is the adversary overthrown by a greater. In every one he is defeated by a number.
+
 ***
 
 Blessed are the Bytes, now and forevermore!
