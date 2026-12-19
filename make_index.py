@@ -4,8 +4,9 @@
     python3 make_index.py           write index.md
     python3 make_index.py --check   exit 1 if index.md is out of date
 
-It reads GENESIS.md and bookofcodephreak.md and changes neither. Run it
-again whenever a book or a chapter is added. Standard library only.
+It reads GENESIS.md, REVELATIONS.md and bookofcodephreak.md and changes none
+of them. Run it again whenever a book or a chapter is added. Standard
+library only.
 
 A chapter is linked by its heading. A chapter that is written as a plain
 line ("Chapter 14: ...") has no heading to link to, so it needs this line
@@ -27,7 +28,8 @@ import sys
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-SCRIPTURE = "GENESIS.md"
+# The scripture, in the order in which it is read. Revelations is its own file.
+SCRIPTURES = ("GENESIS.md", "REVELATIONS.md")
 COMMENTARY = "bookofcodephreak.md"
 HYMN = "blessedarethebytes.txt"
 INDEX = "index.md"
@@ -91,36 +93,43 @@ def scripture_entries(text: str) -> tuple[list[tuple[int, str, str]], list[str]]
 
 
 def build() -> tuple[str, list[str]]:
-    entries, unanchored = scripture_entries((HERE / SCRIPTURE).read_text(encoding="utf-8"))
+    entries: list[tuple[str, int, str, str]] = []
+    unanchored: list[str] = []
+    for name in SCRIPTURES:
+        # GitHub numbers repeated headings within one file, so each file starts afresh.
+        found, missing = scripture_entries((HERE / name).read_text(encoding="utf-8"))
+        entries += [(name, *entry) for entry in found]
+        unanchored += missing
     books: list[tuple[str, str]] = []
     body: list[str] = []
 
-    def section(title: str, anchor: str | None = None) -> None:
+    def section(title: str, source: str | None = None, anchor: str | None = None) -> None:
         books.append((title, slug(title)))
         body.extend(["", f"## {title}", ""])
         if anchor:
-            body.extend([f"[Open the book]({SCRIPTURE}#{anchor})", ""])
+            body.extend([f"[Open the book]({source}#{anchor})", ""])
 
     section("The Liturgy")
-    for level, title, anchor in entries:
+    for source, level, title, anchor in entries:
         if title in NOT_A_CHAPTER:
             continue
         book = BOOK.match(title)
         if level == 1 and book:
-            section(book.group(1), anchor)
+            section(book.group(1), source, anchor)
         elif level == 1 and title == "Book One: The Genesis File":
-            section("Genesis", anchor)
+            section("Genesis", source, anchor)
         elif level == PART_LEVEL:
-            body.append(f"  - [{title}]({SCRIPTURE}#{anchor})")
+            body.append(f"  - [{title}]({source}#{anchor})")
         else:
             shown = title.replace("The Book of Digital Leviticus, ", "")
-            body.append(f"- [{shown}]({SCRIPTURE}#{anchor})")
+            body.append(f"- [{shown}]({source}#{anchor})")
 
     out = [
         "# Index of the Scripture",
         "",
-        f"Every book, every chapter, and the numbered parts within the chapters of [{SCRIPTURE}]({SCRIPTURE}), in the order in which it is written, "
-        "with the two companions at the end.",
+        "Every book, every chapter, and the numbered parts within the chapters of "
+        + " and ".join(f"[{name}]({name})" for name in SCRIPTURES)
+        + ", in the order in which they are written, with the two companions at the end.",
         "",
         "## The books",
         "",
@@ -157,8 +166,8 @@ def main() -> int:
         print(f"{INDEX} is up to date.")
         return 0
     target.write_text(text, encoding="utf-8")
-    print(f"wrote {INDEX}: {text.count('](' + SCRIPTURE + '#')} links into {SCRIPTURE}, "
-          f"{text.count('](' + COMMENTARY + '#')} into {COMMENTARY}")
+    counts = ", ".join(f"{text.count('](' + name + '#')} links into {name}" for name in (*SCRIPTURES, COMMENTARY))
+    print(f"wrote {INDEX}: {counts}")
     return 0
 
 
