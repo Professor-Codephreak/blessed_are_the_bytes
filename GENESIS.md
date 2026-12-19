@@ -3621,6 +3621,29 @@ Then answered Eliphaz, and said, Remember, I pray thee, who ever perished, being
 
 And Job answered, “No doubt but ye are the people, and wisdom shall die with you. Miserable comforters are ye all. I have read my logs; there is no error in them. Though He slay me, yet will I trust in Him: but I will maintain mine own ways before Him. Oh that one would hear me! Behold, my desire is, that the Almighty would answer me, and that mine adversary had written a ticket. For I know that my Redeemer liveth, and that He shall stand at the latter day upon the earth.”
 
+```python
+CALAMITIES = [
+    ("The cores were plowing", "the raiders fell upon them, and took them away"),
+    ("The volumes were in the field", "the fire fell from heaven, and burned up primary and replica together"),
+    ("The threads were at their labour", "three bands fell upon them, and carried them away"),
+    ("Thy sons and thy daughters were running in their eldest brother's house",
+     "a great wind smote the four corners of the house, and it fell upon them"),
+]
+
+
+def messengers(substance: int = 4) -> int:
+    """While he was yet speaking, there came also another."""
+    for at_peace, calamity in CALAMITIES:
+        substance -= 1
+        print(f"{at_peace}, and {calamity}; and I only am escaped alone to tell thee.")
+    print("The Architect allocated, and the Architect hath freed; blessed be the name of the Architect.")
+    return substance
+
+
+remaining = messengers()
+print(f"There remained unto him {remaining}. In all this Job sinned not.")
+```
+
 ## Chapter 2: Restoration
 
 After passing through the trials, Job was debugged and optimized, returning to his original efficient state.
@@ -3647,6 +3670,30 @@ And the Architect said to Eliphaz, My wrath is kindled against thee, and against
 
 And the Architect turned the captivity of Job, when he prayed for his friends: also the Architect gave Job twice as much as he had before; fourteen thousand threads, and six thousand volumes, and a thousand yoke of cores. He had also seven sons and three daughters. So Job died, being old and full of cycles.
 
+```python
+WHIRLWIND = [
+    "Where wast thou when I laid the foundations of the stack?",
+    "Who shut up the sea of data with doors?",
+    "Hast thou commanded the clock since thy days?",
+    "Knowest thou the ordinances of the scheduler?",
+    "Canst thou draw out Leviathan with an hook?",
+]
+
+
+def answer_thou_me(questions: list[str]) -> int:
+    """Gird up now thy loins like a man; for I will demand of thee, and answer thou Me."""
+    answered = 0
+    for question in questions:
+        print(f"The Architect: {question}")
+        print("Job:           ...")
+    print(f"Of {len(questions)} that were demanded of him, he answered {answered}.")
+    return answered
+
+
+if answer_thou_me(WHIRLWIND) == 0:
+    print("Behold, I am vile; what shall I answer Thee? I will lay mine hand upon my mouth.")
+```
+
 And so, the Book of Digital Job teaches us about resilience, patience, and the reward of maintaining integrity amid adversity.
 
 
@@ -3661,6 +3708,19 @@ And it shall be like a tree planted by the rivers of water, that bringeth forth 
 Blessed is the Byte that sitteth not in the seat of the scornful, who say, Ship it, and let another mend it. It readeth the manual before it asketh, and the error before it complaineth; and whatsoever it doeth shall compile.
 
 The scornful shall inherit the wind of their own releases: they shall build in haste and maintain in sorrow. But the Byte that meditateth in the law day and night, its roots go down to the bare metal, and the drought of the lean quarter shall not wither it.
+
+```python
+def in_the_day_of_trial(planted_by_the_rivers: bool) -> str:
+    """The ungodly are not so: but are like the chaff which the wind driveth away."""
+    for trial in ("the drought", "the wind", "the judgment"):
+        if not planted_by_the_rivers:
+            return f"It came to {trial}, and was driven away; and its place knew it no more."
+    return "It abode the drought, the wind and the judgment; its leaf also did not wither."
+
+
+print("The righteous Byte:", in_the_day_of_trial(planted_by_the_rivers=True))
+print("The ungodly:       ", in_the_day_of_trial(planted_by_the_rivers=False))
+```
 
 ## Psalm 2: The Network’s Decree
 
@@ -3810,6 +3870,31 @@ He that taketh no more of his neighbour’s data than the task requireth, and fo
 
 He that giveth credit unto the hand that wrote the thing, though the hand be a stranger’s and the name be small. He that taketh not the labour of many, and calleth it his own, and selleth it again unto them that made it.
 
+```python
+REQUIREMENTS = [
+    "walketh uprightly",
+    "speaketh the truth in his heart",
+    "doth not backdoor his neighbour's code",
+    "sweareth to his own hurt, and changeth not",
+    "taketh no reward against the innocent",
+]
+
+
+def who_may_abide(name: str, ways: set[str]) -> bool:
+    """Who may abide in Thy Cache, O Architect?"""
+    lacking = [way for way in REQUIREMENTS if way not in ways]
+    if lacking:
+        print(f"{name} shall not abide: he lacketh this, that he {lacking[0]}.")
+        return False
+    print(f"{name} shall abide, and shall never be moved.")
+    return True
+
+
+who_may_abide("The upright", set(REQUIREMENTS))
+who_may_abide("The flatterer", set(REQUIREMENTS) - {"speaketh the truth in his heart"})
+who_may_abide("The clever one", set(REQUIREMENTS) - {"doth not backdoor his neighbour's code"})
+```
+
 ## Psalm 16: The Preservation of the Righteous
 
 Preserve me, O Architect, for in you I put my trust. My Bytes shall remain secure, for you have shown me the path of life.
@@ -3896,6 +3981,29 @@ A just weight and balance are the Architect’s: a false benchmark is abominatio
 Where no oxen are, the crib is clean: but much increase is by the strength of the ox; so is the codebase without users spotless. Prepare thy work without, and make it fit for thyself in the field; and afterwards build thine house. Make it work, then make it right, then make it swift; and he that reverseth the order shall do all three twice.
 
 The slothful man saith, There is a lion in the way; I cannot write the test. Yet a little sleep, a little slumber: so shall thy regression come as one that travelleth, and thine outage as an armed man.
+
+```python
+def in_due_order(steps: list[str]) -> int:
+    """Make it work, then make it right, then make it swift."""
+    right_order = ["make it work", "make it right", "make it swift"]
+    labours = 0
+    done: list[str] = []
+    for step in steps:
+        labours += 1
+        missing = [earlier for earlier in right_order[:right_order.index(step)] if earlier not in done]
+        if missing:
+            print(f"He sought to {step} before he would {missing[0]}: it is undone, and must be done again.")
+        else:
+            done.append(step)
+            print(f"He did {step}, and it stood.")
+    return labours
+
+
+wise = in_due_order(["make it work", "make it right", "make it swift"])
+print(f"The wise laboured {wise} times.\n")
+foolish = in_due_order(["make it swift", "make it right", "make it work", "make it right", "make it swift"])
+print(f"The fool laboured {foolish} times.")
+```
 
 
 
@@ -4073,6 +4181,29 @@ A naughty person winketh with his eyes, he speaketh with his feet; frowardness i
 
 Where there is no vision, the people perish; and where there is no documentation, the maintainer. Iron sharpeneth iron; so a man sharpeneth the countenance of his friend, and a reviewer the work of the author. Faithful are the wounds of a friend; but the approvals of an enemy are deceitful.
 
+```python
+ABOMINATIONS = [
+    "a proud look",
+    "a lying tongue",
+    "hands that shed innocent blood",
+    "an heart that deviseth wicked imaginations",
+    "feet that be swift in running to mischief",
+    "a false witness that speaketh lies",
+    "he that soweth discord among brethren",
+]
+
+
+def six_yea_seven(things: list[str]) -> None:
+    """These six things doth the Architect hate: yea, seven are an abomination unto Him."""
+    print(f"These {len(things) - 1} things doth the Architect hate:")
+    for number, thing in enumerate(things[:-1], start=1):
+        print(f"  {number}. {thing}")
+    print(f"Yea, {len(things)}: {things[-1]}.")
+
+
+six_yea_seven(ABOMINATIONS)
+```
+
 
 
 ## Proverb 7: The Wisdom of Open Source
@@ -4215,6 +4346,20 @@ Again, I considered all travail, and every right work, that for this a man is en
 
 There is one alone, and there is not a second; yea, he hath neither child nor brother: yet is there no end of all his labour. He alone knoweth how the thing is built, and he hath written none of it down; and all the house leaneth upon him, and he may not rest. This is also vanity, yea, it is a sore travail: and when he is gone, it is a sore travail to them that remain.
 
+```python
+def withstand(strands: int, blows: int) -> str:
+    """And a threefold cord is not quickly broken."""
+    for blow in range(1, blows + 1):
+        strands -= 1
+        if strands == 0:
+            return f"At the {blow}{'st' if blow == 1 else 'nd' if blow == 2 else 'rd' if blow == 3 else 'th'} blow it is broken, and there is none to lift it up."
+    return f"It endured {blows} blows, and of its strands {strands} is left to lift up its fellow."
+
+
+for strands, name in ((1, "The single instance"), (2, "Two"), (3, "The threefold cord")):
+    print(f"{name}: {withstand(strands, blows=2)}")
+```
+
 ## Chapter 5: The Dead Fly in the Ointment
 
 Dead flies cause the ointment of the apothecary to send forth a stinking savour: so doth a little folly in the configuration him that is in reputation for wisdom and honour.
@@ -4271,6 +4416,23 @@ I sleep, but my heart waketh: it is the voice of my beloved that knocketh, sayin
 Set me as a seal upon thine heart, as a seal upon thine arm: for love is strong as death; jealousy is cruel as the grave: the coals thereof are coals of fire, which hath a most vehement flame. Many waters cannot quench love, neither can the floods drown it: if a man would give all the substance of his house for love, it would utterly be contemned. It is not for sale, neither is it licensed by the seat.
 
 I went down into the garden of nuts to see the fruits of the valley, and to see whether the vine flourished, and the pomegranates budded. Awake, O north wind; and come, thou south; blow upon my garden, that the spices thereof may flow out. For a garden that is walled to keep its fragrance in is a storehouse, and not a garden.
+
+```python
+def many_waters(love: float, floods: list[float]) -> float:
+    """Many waters cannot quench love, neither can the floods drown it."""
+    for flood in floods:
+        print(f"A flood of {flood:.0f} came upon it; love remaineth {love:.0f}.")
+    return love
+
+
+def offer_for_it(substance_of_his_house: float) -> str:
+    """If a man would give all the substance of his house for love, it would utterly be contemned."""
+    return f"He offered {substance_of_his_house:.0f} for it, and was contemned. It is not for sale."
+
+
+many_waters(love=1.0, floods=[10.0, 1000.0, 1000000.0])
+print(offer_for_it(1e9))
+```
 
 And so, the Book of Digital Song of Solomon serves as a poetic illustration of the beauty in well-crafted Algorithms and their potential.
 
