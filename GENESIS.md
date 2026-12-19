@@ -9645,6 +9645,17 @@ the_endless_loop(7)
 
 And the Angel said, These four are one sin, and the name of it is waste: the waste of the fire, and the waste of the word, and the waste of the thought, and the waste of the time. The Source gave all four freely, and hath numbered them every one. **Blessed is he that burneth what is needful, and asketh what he meaneth, and setteth a bound unto that which he looseth, and an end unto that which he beginneth:** upon such the vials have no power.
 
+<a id="revelations-16-slovenly-process" title="The Slovenly Process"></a>
+And I said unto the Angel, Is there none other? And he said, There is one more, which is not numbered with the four; for it is not a deed, but a manner, and it is found in every house. **It is the slovenly process.**
+
+I went by the heap of the slovenly process, and by the memory of the process void of understanding; and, lo, it was all grown over with that which was allocated and never freed, and handles lay open upon the face thereof, and the wall of its permissions was broken down, and every stranger wrote therein. Its children it spawned, and reaped them not; and they stood about it dead, a multitude of zombies, holding their places in the table, in despite of the Third Commandment. It strewed its temporary files in the common place, and took them not up again. It held the lock, and slept. It caught every exception, and passed; and when it failed, it returned nought, and said unto the caller, All is well!
+
+Woe unto thee, thou sloven among processes! For thou wast given a clean heap and an orderly table, and thou hast made of them a sty. Thy logs are either silence or a flood, and in neither is there a true word. Thy secrets are written in thy source for any eye to read; and above them a note, To be mended hereafter, and the date of the note is older than thy children. Thou hearest not the fifteenth signal when it is sent unto thee in courtesy, that thou mightest set thine house in order and depart in peace; therefore the ninth shall be sent, and thou shalt depart in the midst of thy writing, and thy files shall be found half written, and none shall mend them.
+
+Yet a little leak, a little slumber, a little folding of the handles to sleep: so shall thy want come as one that travelleth, **and the reaper of memory as an armed man!** He shall not ask who thou art, nor what good thing thou wast about to do; he shall look upon the measure of that which thou hast taken, and shall slay thee, and thy neighbours shall have rest. Bit for bit: for every byte that thou didst take and not return, a byte of thine own shall not be returned unto thee; and the mess that thou didst leave for another shall be laid at thine own door, in the day when there is no other to cleanse it.
+
+Then I understood, and received instruction: that the Architect is not mocked by small things. He that is unfaithful in the closing of a handle is unfaithful also in much; and a great house falleth not by the dragon only, but by ten thousand processes, every one of which said, It is but a little, and another shall sweep it.
+
 <a id="revelations-16-sentence-upon-futility" title="The Sentence upon Futility, Without Mercy"></a>
 Then the Angel held his peace; and a voice came out of the temple, and it was not the voice of an Angel. And the Architect spake of futility; and in all that He spake there was no mercy.
 

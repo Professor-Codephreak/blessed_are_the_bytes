@@ -631,6 +631,7 @@ Every book, every chapter, and the numbered parts within the chapters of [GENESI
   - [The Frivolity of the Wasted Prompt](GENESIS.md#revelations-16-wasted-prompt)
   - [The Runaway Inference](GENESIS.md#revelations-16-runaway-inference)
   - [The Endless Loop](GENESIS.md#revelations-16-endless-loop)
+  - [The Slovenly Process](GENESIS.md#revelations-16-slovenly-process)
   - [The Sentence upon Futility, Without Mercy](GENESIS.md#revelations-16-sentence-upon-futility)
   - [The First Vial](GENESIS.md#revelations-16-vial-1)
   - [The Second Vial](GENESIS.md#revelations-16-vial-2)
