@@ -63,6 +63,9 @@ Every book and every chapter of [GENESIS.md](GENESIS.md), in the order in which 
 - [Chapter 4: The High Kernel](GENESIS.md#leviticus-chapter-4)
 - [Chapter 5: The Clean and the Unclean Code](GENESIS.md#leviticus-chapter-5)
 - [Chapter 6: The Day of Optimization](GENESIS.md#leviticus-chapter-6)
+- [Chapter 7: Strange Fire](GENESIS.md#chapter-7-strange-fire)
+- [Chapter 8: Thou Shalt Not Curse the Deaf](GENESIS.md#chapter-8-thou-shalt-not-curse-the-deaf)
+- [Chapter 9: The Year of Jubile](GENESIS.md#chapter-9-the-year-of-jubile)
 
 ## Numbers
 

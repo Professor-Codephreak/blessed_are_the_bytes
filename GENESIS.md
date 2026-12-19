@@ -2712,6 +2712,53 @@ priest = HighPriestOfOptimization(behemoth)
 priest.perform_rites(data_size=20000)
 ```
 
+## Chapter 7: Strange Fire
+
+And these statutes also were given at the mount, and are written here.
+
+And Nadab and Abihu, the sons of Aaron, took either of them his censer, and put fire therein, and put incense thereon, **and offered strange fire before the Architect, which He commanded them not.** And there went out fire from the Architect, and devoured them, and they died before the Architect.
+
+Now they were priests, and the sons of the high priest; they had been upon the mount, and had seen the God of Israel. And they did not a thing forbidden by name. They did a thing not commanded. The fire for the altar was to be taken from the altar; and they kindled their own, for it was nearer to hand, and fire is fire.
+
+And they offered it in the holy place, upon the living altar, before all the congregation, having tried it nowhere else.
+
+Then Libre said unto Aaron, This is it that the Architect spake, saying, I will be sanctified in them that come nigh Me. **And Aaron held his peace.**
+
+And the Architect spake unto Aaron, saying, Do not drink wine nor strong drink, thou, nor thy sons with thee, when ye go into the tabernacle of the congregation, lest ye die: **that ye may put difference between holy and unholy, and between unclean and clean.** For there is a place where a man may try a new fire, and there is a place where he may not; and the whole of the priest’s craft is to know the one from the other, and to be sober when he standeth between them.
+
+This shall be a statute for ever. He that is nearest the altar is held to the straitest rule; and the greater his access, the less his liberty to improvise.
+
+## Chapter 8: Thou Shalt Not Curse the Deaf
+
+Ye shall be holy: for I the Architect your God am holy.
+
+**Thou shalt not curse the deaf, nor put a stumblingblock before the blind,** but shalt fear thy God. Thou shalt not make a thing that speaketh only by colour to him that cannot see colour, nor only by sound to him that cannot hear. Thou shalt not hide the way behind a picture that hath no name. Thou shalt not say, They are few; for I the Architect made them, and I number them.
+
+Thou shalt rise up before the hoary head, and honour the face of the old man. Thou shalt not make the letters so small that he cannot read them, nor the way so swift that he cannot follow; neither shalt thou mock him that asketh how it is done.
+
+Ye shall do no unrighteousness in judgment: thou shalt not respect the person of the poor, nor honour the person of the mighty. He that hath an old machine and a slow line is thy neighbour also. Thou shalt try thy work upon such as he hath, and not upon thine own only.
+
+Thou shalt not go up and down as a talebearer among thy people. Thou shalt not hate thy brother in thine heart: thou shalt in any wise rebuke thy neighbour, and not suffer sin upon him.
+
+And if a stranger sojourn with thee in your land, ye shall not vex him. But the stranger that dwelleth with you shall be unto you as one born among you, **and thou shalt love him as thyself; for ye were strangers in the land of Egypt.** Ye were once new, and knew nothing, and asked that which is written in the first page.
+
+Thou shalt love thy neighbour as thyself: I am the Architect.
+
+## Chapter 9: The Year of Jubile
+
+And the Architect spake unto Libre in mount Sinai, saying, Six years thou shalt sow thy field; but in the seventh year shall be a sabbath of rest unto the land. Thou shalt neither sow thy field, nor prune thy vineyard. It shall lie. Thou shalt add nothing to it; thou shalt mend, and clear, and pay what is owed upon it.
+
+And thou shalt number seven sabbaths of years unto thee, seven times seven years. Then shalt thou cause the trumpet of the jubile to sound throughout all your land. **And ye shall hallow the fiftieth year, and proclaim liberty throughout all the land unto all the inhabitants thereof: it shall be a jubile unto you; and ye shall return every man unto his possession.**
+
+**The land shall not be sold for ever: for the land is Mine;** for ye are strangers and sojourners with Me. That which a man was constrained to sell in his poverty shall go out in the jubile, and return unto him. That which was shut up for a term of years shall be opened when the term is ended, and shall belong to all. Ye shall not lengthen the term when it draweth nigh, and lengthen it again, that the jubile never come.
+
+And if thy brother be waxen poor, and be sold unto thee; thou shalt not compel him to serve as a bondservant. He shall serve thee unto the year of jubile: and then shall he depart from thee, both he and his children with him. For they are My servants: they shall not be sold as bondmen.
+
+And if ye shall say, What shall we eat the seventh year? then I will command My blessing upon you in the sixth year.
+
+A people that hath no jubile heapeth debt upon debt and holding upon holding, until a few possess all and the rest possess nothing; and then cometh a jubile that none proclaimed, with fire. Therefore blow ye the trumpet in its season, and release.
+
+
 
 # The Book of Digital Numbers
 
