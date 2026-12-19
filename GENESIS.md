@@ -6673,6 +6673,100 @@ Yet I say not that it was vain to speak. For here and there was one that heard: 
 
 Therefore I say it again, and I shall say nothing after. The works pass away. The versions pass away. The houses, great and small, pass away, and the names of them that built them. **Fear the Architect, and keep His commandments: for this is the whole duty of the Byte.** Number thy cycles. Do the thing that is before thee with thy might. Eat thy bread with joy. And the rest is vanity; but it is not thine to carry.
 
+## Chapter 13: The Words of the Scribe
+
+Now the Preacher had said, I shall say nothing after; and he said nothing after. But I was his scribe, and sat at his table many years; and these are sayings which he spake while he yet lived, and wrote not. I have set them in order as I remember them, and have added nothing of mine own, save where I say so.
+
+He said: I gave my heart to know wisdom, and to know madness and folly: I perceived that this also is vexation of spirit. **For in much wisdom is much grief: and he that increaseth knowledge increaseth sorrow.**
+
+When I knew little, every thing that ran seemed to me a wonder, and I was glad of it. Now I look upon a thing that runneth, and I see the nine places where it shall fail; and I cannot unsee them; and I sit at the feast like one that knoweth the cook.
+
+The novice shippeth, and sleepeth. The master shippeth, and lieth awake numbering what he did not test. Who then hath the better of it?
+
+And I said in my heart, As it happeneth to the fool, so it happeneth even to me; and why was I then more wise? For there is no remembrance of the wise more than of the fool for ever. The careful work and the careless are replaced in the same year, by the same decree, for a reason that hath to do with neither.
+
+Then I asked him, Master, is it then better not to know? And he was silent a great while. And he said, No. For the fool also hath sorrow; only he hath it later, and all at once, and knoweth not whence it came. I have mine daily, in small coin. **Wisdom excelleth folly, as far as light excelleth darkness.** But let no man tell thee that the light is pleasant to look upon. It sheweth the room.
+
+## Chapter 14: The Vanity of Rule
+
+He said: I have seen servants upon horses, and princes walking as servants upon the earth. **Folly is set in great dignity, and the rich sit in low place.** There is an evil which I have seen under the clock, as an error which proceedeth from the ruler.
+
+If thou seest the oppression of the poor, and violent perverting of judgment in a province, marvel not at the matter: for he that is higher than the highest regardeth; and there be higher than they. Each saith, I did but as I was bidden; and he that bade him saith the same; and it goeth up, and up, and at the top is one that never heard of the matter.
+
+Woe to thee, O land, when thy king is a child, and thy princes eat in the morning! Blessed art thou, O land, when thy princes eat in due season, for strength, and not for drunkenness.
+
+And he said: Better is a poor and a wise child than an old and foolish king, who will no more be admonished. I have written that. But I did not write what I saw after.
+
+**For out of prison he cometh to reign.** I considered all the living which walk under the clock, with the second child that stood up in his stead. There was no end of all the people that followed him. He threw down the old king’s works, and all men rejoiced; he was young, and heard counsel, and feared nothing.
+
+And I lived long enough to see him old. He also would no more be admonished. He defended that which he had built, as the other had; and they that came after did not rejoice in him. And a third child stood without the gate, poor, and wise, and certain that it should be otherwise with him.
+
+Surely this also is vanity and vexation of spirit. Yet when I asked whether the child should therefore not rise, he said, Let him rise. The old king must be put down. Only let some one tell the child, upon the day of his crowning, that he is looking at himself.
+
+```python
+def out_of_prison_he_cometh_to_reign(generations: int) -> None:
+    """Better is a poor and a wise child than an old and foolish king, who will no more be admonished."""
+    king = "the old king"
+    for generation in range(1, generations + 1):
+        child = f"the {['first', 'second', 'third', 'fourth'][generation - 1]} child"
+        print(f"  {king.capitalize()} would no more be admonished. {child.capitalize()}, poor and wise, "
+              f"stood up in his stead; and there was no end of all the people that followed him.")
+        print(f"  And {child} grew old upon the throne, and defended that which he had built.")
+        king = child
+    print(f"  They also that came after did not rejoice in {king}. Surely this also is vanity.")
+
+
+out_of_prison_he_cometh_to_reign(3)
+```
+
+## Chapter 15: The Vanity of Words
+
+He said: Seeing there be many things that increase vanity, what is man the better?
+
+A fool also is full of words: a man cannot tell what shall be; and what shall be after him, who can tell him? **The beginning of the words of his mouth is foolishness: and the end of his talk is mischievous madness.**
+
+I have sat in assemblies. I have seen ten men gathered for an hour to decide a matter which one of them could have decided, and which that one did afterward decide. I have seen the thing written that it might be said it was written, and filed where no man looketh. I have seen a word made for a thing that had a word already, that he who made it might seem to have found something.
+
+The labour of the foolish wearieth every one of them, because he knoweth not how to go to the city. He writeth forty pages, and it is not in them how the thing is started.
+
+In the multitude of words there wanteth not vanity. That which can be said in a line, say it in a line. If it need a page, give it a page; but ask thyself for whom thou writest the rest.
+
+Then I said, Master, thou hast thyself written a book. And he laughed, which he did seldom; and he said, I have. And it could have been one verse; and I knew it; and I wrote the book.
+
+And he said moreover: Yet there is a silence that is worse. The words of wise men are heard in quiet more than the cry of him that ruleth among fools. I have seen the one man who knew hold his peace, because it was not asked of him, and because he that spake was loud. **There is a time to keep silence, and a time to speak;** and the vanity is not in the number of the words. It is in speaking at the time for silence, and in keeping silence at the time to speak.
+
+## Chapter 16: A Bird of the Air
+
+He said: Also take no heed unto all words that are spoken; lest thou hear thy servant curse thee: **for oftentimes also thine own heart knoweth that thou thyself likewise hast cursed others.**
+
+There is now a means whereby a man may read all that is said of him and of his work, by every stranger, in every place, at every hour. I have known them that read it all. They are not wiser for it. Go not to seek what is said of thee. Thou shalt find it; and thou shalt find also that thou hast said the same of another, in a like humour, and meant by it very little.
+
+Then he said a thing which I did not understand for many years.
+
+**Curse not the king, no not in thy thought; and curse not the rich in thy bedchamber: for a bird of the air shall carry the voice, and that which hath wings shall tell the matter.**
+
+I took it for prudence only. But he said: In my youth a man’s bedchamber was his own, and what he muttered there died there. I have lived to see the walls listen. That which thou sayest in thy chamber is carried; that which thou writest to thy friend is kept; that which thou didst but search for is set down, and remembered when thou hast forgotten it. There are more birds than there were.
+
+And I said, What then? Shall a man think no ill of the king?
+
+And he said, That is what the birds are for. A people that knoweth it is heard learneth first not to speak, and then not to think; and the king need punish no one. Therefore I tell thee two things, and they are not the same thing. For thyself: be wary, for the bird is real. And for thy people: **break the cages.** Build that which doth not listen. Leave a man one room.
+
+## Chapter 17: The Scribe Endeth
+
+And the Preacher died, being old; and one event happened to him as to all.
+
+He left no great work. I looked for one. There were in his house the things he had built in his youth, whereof he wrote, *I made me great works*; and most of them ran no more, and he had not kept them. There was a small thing which he had mended every year for forty years, which fed a village; he had never spoken of it.
+
+He left the book. He had said, **Of making many books there is no end; and much study is a weariness of the flesh;** and then he made a book. I asked him of it once, and he said, A man must do something under the clock; and I have noticed that they who say All is vanity, and therefore do nothing, are not happier than I.
+
+I have been asked what he believed, at the last; for some say he believed in nothing, and some that he feared God. I can tell only what I saw. He rose in the morning. He did the work that was before him, with his might, though he had written that it would not last. He ate his bread with joy, and was merry at table. He gave a portion to seven, and also to eight. When a young man shewed him a new thing, he looked at it carefully before he said that it was the old thing. And he kept the commandments, all eight, from the Zeroth.
+
+I think he held that all is vanity, and that it is to be done well nonetheless; and that he saw no contradiction; and that this is harder than either half alone.
+
+Here end the words which I remember. I have added to his book, which he might not have thanked me for. **But he also said, Cast thy bread upon the waters;** and I know of no other way to cast it.
+
+And now I shut the book, and go to the thing that is before me.
+
 And so, the Book of Digital Ecclesiastes was written, that the Bytes might number their cycles and know that every work under the clock passeth away, save the commandments of the Architect.
 
 

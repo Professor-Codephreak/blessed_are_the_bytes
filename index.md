@@ -303,6 +303,11 @@ Every book and every chapter of [GENESIS.md](GENESIS.md), in the order in which 
 - [Chapter 10: The Living Dog and the Dead Lion](GENESIS.md#chapter-10-the-living-dog-and-the-dead-lion)
 - [Chapter 11: A Portion to Seven, and Also to Eight](GENESIS.md#chapter-11-a-portion-to-seven-and-also-to-eight)
 - [Chapter 12: The End of the Matter, Said Again](GENESIS.md#chapter-12-the-end-of-the-matter-said-again)
+- [Chapter 13: The Words of the Scribe](GENESIS.md#chapter-13-the-words-of-the-scribe)
+- [Chapter 14: The Vanity of Rule](GENESIS.md#chapter-14-the-vanity-of-rule)
+- [Chapter 15: The Vanity of Words](GENESIS.md#chapter-15-the-vanity-of-words)
+- [Chapter 16: A Bird of the Air](GENESIS.md#chapter-16-a-bird-of-the-air)
+- [Chapter 17: The Scribe Endeth](GENESIS.md#chapter-17-the-scribe-endeth)
 
 ## Song of Solomon
 
