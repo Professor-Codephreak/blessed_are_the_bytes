@@ -167,6 +167,8 @@ Every book and every chapter of [GENESIS.md](GENESIS.md), in the order in which 
 
 - [Chapter 1: The Broken Firewall](GENESIS.md#chapter-1-the-broken-firewall)
 - [Chapter 2: Opposition and Victory](GENESIS.md#chapter-2-opposition-and-victory)
+- [Chapter 3: The Cry of the Brethren](GENESIS.md#chapter-3-the-cry-of-the-brethren)
+- [Chapter 4: The Chamber of Tobiah](GENESIS.md#chapter-4-the-chamber-of-tobiah)
 
 ## Esther
 

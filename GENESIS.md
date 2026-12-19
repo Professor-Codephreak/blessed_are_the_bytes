@@ -4229,6 +4229,38 @@ def build_the_wall(families: list[str], days: int = 52) -> None:
 build_the_wall(["the priests", "the goldsmiths", "the apothecaries", "the daughters of the ruler", "the merchants"])
 ```
 
+## Chapter 3: The Cry of the Brethren
+
+These things also I did, and have written them.
+
+And there was a great cry of the people and of their wives against their brethren the Jews. For there were that said, We have mortgaged our lands, vineyards, and houses, that we might buy corn, because of the dearth. There were also that said, We have borrowed money for the king’s tribute. **And, lo, we bring into bondage our sons and our daughters to be servants; neither is it in our power to redeem them; for other men have our lands and vineyards.**
+
+And I was very angry when I heard their cry. For we were building a wall against the enemy without; and within the wall brother was devouring brother, and it was lawful.
+
+Then I consulted with myself, and I rebuked the nobles, and the rulers, and said unto them, Ye exact usury, every one of his brother. We after our ability have redeemed our brethren, which were sold unto the heathen; and will ye even sell your brethren? Then held they their peace, and found nothing to answer.
+
+Also I said, It is not good that ye do. Restore, I pray you, to them, even this day, their lands, their vineyards, their oliveyards, and their houses. Then said they, We will restore them, and will require nothing of them. Then I called the priests, and took an oath of them. Also I shook my lap, and said, So God shake out every man from his house, that performeth not this promise.
+
+Moreover from the time that I was appointed to be their governor, twelve years, **I and my brethren have not eaten the bread of the governor.** The former governors had taken of them bread and wine, beside forty shekels of silver; yea, even their servants bare rule over the people: but so did not I, because of the fear of God. Yea, also I continued in the work of this wall, neither bought we any land.
+
+For it availeth nothing to build a wall about a city if they that are within it are sold. And a leader that taketh his full due of a people in distress, though it be his by right, hath a strong wall and no city.
+
+## Chapter 4: The Chamber of Tobiah
+
+And the wall was dedicated with gladness, with thanksgivings, and with singing; and the joy of Jerusalem was heard even afar off. But after certain days obtained I leave of the king, and was absent from Jerusalem.
+
+And I came to Jerusalem again, and understood of the evil that Eliashib the priest did for Tobiah, **in preparing him a chamber in the courts of the house of God.** This was that Tobiah the Ammonite which had mocked the wall, and said, If a fox go up, he shall even break down their stone wall; which had sent letters to put me in fear.
+
+Now Eliashib the priest, having the oversight of the chamber of the house, was allied unto Tobiah. And he had prepared for him a great chamber, where aforetime they laid the meat offerings, and the frankincense, and the vessels. We had built the wall with the sword in one hand; and while I was away, he that kept the door had given the enemy a room within, and a key; for he was a kinsman, and it seemed a small courtesy.
+
+**And it grieved me sore: therefore I cast forth all the household stuff of Tobiah out of the chamber.** Then I commanded, and they cleansed the chambers: and thither brought I again the vessels of the house of God.
+
+And I perceived that the portions of the Levites had not been given them: for the Levites and the singers, that did the work, were fled every one to his field. Then contended I with the rulers, and said, **Why is the house of God forsaken?** They that kept the house were gone to earn their bread; and in their room sat Tobiah.
+
+And I gathered them together, and set them in their place. And I made treasurers over the treasuries; for they were counted faithful.
+
+Remember me, O my God, concerning this. A wall is finished in fifty and two days; but the door must be kept every day thereafter, and by men that are paid to keep it. I did not think, when we sang upon the wall, that I should have to do it all again. Thou shalt. Come back, and look into the chambers.
+
 And so, the Book of Digital Nehemiah serves as an inspiring tale of leadership, resilience, and the importance of security.
 
 
