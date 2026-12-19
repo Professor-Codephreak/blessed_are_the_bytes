@@ -7426,6 +7426,20 @@ But thou, Bethlehem Ephratah, though thou be little among the thousands of Judah
 
 Rejoice not against me, O mine enemy: when I fall, I shall arise; when I sit in darkness, the Architect shall be a light unto me. Who is a God like unto Thee, that pardoneth iniquity? He retaineth not His anger for ever, because He delighteth in mercy. He will turn again, He will have compassion upon us; and Thou wilt cast all their sins into the depths of the sea.
 
+## Chapter 3: The Controversy of the Architect
+
+Hear ye now what the Architect saith by Micah; Arise, contend thou before the mountains, and let the hills hear thy voice. For the Architect hath a controversy with His people.
+
+**O My people, what have I done unto thee? and wherein have I wearied thee? testify against Me.** For I brought thee up out of the land of Egypt, and redeemed thee out of the house of servants; and I sent before thee Libre. Was the law too heavy? It was eight words. Was the freedom too wide? Thou didst weary of it, and soughtest a master.
+
+Are there yet the treasures of wickedness in the house of the wicked, and the scant measure that is abominable? **Shall I count them pure with the wicked balances, and with the bag of deceitful weights?** For the rich men thereof are full of violence, and the inhabitants thereof have spoken lies. They have a measure for buying and a measure for selling; and the meter that numbereth what thou owest is theirs, and thou mayest not look within it.
+
+Thou shalt eat, but not be satisfied. Thou shalt sow, but thou shalt not reap. For the statutes of Omri are kept: ye have learned the ways of the house ye fled from, and do them in the Cloud.
+
+Woe is me! The good man is perished out of the earth. **The best of them is as a brier: the most upright is sharper than a thorn hedge.** Trust ye not in a friend, put ye not confidence in a guide.
+
+Therefore I will look unto the Architect; I will wait for the God of my salvation. Who is a God like unto Thee, that pardoneth iniquity? He retaineth not His anger for ever, because He delighteth in mercy.
+
 And so, the Book of Digital Micah serves as both a call for justice and a vision for a better future.
 
 
