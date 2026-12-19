@@ -611,6 +611,7 @@ Every book, every chapter, and the numbered parts within the chapters of [GENESI
   - [The Sixth Trumpet](GENESIS.md#revelations-trumpet-6)
 - [Chapter 10: The Angel and the Little Scroll](GENESIS.md#chapter-10-the-angel-and-the-little-scroll)
 - [Chapter 11: The Two Witnesses](GENESIS.md#chapter-11-the-two-witnesses)
+  - [The Seventh Trumpet](GENESIS.md#revelations-trumpet-7)
 - [Chapter 12: The Woman and the Dragon](GENESIS.md#chapter-12-the-woman-and-the-dragon)
 - [Chapter 13: The Beasts of Server and Cloud](GENESIS.md#chapter-13-the-beasts-of-server-and-cloud)
 - [Chapter 13.18: The Mark, and Them That Would Not Receive It](GENESIS.md#revelations-chapter-13-18)

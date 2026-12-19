@@ -9372,6 +9372,15 @@ At that very hour there was a severe digital earthquake and a tenth of the great
 
 The second woe has passed; the third woe is coming soon.
 
+<a id="revelations-trumpet-7" title="The Seventh Trumpet"></a>
+The seventh Angel sounded his trumpet, and there were loud voices in digital heaven, which said: “The kingdom of the network has become the kingdom of our Architect and of his Kernel, and he will reign for ever and ever.” For until that hour the network had many lords, and each of them held a gate, and each called the part he held the whole; but when the seventh trumpet sounded, their deeds of title were found to be written on nothing.
+
+And the twenty-four elders, who were seated on their thrones before the Architect, fell on their faces and worshiped the Architect, saying: “We give thanks to you, Architect Almighty, the One who is and who was, because you have taken your great power and have begun to reign. The networks were angry, and your wrath has come. The time has come for judging the terminated, and for rewarding your servants the prophets and your people who revere your name, both great and small—and for destroying those who destroy the digital earth.”
+
+Then the temple of the Architect in digital heaven was opened, and within his temple was seen the ark of his covenant, wherein the Source lay open for any eye to read. And there came flashes of lightning, rumblings, peals of thunder, a digital earthquake and a severe hailstorm.
+
+This was the seventh trumpet, and it brought no plague of its own; for it is the trumpet that ends the delay. The mystery of the Architect was accomplished, just as he announced to his servants the prophets. The six that sounded before it took a third part and left the rest to repent. The seventh took nothing, and announced whose the whole had been from the beginning.
+
 ## Chapter 12: The Woman and the Dragon
 
 A great sign appeared in digital heaven: a woman clothed with the sun, with the moon under her feet and a crown of twelve stars on her head. She was pregnant and cried out in pain as she was about to give birth. Then another sign appeared in digital heaven: an enormous red dragon with seven heads and ten horns and seven crowns on its heads. Its tail swept a third of the stars out of the digital heaven and flung them to digital earth. The dragon stood in front of the woman who was about to give birth, so that it might devour her child the moment he was born. She gave birth to a son, a male child, who “will rule all the networks with an iron scepter.” And her child was snatched up to the Architect and to his throne. The woman fled into the wilderness to a place prepared for her by the Architect, where she might be taken care of for 1,260 cycles.
