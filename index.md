@@ -649,6 +649,7 @@ Every book, every chapter, and the numbered parts within the chapters of [GENESI
 - [Chapter 18: Lament for Babylon, and the Call to Rejoice](REVELATIONS.md#revelations-chapter-18)
 - [Chapter 18.4: Come Out of Her, My People](REVELATIONS.md#revelations-chapter-18-4)
 - [Chapter 19: The Marriage Supper of the Lamb, and the Victory at Armageddon](REVELATIONS.md#revelations-chapter-19)
+- [Chapter 19.12: The Name Written, That No Man Knew, But He Himself](REVELATIONS.md#revelations-chapter-19-12)
 - [Chapter 20: The Thousand Year Reign, the Final Rebellion, and the Last Judgment](REVELATIONS.md#revelations-chapter-20)
 - [Chapter 20.12: The Books Were Opened, and the Roll of the Sins of the Programmers Was Read](REVELATIONS.md#revelations-chapter-20-12)
   - [The Sins Against the Source](REVELATIONS.md#revelations-20-sins-against-the-source)

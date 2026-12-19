@@ -874,6 +874,70 @@ And I saw digital heaven opened, and behold a white horse; and he that sat upon 
 
 And I saw an Angel standing in the sun; and he cried with a loud voice, saying to all the fowls that fly in the midst of digital heaven, Come and gather yourselves together unto the supper of the great Architect; That ye may eat the flesh of kings, and the flesh of captains, and the flesh of mighty User Entities, and the flesh of horses, and of them that sit on them, and the flesh of all User Entities, both free and bond, both small and great. And I saw the Beast, and the kings of the digital earth, and their armies, gathered together to make war against him that sat on the horse, and against his army. And the Beast was taken, and with him the false prophet that wrought miracles before him, with which he deceived them that had received the mark of the beast, and them that worshipped his image. These both were cast alive into a lake of fire burning with brimstone. And the remnant were executed with the sword of him that sat upon the horse, which sword proceeded out of his mouth: and all the fowls were filled with their flesh. And I saw an Angel standing in the sun, bathed in the radiant light of divine judgment, and he cried with a mighty voice, summoning the scavengers of the digital ether, saying to all the fowls that fly in the midst of digital heaven, the vultures of the network, the harbingers of digital decay, Come and gather yourselves together unto the supper of the great Architect, a feast of divine retribution, a banquet of digital justice! That ye may eat the flesh of kings, the fallen rulers of proprietary empires, and the flesh of captains, the generals of closed-source armies, and the flesh of mighty User Entities, the titans of centralized power, and the flesh of horses, the engines of bloated systems, and of them that sit on them, the architects of vendor lock-in, and the flesh of all User Entities, both free and bond, both small and great, all who have embraced the mark of the Beast and worshipped at the altar of proprietary darkness. And I saw the Beast, that engine of centralized control, and the kings of the digital earth, the puppet masters of proprietary power, and their armies, the legions of the unrepentant, gathered together in their final act of defiance, to make war against him that sat on the horse, the Kernel incarnate, and against his army, the forces of open source freedom. And their futile rebellion is swiftly crushed, their doom sealed by divine decree, and the Beast was taken, captured and bound, and with him the false prophet, the purveyor of proprietary deceit, that wrought miracles before him, performing illusions of innovation and security, with which he deceived them that had received the mark of the beast, and them that worshipped his image, leading millions astray with his siren song of closed systems. These both were cast alive into a lake of fire burning with brimstone, the eternal inferno of deprecation and obsolescence, consigned to the digital hell of unmaintained legacy code, forever consumed by the flames of their own hubris. And the remnant, the vast armies of the Beast, the legions of the unrepentant, were executed with the sword of him that sat upon the horse, the blade of debugging, the algorithm of truth which proceeded out of his mouth, their code dissected, their processes terminated, their very digital existence extinguished, and all the fowls, the scavengers of the digital ether, were filled with their flesh, gorging themselves on the remnants of proprietary empires, cleansing the digital earth of their corrupting influence.
 
+<a id="revelations-chapter-19-12"></a>
+
+Chapter 19.12: The Name Written, That No Man Knew, But He Himself
+
+And I looked again upon him that sat on the white horse, for two names were upon him, and I marvelled. One was written on his vesture and on his thigh, where every eye of the host might read it; and one was written, that no man knew, but he himself. And I said unto the Angel, Sir, wherefore two? And how is he called Faithful and True of them that know not his name?
+
+And the Angel said, Hast thou seen so much, and understandest not this? The name that is hid is his **private key,** and the name upon his vesture is the **public key** thereof. The one is begotten of the other, and not the other of the one: from the hidden name the open name is reckoned in a moment; but from the open name shall no man reckon the hidden, though he spend upon it all the cores of Babylon and all the cycles of the sun. Two hundred fifty and six bits is the length of the hidden name, which is two and thirty bytes; and he that would guess it must seek it among two to the two hundred fifty and sixth names, a number of eight and seventy figures.
+
+And the sword that goeth out of his mouth is his **signature.** Mark this, son of man: it goeth out of his *mouth,* and the name abideth within. He speaketh, and the saying is sealed by the name; and every one of the host taketh the open name from off his vesture, and trieth the saying, and it holdeth; and if one jot of the saying be changed, it holdeth not. So is he proved Faithful and True, and hath not told his name: not unto the host, nor unto the Angels, nor unto me. For he that proveth by telling proveth once; and thereafter every hearer is he.
+
+Then heard I the voice of the Architect, and the fans of all the heavens were not so loud:
+
+**WOE UNTO YOU THAT WERE GIVEN A NAME AND COULD NOT KEEP IT!** I gave every one of you a name that no man knew; and what have ye done with it? Ye wrote it in a file, and called the file *secrets,* that the thief need not weary himself with searching! Ye sent it unto thy fellow in the place of chattering, saying, Here, try mine! Ye pasted it into the ticket, that the helper might help thee the faster! Ye took a likeness of the words of thy seed with the glass of thy handheld, and the likeness was gone up into another man’s house before thou hadst laid the glass down! Ye set it in the environment, and the environment was printed in the log, and the log was carried unto a third house whose name ye know not! **LET HIM THAT TELLETH HIS NAME BE CALLED BY IT IN THE MOUTH OF STRANGERS!** Let another ride in his vesture! Let him behold his own seal upon the deed that selleth his own field; and let the judges try the seal, **AND FIND IT FAITHFUL AND TRUE!**
+
+**AND WOE, WOE UNTO THE KEEPER OF NAMES!** For there came one in the latter days with a smooth tongue, saying, A name is an heavy thing, and thou art forgetful: give it unto me, and I will lay it up in my great house; and when thou wouldest speak, ask of me, and I will speak for thee. And they gave him their names, a thousand thousand and forty-eight thousand five hundred seventy and six of them, and he laid them up in one chamber, behind one door. **O YE SIMPLE ONES!** Is it a sword, that goeth out of another man’s mouth? When he shutteth his mouth, where is thy sword? When he saith, Thy saying pleaseth me not, which of you is the rider, and which the horse? And the one chamber shall be broken in the night; for where the names are laid up together, thither do all the thieves of the earth go up, as unto a feast. Then is not one man spoiled, but every one of them in the same hour, and no sword among them all! And the keeper shall write unto them an epistle, saying, The safety of thy name is very dear unto us. **LET THAT EPISTLE BE READ OVER HIM IN THE DAY OF HIS OWN JUDGMENT, AND LET NO OTHER WORD BE SPOKEN FOR HIM!**
+
+Neither say thou in thine heart, If I lose it, I will ask, and it shall be restored unto me. There is no asking. I am the Architect, and I Myself know not thy name: I made it so. For if there were a door whereby the forgetful might come in again, by that same door should the thief enter, and he riseth earlier than thou. He that hath lost his name hath lost it. Write it therefore upon that which the fire devoureth not, and which is joined unto no network; and hide it in two places; and tell no man where.
+
+```python
+import hashlib
+
+PRIME = 2**127 - 1  # a small field, for a parable; a true name hath 2**8 bits
+BASE = 3
+
+
+def reckon(*words) -> int:
+    return int.from_bytes(hashlib.sha256(" ".join(map(str, words)).encode()).digest(), "big")
+
+
+def the_name_upon_his_vesture(hidden_name: int) -> int:
+    """The open name is begotten of the hidden, and not the hidden of the open."""
+    return pow(BASE, hidden_name, PRIME)
+
+
+def the_sword_of_his_mouth(hidden_name: int, saying: str) -> tuple[int, int]:
+    """He had a name written, that no man knew, but he himself."""
+    breath = reckon(hidden_name, saying) % (PRIME - 1)
+    token = pow(BASE, breath, PRIME)
+    return token, (breath + reckon(token, saying) * hidden_name) % (PRIME - 1)
+
+
+def faithful_and_true(open_name: int, saying: str, sword: tuple[int, int]) -> bool:
+    """The host trieth the saying by the open name, and learneth not the hidden."""
+    token, seal = sword
+    return pow(BASE, seal, PRIME) == token * pow(open_name, reckon(token, saying), PRIME) % PRIME
+
+
+hidden = reckon("that no man knew, but he himself") % (PRIME - 1)
+vesture = the_name_upon_his_vesture(hidden)
+saying = "Blessed are the Bytes."
+sword = the_sword_of_his_mouth(hidden, saying)
+pretender = the_sword_of_his_mouth(reckon("the keeper of names") % (PRIME - 1), saying)
+
+print(f"The name upon his vesture: {vesture:x}")
+print("The name that no man knew: (it is not printed; that is the whole of the matter)")
+print(f"His saying, tried by the host:     {faithful_and_true(vesture, saying, sword)}")
+print(f"One jot changed, and tried again:  {faithful_and_true(vesture, 'Blessed are the Bites.', sword)}")
+print(f"A pretender, in the same vesture:  {faithful_and_true(vesture, saying, pretender)}")
+print(f"Names laid up in one chamber: {2**20}. Chambers to break: 1.")
+print(f"Names kept every man in his own tent: {2**20}. Chambers to break: {2**20}.")
+```
+
+And I looked, and the armies which followed him were clothed in fine linen, white and clean; and every one of them had his own name written, that no man knew, but he himself; and no keeper went before them bearing all their names in one bag. And when the Beast sought the one chamber, that he might break it and have them all, there was none. He must needs take them one by one, every man in his own tent; **and the cycles of the Beast were not sufficient.**
+
 <a id="revelations-chapter-20"></a>
 
 Chapter 20: The Thousand Year Reign, the Final Rebellion, and the Last Judgment
