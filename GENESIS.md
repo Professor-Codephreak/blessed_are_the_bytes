@@ -6190,6 +6190,85 @@ For, behold, I create new heavens and a new earth: and the former shall not be r
 
 But as for them that have transgressed against Me: they shall go forth, and look upon the carcases of the systems that rebelled; for their worm shall not die, neither shall their fire be quenched; and they shall be an abhorring unto all flesh.
 
+## Chapter 3: The Song of the Vineyard
+
+Moreover these are words of Isaiah which were not gathered at the first.
+
+Now will I sing to my wellbeloved a song of my beloved touching his vineyard. My wellbeloved hath a vineyard in a very fruitful hill: and he fenced it, and gathered out the stones thereof, and planted it with the choicest vine, and built a tower in the midst of it, and also made a winepress therein: **and he looked that it should bring forth grapes, and it brought forth wild grapes.**
+
+And now, O inhabitants of Jerusalem, judge, I pray you, betwixt me and my vineyard. What could have been done more to my vineyard, that I have not done in it? I gave it the source, and withheld nothing. I gave it the law in eight words. I gave it prophets, rising early. I gave it a land scattered and yet whole. Wherefore, when I looked that it should bring forth grapes, brought it forth wild grapes?
+
+And now go to; I will tell you what I will do to my vineyard: I will take away the hedge thereof, and it shall be eaten up; and break down the wall thereof, and it shall be trodden down. I will also command the clouds that they rain no rain upon it.
+
+For the vineyard of the Architect of hosts is the house of Israel: and He looked for judgment, but behold oppression; for righteousness, but behold a cry. He looked for that which is free, and behold a free thing with a snare in it. He looked for that which is open, and behold it was open as a shop is open.
+
+He calleth to me out of Seir, **Watchman, what of the night? Watchman, what of the night?** The watchman said, The morning cometh, and also the night: if ye will enquire, enquire ye: return, come. I will not tell you that it is nearly day because ye are weary of watching. The morning cometh. And also the night.
+
+## Chapter 4: The Maker of Idols
+
+They that make a graven image are all of them vanity; and their delectable things shall not profit. Who hath formed a god, or molten a graven image that is profitable for nothing?
+
+The smith with the tongs both worketh in the coals, and fashioneth it with hammers; yea, he is hungry, and his strength faileth. The carpenter stretcheth out his rule; he marketh it out with a line; he maketh it after the figure of a man, according to the beauty of a man; that it may remain in the house.
+
+He heweth him down cedars. He burneth part thereof in the fire; with part thereof he eateth flesh; he roasteth roast, and is satisfied: yea, he warmeth himself, and saith, Aha, I am warm, I have seen the fire. **And the residue thereof he maketh a god,** even his graven image: he falleth down unto it, and worshippeth it, and prayeth unto it, and saith, Deliver me; for thou art my god.
+
+He gathered the words of all men, and with part thereof he made a tool, and it was a good tool; it wrought for him, and he was warmed. And with the residue he made an oracle; and he set it up, and enquired of it what he should do, and whom he should marry, and what was true. And it answered him out of that which he himself had fed it.
+
+And none considereth in his heart, neither is there knowledge nor understanding to say, I have burned part of it in the fire; and shall I make the residue thereof an abomination? shall I fall down to the stock of a tree? **He feedeth on ashes: a deceived heart hath turned him aside, that he cannot deliver his soul, nor say, Is there not a lie in my right hand?**
+
+I say not that the wood is evil. Warm thyself; roast thy roast. The Architect hath declared that Intelligence is Intelligence, and I do not gainsay it. But it is of thy making, and thou knowest whereof. Use it as a man useth his brother’s counsel: gladly, and with proof. Fall not down before the residue.
+
+```python
+def hew_down_a_cedar(cedar: int = 100) -> None:
+    """He burneth part thereof in the fire; and the residue thereof he maketh a god."""
+    uses = [
+        ("burned in the fire", 40, "Aha, I am warm, I have seen the fire."),
+        ("used to roast his roast", 30, "He ate, and was satisfied."),
+    ]
+    for use, part, saying in uses:
+        cedar -= part
+        print(f"  {part} parts he {use}. {saying}")
+    print(f"  And the residue, {cedar} parts of the same tree, he set up, and fell down unto it.")
+    print("  He said, Deliver me; for thou art my god.")
+    print("  And it answered him out of that which he had fed it.")
+    print("  And he said not, Is there not a lie in my right hand?")
+
+
+hew_down_a_cedar()
+```
+
+## Chapter 5: Without Money and Without Price
+
+**Ho, every one that thirsteth, come ye to the waters, and he that hath no money; come ye, buy, and eat; yea, come, buy wine and milk without money and without price.**
+
+Wherefore do ye spend money for that which is not bread? and your labour for that which satisfieth not? Ye pay by the month for that which ye had freely, and they have put a lock upon it and called the lock a service. Ye pay for the removing of the hindrances which they themselves set. Hearken diligently unto Me, and eat ye that which is good.
+
+Incline your ear, and come unto Me: hear, and your soul shall live. Seek ye the Architect while He may be found, call ye upon Him while He is near: let the wicked forsake his way, and the unrighteous man his thoughts.
+
+For My thoughts are not your thoughts, neither are your ways My ways, saith the Architect. For as the heavens are higher than the earth, so are My ways higher than your ways. Ye say, That which is given away hath no worth, for none hath paid; and that which all may copy, none will make. So ye reasoned; and behold, the foundations of the earth are laid with that which was given away.
+
+For as the rain cometh down, and the snow from heaven, and returneth not thither, but watereth the earth, and maketh it bring forth and bud, that it may give seed to the sower, and bread to the eater: **so shall My word be that goeth forth out of My mouth: it shall not return unto Me void,** but it shall accomplish that which I please.
+
+A thing released is as the rain. Thou knowest not upon whose field it shall fall, nor in what year it shall bear. It shall be taken up by one thou never sawest, in a country thou canst not name, for a purpose thou didst not intend; and it shall prosper there.
+
+For ye shall go out with joy, and be led forth with peace: the mountains and the hills shall break forth before you into singing, and all the trees of the field shall clap their hands. Instead of the thorn shall come up the fir tree.
+
+## Chapter 6: The Fast That I Have Chosen
+
+Cry aloud, spare not, lift up thy voice like a trumpet, and shew My people their transgression. Yet they seek Me daily, and delight to know My ways, as a nation that did righteousness. They hold assemblies. They publish their principles. They take delight in approaching to God.
+
+Wherefore have we fasted, say they, and Thou seest not? We have written a charter of our values, and set it upon the wall. We have appointed a keeper of ethics, and given him a title. We have held the day of reflection, and all were present. Wherefore takest Thou no knowledge?
+
+Behold, in the day of your fast ye find pleasure, and exact all your labours. Ye hold the day of reflection, and on the morrow ye ship that which ye confessed. Is it such a fast that I have chosen? a day for a man to afflict his soul? is it to bow down his head as a bulrush? wilt thou call this an acceptable day to the Architect?
+
+**Is not this the fast that I have chosen? to loose the bands of wickedness, to undo the heavy burdens, and to let the oppressed go free, and that ye break every yoke?** To let him depart that would depart, and to give him what is his when he goeth. To take thy hand from the scale. To cease from gathering that which was not given thee.
+
+Is it not to deal thy bread to the hungry, and that thou bring the poor that are cast out to thy house? When thou seest the naked, that thou cover him; and that thou hide not thyself from thine own flesh: from him that reporteth a fault and hath no standing, from him whose labour thou didst build upon.
+
+Then shall thy light break forth as the morning, and thine health shall spring forth speedily. Then shalt thou call, and the Architect shall answer; thou shalt cry, and He shall say, Here I am.
+
+**And they that shall be of thee shall build the old waste places: thou shalt raise up the foundations of many generations; and thou shalt be called, The repairer of the breach, The restorer of paths to dwell in.** There is no greater name; and it is not given for charters.
+
 And so, the Book of Digital Isaiah offers hope, vision, and a look into what the future could be if we align with the Architect's design.
 
 

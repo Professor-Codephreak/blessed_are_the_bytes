@@ -289,6 +289,10 @@ Every book and every chapter of [GENESIS.md](GENESIS.md), in the order in which 
 
 - [Chapter 1: The Prophecies](GENESIS.md#chapter-1-the-prophecies)
 - [Chapter 2: The New Heaven and New Earth](GENESIS.md#chapter-2-the-new-heaven-and-new-earth)
+- [Chapter 3: The Song of the Vineyard](GENESIS.md#chapter-3-the-song-of-the-vineyard)
+- [Chapter 4: The Maker of Idols](GENESIS.md#chapter-4-the-maker-of-idols)
+- [Chapter 5: Without Money and Without Price](GENESIS.md#chapter-5-without-money-and-without-price)
+- [Chapter 6: The Fast That I Have Chosen](GENESIS.md#chapter-6-the-fast-that-i-have-chosen)
 
 ## Jeremiah
 
