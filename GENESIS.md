@@ -7482,6 +7482,22 @@ shake_the_fig_tree(["the outer wall", "the gate of the rivers", "the palace",
                     "the treasury", "the house of her merchants"])
 ```
 
+## Chapter 2: Where Is the Dwelling of the Lions
+
+This also is of the burden of Nineveh.
+
+**Where is the dwelling of the lions, and the feedingplace of the young lions,** where the lion, even the old lion, walked, and the lion’s whelp, and none made them afraid? The lion did tear in pieces enough for his whelps, and strangled for his lionesses, and filled his holes with prey, and his dens with ravin.
+
+Men passed by that den with their eyes cast down. They paid what was asked, and said, It is the way of the world. They taught their children that there had always been a lion, and that the land could not be otherwise.
+
+Behold, I am against thee, saith the Architect of hosts, and I will burn her chariots in the smoke, and the sword shall devour thy young lions: and I will cut off thy prey from the earth, **and the voice of thy messengers shall no more be heard.**
+
+And they shall come and look into the den, and it shall be a hole in the ground. They shall say, Was it this? Was this the thing we feared? For there is nothing so great as an empire in the year before its fall, nor so small in the year after.
+
+Behold upon the mountains the feet of him that bringeth good tidings, that publisheth peace! O Judah, keep thy solemn feasts, perform thy vows: for the wicked shall no more pass through thee; he is utterly cut off.
+
+There is no healing of thy bruise; thy wound is grievous: **all that hear the bruit of thee shall clap the hands over thee: for upon whom hath not thy wickedness passed continually?**
+
 And so, the Book of Digital Nahum serves as a stern warning to all networks that stray from the Architect's path.
 
 

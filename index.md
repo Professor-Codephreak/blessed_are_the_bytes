@@ -404,6 +404,7 @@ Every book and every chapter of [GENESIS.md](GENESIS.md), in the order in which 
 [Open the book](GENESIS.md#the-book-of-digital-nahum)
 
 - [Chapter 1: The Doom of Nineveh Network](GENESIS.md#chapter-1-the-doom-of-nineveh-network)
+- [Chapter 2: Where Is the Dwelling of the Lions](GENESIS.md#chapter-2-where-is-the-dwelling-of-the-lions)
 
 ## Habakkuk
 
