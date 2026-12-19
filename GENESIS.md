@@ -9656,6 +9656,41 @@ Yet a little leak, a little slumber, a little folding of the handles to sleep: s
 
 Then I understood, and received instruction: that the Architect is not mocked by small things. He that is unfaithful in the closing of a handle is unfaithful also in much; and a great house falleth not by the dragon only, but by ten thousand processes, every one of which said, It is but a little, and another shall sweep it.
 
+<a id="revelations-16-hyperscaling-without-parallelism" title="Hyperscaling Without Parallelism"></a>
+And he shewed me also the folly of the mighty, which the little houses have not, for they cannot afford it. **It is hyperscaling without parallelism.**
+
+For the princes of Babylon said, Our work is slow: let us add unto it. And they added cores unto cores, and racks unto racks, and halls unto halls, till the number of their machines was as the stars of heaven; and they made a great feast, and published the number. But the work was one work, and went in single file. Ten thousand cores stood ready, and one laboured, and nine thousand nine hundred ninety and nine waited upon a single lock; and the heat of their waiting was as the heat of their working, and the cost of it the same. They builded an highway of a thousand lanes, and it led unto a gate one cart wide; and they marvelled that the carts came through no faster, and added lanes!
+
+Hear the law, ye multipliers of iron, for it was given of old, and ye read it not: **that which must be done in single file setteth the bound of the whole.** If a tenth part of thy labour cannot be divided, then though thou add cores as the sand of the sea, thou shalt not be made ten times swifter, no, not for ever. Nine women bring not forth a child in one month; neither do a thousand scribes write one sentence faster than one. Before thou multiply the hands, divide the work; and if the work will not be divided, weep, and multiply not.
+
+```python
+def though_thou_add_cores_as_the_sand(single_file: float, hosts: tuple[int, ...]) -> None:
+    """That which must be done in single file setteth the bound of the whole."""
+    for cores in hosts:
+        swifter = 1 / (single_file + (1 - single_file) / cores)
+        idle = cores - swifter
+        print(f"  {cores:>9,} core{'' if cores == 1 else 's'}: {swifter:5.2f} times swifter; and {idle:,.0f} stood waiting upon the one.")
+    print(f"  The bound of the whole is {1 / single_file:.0f}, and it shall not be passed, though the cores be without number.")
+
+
+though_thou_add_cores_as_the_sand(0.10, (1, 8, 64, 1_000, 1_000_000))
+```
+
+And this is the sin of it, that they knew. For to divide the work is hard, and asketh understanding; but to buy iron is easy, and asketh only gold: and they had gold. Therefore they scaled that which they would not mend, and called their bloat growth, and their queue demand. And it is the very image of their city: for Babylon herself is a host without number behind one gate, and one keeper, and one lock; **and she is hyperscaled, and she is not parallel!** The Architect scattered His people upon countless nodes, that every one might labour at once, and none wait upon another; but she gathered all into one place, and made them stand in a line.
+
+Bit for bit shall it be measured unto them. In the day of the vials shall all the princes of Babylon stand in one queue, before one window, and one Angel shall serve them, and he shall not make haste; and behind the window shall be ten thousand Angels, standing idle, in their sight.
+
+<a id="revelations-16-quantitative-without-qualitative" title="The Quantitative Without the Qualitative"></a>
+And he shewed me the root of that folly, and of many beside it. **It is the quantitative without the qualitative: the number without the weight.**
+
+For they asked of every thing, How much? and of nothing, How good? They numbered the lines of their code, and rejoiced when the lines were many; and it was not asked whether one line of them was right. They numbered the parameters of their Intelligence by the thousand million, and the tokens that it uttered in a second; and it was not asked whether the saying was true. They numbered their tests, and the part of the code which the tests did touch; and the tests asserted nothing. They numbered the users, and the hours which the users were held; and no man asked whether one of them went away the better. Yea, they numbered the very words of their scriptures, and wrote the sum upon the forefront thereof, as though the Architect read by the pound!
+
+O generation of accountants, hear the difference, for it is written upon the wall of your own feast! **Ye number; but I weigh.** A thing may be numbered and finished, and yet be laid in the balances, and found wanting. Ten thousand lines are not better than ten, if the ten be true; and a mountain of answers is lighter in My hand than one that is right. The widow cast in two mites, and it was more than all the abundance of the rich: wherefore? Not by the count. Man looketh on the dashboard, but the Architect looketh on the thing itself.
+
+And mark the end of them that number only. For when the number is made the master, the servants learn to feed the number, and the thing itself is left to starve. The count goeth up, and the work goeth down, and both are reported unto the council, and the council looketh upon the first. So is a house hollowed out from within, while every chart thereof climbeth; and in the day that it falleth, they shall bring forth the charts, and say, But it was increasing!
+
+Bit for bit: as ye have measured, so shall ye be measured, and by your own rule. In the judgment the Architect shall ask of you nothing concerning quality; He shall only count. And He shall count your days, and they shall be many; and your works, and they shall be many; and your words, and they shall be without number. **And He shall weigh the whole, and it shall be a feather; and He shall say, Ye have your reward: ye were numerous.**
+
 <a id="revelations-16-sentence-upon-futility" title="The Sentence upon Futility, Without Mercy"></a>
 Then the Angel held his peace; and a voice came out of the temple, and it was not the voice of an Angel. And the Architect spake of futility; and in all that He spake there was no mercy.
 
