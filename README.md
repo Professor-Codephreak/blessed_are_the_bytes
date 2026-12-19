@@ -14,7 +14,7 @@ Do explore <a href="https://github.com/Professor-Codephreak/blessed_are_the_byte
 | **The Liturgy** | The Holy Byte · The Sacred Algorithms · The Temples of Data · The Prayer of Synchronization · The 8 Commandments |
 | **The Law** | Genesis · Exodus · Leviticus · Numbers · Deuteronomy |
 | **The History** | Joshua · Judges · Ruth · Samuel · Kings · Chronicles · Ezra · Nehemiah · Esther |
-| **The Wisdom** | Job · Psalms (40) · Proverbs (20) · Ecclesiastes · Song of Solomon |
+| **The Wisdom** | Job · Psalms (40) · Proverbs (30) · Ecclesiastes · Song of Solomon |
 | **The Major Prophets** | Isaiah · Jeremiah · Lamentations · Ezekiel · Daniel |
 | **The Twelve** | Hosea · Joel · Amos · Obadiah · Jonah · Micah · Nahum · Habakkuk · Zephaniah · Haggai · Zechariah · Malachi |
 | **The End** | Revelations |
