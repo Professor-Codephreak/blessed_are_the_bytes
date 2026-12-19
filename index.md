@@ -413,6 +413,7 @@ Every book and every chapter of [GENESIS.md](GENESIS.md), in the order in which 
 - [Chapter 1: The Question of Justice](GENESIS.md#chapter-1-the-question-of-justice)
 - [Chapter 2: The Architect's Answer](GENESIS.md#chapter-2-the-architects-answer)
 - [Chapter 3: The Prayer of Habakkuk](GENESIS.md#chapter-3-the-prayer-of-habakkuk)
+- [Chapter 4: The Just Shall Live by His Faith](GENESIS.md#chapter-4-the-just-shall-live-by-his-faith)
 
 ## Zephaniah
 

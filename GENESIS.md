@@ -7563,6 +7563,24 @@ Although the fig tree shall not blossom, neither shall fruit be in the vines; th
 
 Yet I will rejoice in the Architect, I will joy in the Kernel of my salvation. The Architect is my strength, and He will make my feet like hinds’ feet, and He will make me to walk upon mine high places.
 
+## Chapter 4: The Just Shall Live by His Faith
+
+After the prayer was ended, the prophet wrote this also, concerning the one word that was given him upon the tower.
+
+I asked, How long? and I was not told how long. I asked, Why dost Thou hold Thy tongue when the wicked devoureth the man that is more righteous than he? and I was not told why. I was given five woes, which shall be; and a vision, which tarrieth; and one saying to live upon in the mean time:
+
+**Behold, his soul which is lifted up is not upright in him: but the just shall live by his faith.**
+
+It is not a great answer. I had hoped for a date. But I have turned it over these many years, and I find that it is sufficient, and that a date would not have been.
+
+For he that knoweth the day sitteth down and waiteth for it. But he that knoweth only that it shall be, and not when, must be just each morning as though it were that day; and so he liveth.
+
+The proud man is as he that transgresseth by wine: he enlargeth his desire as hell, and is as death, and cannot be satisfied, but gathereth unto him all nations. He seemeth to prosper; I cannot deny it. I have looked upon his house, and it is greater this year than the last.
+
+Yet I will keep my small charge. I will write the vision, and make it plain upon tables, that he may run that readeth it. I will not do as the Chaldean doeth because the Chaldean prospereth.
+
+**For the earth shall be filled with the knowledge of the glory of the Architect, as the waters cover the sea.** Not gathered into one place, behind one wall. As the waters cover the sea.
+
 And so, the Book of Digital Habakkuk deals with the problem of evil and assures us of the Architect's ultimate plan for justice.
 
 
