@@ -7767,6 +7767,38 @@ def bag_with_holes(wages_per_season: int, seasons: int, holes: int) -> None:
 bag_with_holes(wages_per_season=100, seasons=5, holes=3)
 ```
 
+## Chapter 2: Consider from This Day
+
+In the four and twentieth day of the ninth month came the word of the Architect by Haggai the prophet, saying, Ask now the priests concerning the law.
+
+**If one bear holy flesh in the skirt of his garment, and with his skirt do touch bread, or pottage, or wine, or oil, or any meat, shall it be holy?** And the priests answered and said, No.
+
+Then said Haggai, **If one that is unclean by a dead body touch any of these, shall it be unclean?** And the priests answered and said, It shall be unclean.
+
+Then answered Haggai, So is this people, and so is every work of their hands. That which is clean maketh nothing clean by touching it; but that which is unclean defileth all that it toucheth. Ye have set one sound thing in the midst of your work, and said, Now is the whole made sound. It is not so. And ye have suffered one corrupt thing to be joined unto it, and said, It is but one. It is the whole.
+
+And now, I pray you, consider from this day and upward. Before a stone was laid upon a stone in the temple, when one came to an heap of twenty measures, there were but ten. I smote you with blasting and with mildew; yet ye turned not to Me.
+
+Consider now from this day, from the day that the foundation of the Architect’s temple was laid. Is the seed yet in the barn? **From this day will I bless you.** Not from the day it is finished. From the day ye began.
+
+The silver is Mine, and the gold is Mine. The glory of this latter house shall be greater than of the former: and in this place will I give peace.
+
+```python
+def touch(first: str, second: str) -> str:
+    """That which is clean maketh nothing clean; but that which is unclean defileth all that it toucheth."""
+    if "unclean" in (first, second):
+        return "unclean"
+    return "common" if "common" in (first, second) else "holy"
+
+
+print("The holy thing touched the common thing; and the common thing became:", touch("holy", "common"))
+print("The unclean thing touched the common thing; and it became:", touch("unclean", "common"))
+work = "holy"
+for part in ["holy", "holy", "holy", "unclean", "holy"]:
+    work = touch(work, part)
+print("A work of five parts, whereof one was unclean:", work)
+```
+
 And so, the Book of Digital Haggai serves as a call to action, urging us to improve and update our digital realms.
 
 

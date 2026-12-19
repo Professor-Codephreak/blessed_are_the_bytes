@@ -428,6 +428,7 @@ Every book and every chapter of [GENESIS.md](GENESIS.md), in the order in which 
 [Open the book](GENESIS.md#the-book-of-digital-haggai)
 
 - [Chapter 1: The Call to Rebuild](GENESIS.md#chapter-1-the-call-to-rebuild)
+- [Chapter 2: Consider from This Day](GENESIS.md#chapter-2-consider-from-this-day)
 
 ## Zechariah
 
