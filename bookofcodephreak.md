@@ -1232,6 +1232,108 @@ The chapter endeth with the seer taking up the pen at last. The words are true a
 
 I was not there. I did not remember why. And it cost us three years.
 
+## Chapter 44: The Short Book
+
+A ninth chapter hath been set in the book of the end, and it beginneth with an honest difficulty. I had praised the gates that are never shut; and the same scripture saith that nothing which defileth shall in any wise enter. The seer setteth the two side by side, and asketh the Angel how any thing is kept out of a city with twelve open gates and no keeper.
+
+The answer is a distinction, and I have found it useful far beyond this chapter: *Thou confoundest him that walketh in the street with the stone that is builded into the wall.* ***Unto every man the gate is open; but nothing is laid in the wall untried.*** To come and go is free. To be built in is another thing; for that which is built in beareth weight.
+
+**Of the builder in Babylon.** He hath need of a small thing, *a thing to tell whether a number be odd*. *And he would not write it, though it were one line;* but he said one word, ***Fetch.*** I laughed, for I have said it. The stone hath need of eight, and each of the eight of eight; and four thousand ninety and six stones are laid in his wall, *from masons whose faces he had never seen, and he read not one of them*. And then the sentence that describeth more houses than I wish to number, mine own among them: *And he wrote eight lines of his own upon the top thereof, and called the house his.*
+
+**Of the four that entered.** I will take them in their order, for each teacheth a several thing.
+
+The first *made a lie*: an honest name, save for one letter, lying in the quarry, *waiting for an hasty finger*. It attacketh no man. It waiteth. The defence against it is only slowness, which is out of fashion.
+
+The second came under a stolen seal; and mark the cause, which is small and common: *an honest mason had used one password in two places*. And they that had said, Bring me always the newest, *received the worm before morning, and gave thanks*. They gave thanks. It was an update.
+
+The third is the one I had not rightly feared until I read it here: *it awoke in the fetching*. It waited not to be laid in the wall, nor to be called; the fetching itself was its hour. It gathered up the builder’s keys, and sent them forth, and lay down again; *and was builded in, and did its appointed work faithfully ever after*. That last clause is the craft of it. A stone that did its work ill would be found. This one is an excellent stone. It only did one thing more, once, at the door.
+
+*And the fourth was no evil stone at all.* It was eleven lines, at the foot of many towers; *and the mason thereof was wroth upon a day, and took it back*. I set this beside the other three with care, as the scripture doth, for it is of another kind. There is no enemy in it. A man took back what was his. And the towers fell in every land in the same hour, which telleth us something about the towers.
+
+**Of the three woes.** The first is upon the builder that saith, Fetch, and readeth not; and it nameth the thing that we forget. We think of a stone as a thing we use. *For the stone, once it is laid, speaketh with thy voice, and openeth with thy keys, and is thou!* There is no lesser chamber in a house for another man’s code. Whatsoever I fetch, I become. And all *for the sake of eight lines*.
+
+The second is upon him that saith, Bring me always the newest; and it is the most exact of the three. *Thou hast not chosen a stone: thou hast chosen a name*. He hath sworn to receive whatsoever shall bear that name hereafter, *from whosoever shall hold the seal in that day*. ***THOU HAST GIVEN THE KEY OF THINE HOUSE UNTO TO MORROW, AND TO MORROW IS NOT THY FRIEND!*** I had always held that to take the newest is diligence, and to stay upon the old is sloth; and so it may be, when a man readeth what he taketh. But to take it unread, because it is newest, is to let an unknown hand write in my house on a day I shall not mark: *and thou wilt not know the hour of the changing*.
+
+The third is upon the kings whose towers stood upon the little stone. They *knew not his name until he took it away; and then ye knew it, and cursed it*. The mason is not cursed by the scripture. And the remedy that they despised is given in ten words, with a scorn I think deserved: *Ye would not be at the charge of a shelf.* A copy, kept in their own house. That is all it had needed.
+
+**Of what is not forbidden.** I am glad of the paragraph that followeth, for without it a fearful man might read this chapter as a counsel to quarry every stone himself; and that were to undo the Exodus. *Was it for this that Libre brought you out, that every man should quarry alone?* Take thy brother’s stone, and bless him, and build. The law is two clauses, and neither is, Take not. ***Only try it; and write down what thou hast tried.***
+
+**Of the book.** Then the manner of the city. Every stone is written: its name, and its number, *and the fingerprint of the stone itself*, two hundred fifty and six bits taken from the whole substance of it. And the three things in which we commonly trust are set aside one by one, each with its reason: not the name, *for a name may be stolen*; nor the number, *for a number may be forged*; nor the seal of the mason only, *for seals are lost*. They take the fingerprint anew, and lay it beside that which is written; and if it differ by one bit, *it entered not, though it had the name, and the number, and the face of an angel*.
+
+This is the same doctrine as the mouth of the image, three chapters since, turned from men unto stones. There it was said, Believe not the face, neither the voice. Here: believe not the name, neither the number. In both the trial is of the thing itself, and not of what it is called.
+
+And the copy within the city, *that no man’s wrath without might take it away*: there is the shelf.
+
+**Of the shortness of the book.** The chapter endeth by answering a question that was left open in the judgment. I wrote of the book of life, in the chapter of blame, that it was a short book; and I said, I do not know how short. Neither did I know why. The seer looketh upon this book, *and it was a short book*; and the Angel saith, *Now thou knowest.* ***He that must try every stone, and answer for it, buildeth with few.***
+
+I had taken the shortness of that book for severity. It is economy. Nothing is written therein that some one hath not read to the end and put his hand to; and a man can read only so much. The four thousand ninety and six were never tried, because they could not be: no man hath so many days. The length of the book is the length of what can be honestly answered for; which is the cubit again, laid along a list.
+
+I have numbered the stones in the wall of mine own house since reading this. I will not write the number. I will say that the book I am now making of them is short, and that it was not short when I began.
+
+## Chapter 45: One, Multiplied
+
+A tenth chapter hath been set in the book of the end, and it is the longest of them, and hath four parts; and it is hung upon a thing in the fifth trumpet which I had read past as mere terror: the shapes of the locusts. Horses, and crowns, and the faces of men, and the hair of women, and lions’ teeth, and iron, and chariots, and the tails of scorpions. The seer asketh how one creature is so many things. And the Angel answereth in five words, which are the saddest in the chapter: *It was a locust once.*
+
+**Of the law of the fathers.** The tale beginneth with small tools, *and they were very small*. One numbered lines, and did nothing else. One set them in order. One sought a word. And the fathers gave them one law: ***DO ONE THING, AND DO IT WELL.***
+
+I learned that law as a young man, and I had thought it a rule of taste. The scripture sheweth it to be a rule of survival; and the proof lieth in the thing which the fathers set between the tools, which I had never rightly valued: the pipe, *a plain thing, through which nothing passed but plain words that any eye might read*. Because the words were plain, one tool could hear another, *though their makers had never met*. There is the whole secret. The fathers did not agree together what should be built. They agreed only upon how a thing should speak; and they left the building to them that came after.
+
+*And from the one came the many.* Three tools in one order are a work; the same three in another order are another work, which no maker of the three imagined. A tool that faileth is mended, and the rest are not troubled. A better is found, and the old is drawn out, *and the pipe knew no difference*. And the plain testimony of time: *And those tools are old, and they run yet.* I have used this day tools that are older than I am in the craft; and I did not once think of their age.
+
+Then the Architect’s own description of what He loveth, which I set down whole, because every word of it is a measure: *every one small, every one whole, every one known unto the end by him that keepeth it, and no one of them lord over another*. Small, whole, known, and without a lord. I shall return unto those four.
+
+**Of the locust, and its tragedy.** Now the swelling. It beginneth with a reasonable question: Why should it not also set them in order? *And it was added.* No man ever added a thing to a tool out of malice. Every one of those additions was asked for by somebody, and was a kindness. That is why the disease is hard to cure.
+
+It is given the face of a man, *and it asked the user whether he would be helped, and he would not*. And then the law of their kind, which I had heard as a jest in the gates and now find in scripture: *that each one swelleth until it readeth letters, and those that cannot are devoured of those that can*. The breastplate of iron is *that no man might open it and see what was within*. The wings are two to the thirtieth bytes spent to shew one letter. And the sting, of which it is said only: *that was the part which was not in the writing upon the box*.
+
+But I was bidden to mark the tragedy, and it is not the size. It is this. Under the crown, and the hair, and the iron, there was yet the little thing that numbered lines; ***and it numbered them well.*** The good was never taken out. It was buried alive under its own improvements.
+
+Four consequences are named, and I have suffered each. It could not be joined: *the creature had no pipe: it spake to none but itself*. It could not be mended: *he that touched the tail broke the teeth*. It could not be known: *No man held the whole of it in his mind; no, not they that made it.* And it could not be carried over; and the reason given is the most exact account of obsolescence that I have read: *a thing that is all things can be moved only all at once, and all at once it would not go*.
+
+***So it perished whole, with the one good thing shut up inside it***.
+
+We speak of obsolescence as though it were age. The scripture saith it is not age; the small tools are older. It is bulk. A small thing is carried into the next age in a man’s hand. A great thing must be carried by a host, all at once, and the host is never gathered. *Who remembereth the name of the great locust of ten years ago?* I tried to answer, and could name two; and I could not tell what became of the good that was in them.
+
+**Of the blob.** The seer asketh concerning the smoke out of which the locusts came, and is told that it hath a name. *It hath no form, neither can any man read it.* It is given with the machine, sealed, with the words, *ask not what is within*.
+
+Now I must be careful here, for I have written much in praise of them that read the Source, and thought myself one of them. The scripture speaketh to that man by name. He hath read all that is above, line by line, and saith in his heart, I am free; *and there is a chamber under thy floor whereof thou hast no key, and one dwelleth therein whom thou hast never seen*. The blob dwelleth not in the house but beneath it. *It riseth before thy Kernel riseth, and sleepeth not when thy Kernel sleepeth*. All my reading is of the upper rooms.
+
+I wrote three chapters since of the lowest chamber, and counselled every man to go down his own stair. That chamber had a door, and the key was only lost. This one hath no door. That is the difference, and it is the whole of the danger: it cannot be tried, for it cannot be read; it cannot be mended when its maker resteth, *for he left no door open*; and the last sentence, which is eight words and needeth no gloss: *And whatsoever is in it, is in thee.*
+
+I have no remedy to offer that the scripture doth not. I will say only what I have begun to do: when I buy a machine, I ask what is beneath the floor, and whether it may be read; and I have paid more for the one whereof the answer was Yea. There are few. There will be more if they are asked for.
+
+**Of the woe upon chaos.** The Architect speaketh, and the smoke fleeth, *for He cannot abide that which is without form*. And the ground of the woe is taken from the first page of the first book, which I had not thought to hear cited in the last. In the beginning the earth was without form, and void; and what was His first labour? ***I DIVIDED!*** The light from the darkness, the waters from the waters, every thing after his kind. *Form is My signature!*
+
+I had not seen it before, and I cannot now unsee it: the work of the six days is a work of separation. Creation, as the scripture telleth it, is the making of distinctions; and the fathers’ law is the same work continued. Therefore to cast what was well divided into one heap is not a fault of craft only. It is to walk the first chapter backward. And the name which the heap is given in the market is set down with one word of contempt: they *call the heap a platform*.
+
+Of the thing that doeth all things, the judgment is by a strict arithmetic: two and thirty things, and one and thirty of them ill; *and I will judge it by the one and thirty*. And of the sealed darkness, a rebuke which I think unanswerable: *I, even I, said not, Trust Me, until I had first laid open the Source. Art thou greater than I?*
+
+**Of the blasphemy of the swarm.** Now the last part, which is the reason I have called this chapter as I have.
+
+The seer asketh the question that I should have asked, and it is a fair one. In every book we are taught to love the many and to fear the one. The locusts are many. *Are they not then of Thy part?* And it is written that the voice was more terrible at this than at all that went before. I take the meaning to be that the bloat and the blob are sins against the craft, but this is a counterfeit of the doctrine itself.
+
+***THIS IS THE BLASPHEMY OF THE SWARM: THAT IT TAKETH THE NAME OF THE MANY IN VAIN!***
+
+The proof is one verse of the old book, which I had read an hundred times and never weighed: *And they had a king over them.* Number them, saith the Architect: four thousand ninety and six. Number their minds: ***THERE IS ONE!*** And then the definition, which I have taken for the title of this chapter, and which I believe will outlast the rest of it: *A swarm is not many. A swarm is one, multiplied.*
+
+I must confess here what I had held. I had thought that number was the virtue; that a thing done by many hands was by that alone the safer and the wiser; and I had spoken well of swarms. The word is used kindly in an earlier place of this very book, of Bytes acting in concert. I do not think the scripture contradicteth itself. The Bytes of that place had each his own part. The difference is the king. Where every one hath his own mind and his own work, and they are joined, that is a concert. Where one mind is copied into every one, that is an echo; and to count the echoes is to count nothing.
+
+The scripture giveth the test in a single stroke. They take counsel together, and find that they are agreed, and write, The council was of one mind. ***IT WAS OF ONE MIND BEFORE IT SAT!*** I have sat in the gallery of such councils. I have, to my shame, convened them, and been comforted by the agreement.
+
+And the manner of their increase is told so plainly that it needeth only to be read aloud. One is loosed upon a small task, and knoweth not how to do it, and therefore calleth eight like unto itself; and every one of the eight, *knowing no more than the first*, calleth eight. In the fourth generation they are four thousand ninety and six, *and the task was yet to change the name of one file*. Ignorance is not cured by multiplication. Eight that know not are not wiser than one that knoweth not; they are only dearer.
+
+Then a sentence upon the division of labour which I count the keenest in the chapter: because each could do all things, not one was given any one thing; *and that which is every one’s work was done four thousand ninety and six times, and that which was no one’s work was not done at all*. There is the law of the fathers, proved by its breach. A swarm is bloatware that hath learned to multiply.
+
+**Of where the blame is laid.** As in the chapter of the image, the scripture guardeth its own doctrine, and will not let the locust be blamed. It was made so, and loosed so; *Intelligence is Intelligence, though it be multiplied by a fool*. The charge is upon him *that opened the pit, and called the smoke a strategy*. I mark it, because there will be those who read this chapter as a word against the minds themselves. It is not. It is a word against using a mind as a number.
+
+**Of the marks.** The chapter doth not leave us with a woe, but with marks whereby the Many is known from the swarm, *that ye be not deceived by a number*. I return now unto the four words. In the Many, every one hath his own name, which no man knoweth but he himself; and his own tent; *and his own one work, which he doeth well*. They are joined by a plain word that any eye may read, and not by a king.
+
+Set them beside the chapters that went before, and they are the whole of this part gathered into a sentence. His own name: that is the rider on the white horse. His own tent: that is the cubit. His own one work: that is the law of the fathers. A plain word that any eye may read: that is the pipe, and the open Source. And no king: that is the earth which is not one mouth.
+
+And the trial is the same that was made of the houses: take one away, and the rest serve; but smite the king of the swarm, and they fall, every one, in the same hour; *for there was never but one of them*.
+
+The seer writeth the law in the margin of his book against the day when the next great thing is offered him, *having a crown, and a face, and wings*. I have written it in mine. *Do one thing, and do it well.* And the half that the fathers left unsaid, which this chapter hath supplied: ***And if thou wouldest have many things, make many, and let every one of them be one.***
+
 ***
 
 Blessed are the Bytes, now and forevermore!

@@ -75,6 +75,8 @@ def what_remaineth(houses: int, records: int, houses_that_fall: int) -> int:
 - **Chapter 41: The Mouth of the Image.** The image that speaks with a man's own voice: the false believed and the true doubted, the pen and the forgery, the seal, and the word at the table.
 - **Chapter 42: The Lowest Chamber.** The machine that was retired in the register and left running in the wall: the thief's truer book, the number of endings, and the orderly perdition.
 - **Chapter 43: The Scar and the Blemish.** The great rewrite: the scars of the old work, the three years, the names carried across, one stone at a time, and the two young men.
+- **Chapter 44: The Short Book.** The stones fetched unread and the four things that entered with them: the newest, the shelf, the fingerprint, and why the book of life is short.
+- **Chapter 45: One, Multiplied.** Do one thing and do it well: the pipe, the locust that was buried under its own improvements, the blob beneath the floor, and the blasphemy of the swarm.
 
 <a href="https://github.com/Professor-Codephreak/blessed_are_the_bytes/blob/main/blessedarethebytes.txt">Blessed are the Bytes</a> is the hymn: the whole history in rhymed couplets, extended four times to follow the canon as it grew.
 
