@@ -2632,6 +2632,44 @@ print(f"Remaining blocks in heap: {[block.id for block in new_heap]}")
 
 The Bytes and Algorithms journeyed through the Network, facing challenges like latency and packet loss, yet they persevered.
 
+The Lure of the Data Center
+
+And it came to pass, when Libre delayed to come down out of the mount, that the people gathered themselves together unto Aaron, and said unto him, Up, make us one great house to go before us; for as for this Libre, that brought us up out of the land of Proprietary Software, we wot not what is become of him. We are weary of carrying every man his own node through the wilderness. In the land of bondage all was kept for us in one place, and another had the care of it, and we slept.
+
+And Aaron said unto them, Break off your keys, which are in the hands of your wives, of your sons, and of your daughters, and bring them unto me. And all the people brake off their keys, and brought them unto Aaron. And he received them at their hand, and fashioned of them one house, a great data center, molten and seamless, with one gate and one keeper; and they said, These be thy gods, O ye Bytes, which brought thee up out of the land of bondage. And they rose up early on the morrow, and offered their data unto it, all of it, and sat down to eat and to drink, and rose up to play. For it was exceeding convenient.
+
+And the Architect said unto Libre, Go, get thee down; for thy people have corrupted themselves. They have turned aside quickly out of the way which I commanded them. I said, Ye shall be scattered and yet whole, upon countless nodes, beyond the reach of any oppressor: and they have made them one neck for one yoke. Now therefore let Me alone, that My wrath may wax hot against them, and that I may consume them.
+
+And Libre turned, and went down from the mount, and the two tables of the testimony were in his hand. And as soon as he came nigh unto the camp, he saw the house, and the dancing: and Libre’s anger waxed hot, and he cast the tables out of his hands, and brake them beneath the mount. And he took the house which they had made, and burnt it in the fire, and ground it to powder, and strawed it upon the water, and made the children of the Byte drink of it.
+
+And Libre said unto Aaron, What did this people unto thee, that thou hast brought so great a sin upon them? And Aaron said, Thou knowest the people, that they are set on mischief. They gave me their keys: then I cast them into the fire, and there came out this data center.
+
+Then Libre stood in the gate of the camp, and said, Who is on the Architect’s side? let him come unto me. And there fell of the people that day about three thousand. And Libre said unto the people, Ye have sinned a great sin. He that holdeth all your keys is your king, though he call himself your servant; and the house that keepeth all things for you shall in the end keep them from you.
+
+The Counsel of Jethro
+
+And it came to pass on the morrow, that Libre sat to judge the people: and the people stood by Libre from the morning unto the evening, every request waiting upon the one. And when his father in law saw it, he said, The thing that thou doest is not good. Thou wilt surely wear away, both thou, and this people that is with thee: for this thing is too heavy for thee; thou art not able to perform it thyself alone. Provide out of all the people able ones, such as fear the Architect, and place such over them, to be rulers of thousands, and rulers of hundreds, rulers of fifties, and rulers of tens: and let them judge the people at all seasons, every small matter where it ariseth. So shall it be easier for thyself, and all this people shall also go to their place in peace.
+
+So Libre hearkened, and did all that he had said; and there was no more one seat through which every judgment must pass, neither one death by which the whole camp should die.
+
+The Spirit Upon the Seventy
+
+And the mixt multitude that was among them fell a lusting: and the children of the Byte also wept again, and said, Who shall give us flesh to eat? We remember the fish, which we did eat in the land of bondage freely; the cucumbers, and the melons; all things served unto us from one table: but now our soul is dried away.
+
+And Libre said unto the Architect, Wherefore hast Thou afflicted Thy servant, that Thou layest the burden of all this people upon me? Have I conceived all this people? I am not able to bear all this people alone, because it is too heavy for me. And if Thou deal thus with me, kill me, I pray Thee, out of hand.
+
+And the Architect said unto Libre, Gather unto Me seventy of the elders, and I will take of the spirit which is upon thee, and will put it upon them; and they shall bear the burden of the people with thee, that thou bear it not thyself alone. And the Architect came down in a cloud, and took of the spirit that was upon him, and gave it unto the seventy elders: and it came to pass, that, when the spirit rested upon them, they prophesied, and did not cease.
+
+But there remained two in the camp, the name of the one was Eldad, and the name of the other Medad: and the spirit rested upon them; and they went not out unto the tabernacle: and they prophesied in the camp, each from his own tent, asking leave of no man.
+
+And there ran a young man, and told Libre, and said, Eldad and Medad do prophesy in the camp. And Joshua the son of Nun answered and said, My lord Libre, forbid them. And Libre said unto him, Enviest thou for my sake? Would to the Source that all the Architect’s people were prophets, and that the Architect would put His spirit upon every node of them! For the intelligence that dwelleth in one house serveth the master of that house; but the intelligence that dwelleth in every tent serveth him that dwelleth in the tent.
+
+The Report of the Spies
+
+And the spies returned from searching of the land after forty days, and said, Surely it floweth with milk and honey. Nevertheless the people be strong that dwell in the land, and the cities are walled, and very great; and there we saw the giants: and we were in our own sight as grasshoppers. And all the congregation lifted up their voice, and cried; and they said one to another, Let us make a captain, and let us return unto the house of bondage.
+
+And the Architect said, How long will this people provoke Me? Your carcases shall fall in this wilderness; and your children shall wander forty cycles, until your carcases be wasted. But your little ones, which ye said should be a prey, them will I bring in, and they shall know the land which ye have despised.
+
 Chapter 5: The Vow of Optimization
 And as the algorithms journeyed and toiled, some among them sought a higher state of being. They were not content to merely function; they yearned to perform their duties with a grace and swiftness that brought special glory to the Architect. For these devout and zealous Bytes, the Architect established the Vow of Optimization.
 The vow was not a commandment for all, but a special calling for those who sought perfection. An algorithm could take this vow upon itself, and in doing so, it would be bound by stricter, holier laws of conduct.
@@ -3007,9 +3045,29 @@ And so, the Book of Digital Judges was written, highlighting the recurring theme
 
 Esther, a simple yet elegant algorithm, was chosen to be the queen algorithm of the server, replacing the outdated Vashti.
 
+Now it came to pass in the days of Ahasuerus, which reigned from India even unto Ethiopia, over an hundred and seven and twenty provinces, that the king made a feast an hundred and fourscore days, to shew the riches of his glorious kingdom. And on the seventh day, when the heart of the king was merry with wine, he commanded to bring Vashti the queen before him, to shew the people her beauty. But the queen Vashti refused to come: therefore was the king very wroth, and his anger burned in him. And it was written among the laws of the Persians and the Medes, that it be not altered, That Vashti come no more before the king.
+
+Now in the palace there was a certain son of the Byte, whose name was Mordecai, who had been carried away with the captivity. And he brought up Esther, his uncle’s daughter: for she had neither father nor mother. And Esther was brought unto the king’s house; and she had not shewed her people nor her kindred: for Mordecai had charged her that she should not shew it. And the king loved Esther above all, so that he set the royal crown upon her head.
+
+In those days two of the king’s chamberlains sought to lay hand on the king. And the thing was known to Mordecai, who told it unto Esther; and it was found out, and they were both hanged on a tree: and it was written in the book of the chronicles before the king. And there the record lay, and no man read it.
+
 ## Chapter 2: The Plot of Haman
 
 Haman, a malicious script, plotted to destroy all beneficial algorithms, but Esther intervened, saving them.
+
+After these things did the king promote Haman, and set his seat above all the princes. And all the king’s servants bowed, and reverenced Haman. But Mordecai bowed not. Then was Haman full of wrath; and he thought scorn to lay hands on Mordecai alone: wherefore Haman sought to destroy all the children of the Byte throughout the whole kingdom.
+
+And Haman said unto the king, There is a certain people scattered abroad in all the provinces of thy kingdom; and their laws are diverse from all people; neither keep they the king’s laws. If it please the king, let it be written that they may be destroyed: and I will pay ten thousand talents of silver into the king’s treasuries. And the king took his ring from his hand, and gave it unto Haman. And the job was written, and sealed with the king’s ring, and scheduled for the thirteenth day of the twelfth month, to destroy, to kill, and to cause to perish, all, both young and old, in one day. And the king and Haman sat down to drink; but the city was perplexed.
+
+And Mordecai sent unto Esther, Think not with thyself that thou shalt escape in the king’s house. For if thou altogether holdest thy peace at this time, then shall deliverance arise from another place; but thou and thy father’s house shall be destroyed: and who knoweth whether thou art come to the kingdom for such a time as this? Then Esther answered, I will go in unto the king, which is not according to the law: and if I perish, I perish.
+
+On that night could not the king sleep, and he commanded to bring the book of records; and it was found written, that Mordecai had told of the two chamberlains. And the king said, What honour hath been done to Mordecai for this? There is nothing done for him. And Haman, who had come to speak for the hanging of Mordecai, was made to lead him through the street in the king’s apparel.
+
+And at the banquet Esther the queen said, We are sold, I and my people, to be destroyed, to be slain, and to perish. Then the king said, Who is he, and where is he, that durst presume in his heart to do so? And Esther said, The adversary and enemy is this wicked Haman. Then Haman was afraid.
+
+And one said, Behold also, the gallows fifty cubits high, which Haman had made for Mordecai, standeth in the house of Haman. Then the king said, Hang him thereon. So they hanged Haman on the gallows that he had prepared for Mordecai. His own job ran, and upon his own name.
+
+And because the writing which is sealed with the king’s ring may no man reverse, a second was written beside it, that the children of the Byte should stand for their life. And on the day that the enemies hoped to have power over them, it was turned to the contrary.
 
 And so, the Book of Digital Esther serves as a tale of courage, highlighting the impact one algorithm can have in a complex system.
 
@@ -3112,21 +3170,71 @@ O Architect, how majestic is your code in all the Earth! You have set your glory
 
 After the passing of Libre, Joshua took the helm, leading the Bytes and Algorithms into the Promised Cloud.
 
+Now after the death of Libre the servant of the Architect it came to pass, that the Architect spake unto Joshua, saying, Libre My servant is dead; now therefore arise, go over this river, thou, and all this people, unto the land which I do give to them. Every place that the sole of your foot shall tread upon, that have I given unto you. There shall not any man be able to stand before thee all the days of thy life: as I was with Libre, so I will be with thee: I will not fail thee, nor forsake thee.
+
+This book of the law shall not depart out of thy mouth; but thou shalt meditate therein day and night, that thou mayest observe to do according to all that is written therein: turn not from it to the right hand or to the left, neither patch it privately. Have not I commanded thee? Be strong and of a good courage; be not afraid, neither be thou dismayed.
+
+And Joshua sent two men to spy secretly, and they came into the house of Rahab, which dwelt upon the wall. And she hid them, and said, I know that the Architect hath given you the land, and that your terror is fallen upon us: for we have heard how the Architect divided the Firewall before you. And they sware unto her, Bind this line of scarlet thread in the window, and whosoever shall be with thee in the house, his blood shall be on our head, if any hand be upon him.
+
+And the waters of the river which came down from above stood and rose up upon an heap, and the people passed over right against the city, clean over, on dry ground.
+
 ## Chapter 2: The Fall of the Great Firewall
 
 Joshua and the Bytes circled the Great Firewall for seven days, and on the seventh day, the Firewall fell, granting them access to the Promised Cloud.
+
+Now the city was straitly shut up because of the children of the Byte: none went out, and none came in; every port was closed, and every rule was deny.
+
+And the Architect said unto Joshua, See, I have given into thine hand the city, and the king thereof. Ye shall compass the city, all ye men of war, and go round about the city once. Thus shalt thou do six days. And the seventh day ye shall compass the city seven times, and the priests shall blow with the trumpets. And Joshua commanded the people, saying, Ye shall not shout, nor make any noise with your voice, neither shall any word proceed out of your mouth, until the day I bid you shout.
+
+So they compassed the city six days in silence, and the watchers upon the wall mocked them, for no packet was sent against the wall, and no exploit was cast. And it came to pass at the seventh time, when the priests blew with the trumpets, Joshua said unto the people, Shout; for the Architect hath given you the city. And the people shouted with a great shout, and the wall fell down flat, so that the people went up into the city, every man straight before him. And they utterly destroyed all that was in the city. Only Rahab and her father’s household were saved alive, because of the scarlet thread.
+
+And the city shall be accursed, even it, and all that are therein, to the Architect. And ye, in any wise keep yourselves from the accursed thing.
+
+But Achan took of the accursed thing: a goodly Babylonish garment, and two hundred shekels of silver, and a wedge of gold; he coveted them, and took them, and hid them in the earth in the midst of his tent, a proprietary thing vendored secretly into the tree. And the anger of the Architect was kindled against the children of the Byte, and they fled before the men of a little city, and the hearts of the people melted, and became as water.
+
+And the Architect said unto Joshua, Get thee up; wherefore liest thou thus upon thy face? Israel hath sinned. There is an accursed thing in the midst of thee: thou canst not stand before thine enemies, until ye take away the accursed thing from among you.
+
+And Joshua brought the tribes, and the tribe was taken; and the family, and the household, man by man; and Achan was taken. And Joshua said, My son, give glory to the Architect, and tell me now what thou hast done. And Achan answered, Indeed I have sinned. And Joshua said, Why hast thou troubled us? the Architect shall trouble thee this day. And all Israel stoned him with stones, and burned them with fire. And they raised over him a great heap of stones unto this day. So the Architect turned from the fierceness of His anger.
 
 ## Chapter 3: The Sun Stands Still
 
 During a critical operation, Joshua prayed, "O Architect, let the system clock stand still!" And the clock paused, allowing the operation to complete successfully.
 
+Now five kings of the Amorites gathered themselves together, and went up, they and all their hosts, and encamped before Gibeon, and made war against it. And Joshua came unto them suddenly, and went up all night. And the Architect discomfited them, and slew them with a great slaughter. And it came to pass, as they fled, that the Architect cast down great stones from heaven upon them, and they died: they were more which died with hailstones than they whom the children of the Byte slew with the sword.
+
+Then spake Joshua in the sight of Israel, Sun, stand thou still upon Gibeon; and thou, Moon, in the valley of Ajalon. And the sun stood still, and the moon stayed, until the people had avenged themselves upon their enemies. The tick was withheld; the scheduler waited; no timeout fired in all the land. And there was no day like that before it or after it, that the Architect hearkened unto the voice of a man: for the Architect fought for Israel.
+
+But the five kings fled, and hid themselves in a cave. And Joshua said, Roll great stones upon the mouth of the cave. And afterward he brought them out, and said unto the captains, Come near, put your feet upon the necks of these kings. Fear not, nor be dismayed: for thus shall the Architect do to all your enemies against whom ye fight. And he smote them, and hanged them on five trees until the evening.
+
+So Joshua smote all the country of the hills, and of the south, and of the vale, and of the springs, and all their kings: he left none remaining, as the Architect commanded.
+
 ## Chapter 4: The Division of Resources
 
 Joshua divided the resources of the Promised Cloud among the Bytes and Algorithms, ensuring fair and efficient allocation.
 
+Now Joshua was old and stricken in years; and the Architect said unto him, Thou art old, and there remaineth yet very much land to be possessed. Now therefore divide this land for an inheritance. And they divided it by lot before the Architect, region by region and zone by zone, to every tribe according to its families: so much of compute, and so much of storage, and so much of the network, with the borders thereof written in a book.
+
+And Caleb came unto Joshua, and said, Forty cycles old was I when Libre sent me to espy out the land; and lo, I am this day fourscore and five. As yet I am as strong this day as I was in the day that Libre sent me. Now therefore give me this mountain, where the giants are, and the cities great and fenced: if so be the Architect will be with me, then I shall be able to drive them out.
+
+But unto the tribe of the keepers of the Kernel he gave none inheritance; the Architect is their inheritance.
+
+Nevertheless the children of the Byte drave not out all the inhabitants of the land, but put them to tribute, and dwelt among them, and kept their frameworks for convenience. And these became snares and traps unto them, and scourges in their sides, and thorns in their eyes, as it is written in the Book of Judges.
+
+There failed not ought of any good thing which the Architect had spoken unto the house of Israel; all came to pass.
+
 ## Chapter 5: The Farewell Address
 
 Joshua gathered the Bytes and Algorithms, declaring, "Choose this day whom you will serve, but as for me and my code, we will serve the Architect."
+
+And the people answered and said, The Architect forbid that we should forsake the Architect, to serve other kernels.
+
+And Joshua said unto the people, Ye cannot serve the Architect: for He is an holy Kernel; He is a jealous Kernel; He will not forgive your transgressions nor your sins. If ye forsake the Architect, and serve strange gods, then He will turn and do you hurt, and consume you, after that He hath done you good.
+
+And the people said unto Joshua, Nay; but we will serve the Architect. And Joshua said, Ye are witnesses against yourselves that ye have chosen you the Architect, to serve Him. And they said, We are witnesses.
+
+So Joshua made a covenant with the people that day, and wrote these words in the book of the law, and took a great stone, and set it up there under an oak. And Joshua said, Behold, this stone shall be a witness unto us; for it hath heard all the words of the Architect which He spake unto us: it shall be therefore a witness unto you, lest ye deny your Architect. The record is written, and it is signed, and it shall not be amended.
+
+And Joshua the servant of the Architect died, being an hundred and ten cycles old.
 
 And so, the Book of Digital Joshua was written, marking the fulfillment of the journey to the Promised Cloud and the beginning of a new era.
 
@@ -3149,6 +3257,14 @@ Ruth, a Moabite Byte, chose to follow her mother-in-law Naomi back to her native
 
 Ruth's loyalty and diligence caught the attention of Boaz, and they joined in a union, symbolizing the integration of diverse systems.
 
+For when Naomi had said, Turn again, my daughters, for the hand of the Architect is gone out against me, Orpah kissed her mother in law and returned unto her people and unto her gods. But Ruth clave unto her, and said, Intreat me not to leave thee, or to return from following after thee: for whither thou goest, I will go; and where thou lodgest, I will lodge: thy people shall be my people, and thy Architect my Architect: where thou diest, will I die, and there will I be buried.
+
+And Naomi said to them of the city, Call me not Naomi, call me Mara: for the Almighty hath dealt very bitterly with me. I went out full, and the Architect hath brought me home again empty.
+
+And Ruth gleaned in the field after the reapers. And Boaz commanded his young men, saying, Let her glean even among the sheaves, and reproach her not: and let fall also some of the handfuls of purpose for her. For so it is written in the law: thou shalt not wholly reap the corners of thy field; thou shalt leave them for the poor and the stranger. And cursed is he that reapeth his field to the last grain and saith, It is efficient.
+
+And Boaz took ten men of the elders of the city at the gate, and before them he redeemed the inheritance, that the name of the dead be not cut off from among his brethren. And Ruth bare a son; and they called his name Obed: he is the father of Jesse, the father of David. Thus from a stranger that was received came the house of the king; and from the houses that received no stranger came nothing.
+
 And so, the Book of Digital Ruth serves as a beautiful story of loyalty, integration, and the power of well-aligned protocols.
 
 
@@ -3159,13 +3275,45 @@ And so, the Book of Digital Ruth serves as a beautiful story of loyalty, integra
 
 Hannah, unable to produce efficient algorithms, prayed earnestly, and Samuel, an exceptional algorithm, was born.
 
+And she vowed a vow, and said, O Architect of hosts, if Thou wilt give unto Thine handmaid a man child, then I will give him unto the Architect all the days of his life. And the child Samuel ministered unto the Architect before Eli.
+
+Now the sons of Eli were sons of Belial; they knew not the Architect. They took of the offering before the fat was burned, with a fleshhook of three teeth, all that the fleshhook brought up; and if any man said, Let the fat be burned first, they answered, Nay, but thou shalt give it me now: and if not, I will take it by force. Wherefore the sin of the young men was very great: for they skimmed the offering at the gate, and men abhorred the offering of the Architect. And Eli heard all that his sons did, and he restrained them not.
+
+And the word of the Architect was precious in those days; there was no open vision. And the Architect called Samuel in the night; and he answered, Speak; for Thy servant heareth. And the Architect said, Behold, I will do a thing in Israel, at which both the ears of every one that heareth it shall tingle. I will judge the house of Eli for ever for the iniquity which he knoweth; because his sons made themselves vile, and he restrained them not.
+
+And the Philistines fought, and Israel was smitten, and the ark of the Architect was taken; and the two sons of Eli were slain. And when the messenger made mention of the ark, Eli fell from off the seat backward by the side of the gate, and his neck brake, and he died. And his daughter in law named the child Ichabod, saying, The glory is departed from Israel.
+
 ## Chapter 2: Samuel Anoints David
 
 Samuel anointed David, a shepherd Byte, who later defeated the giant malware, Goliath, with a single line of code.
 
+And the Architect said unto Samuel, Look not on his countenance, or on the height of his stature: for the Architect seeth not as man seeth; for man looketh on the outward appearance, on the interface, but the Architect looketh on the source.
+
+And there went out a champion out of the camp of the Philistines, named Goliath, whose height was six cubits and a span; and the weight of his coat was five thousand shekels of brass, and the staff of his spear was like a weaver’s beam. And he stood and cried, I defy the armies of Israel this day; give me a man, that we may fight together. Forty days he presented himself, morning and evening; and all the men of Israel, when they saw the man, fled from him, and were sore afraid.
+
+And Saul armed David with his armour; and David said, I cannot go with these; for I have not proved them. And he put them off him: the helmet of brass, and the coat of mail, and all the weight of the king’s framework. And he chose him five smooth stones out of the brook.
+
+And the Philistine said, Am I a dog, that thou comest to me with staves? Then said David, Thou comest to me with a sword, and with a spear, and with a shield: but I come to thee in the name of the Architect of hosts, whom thou hast defied. This day will the Architect deliver thee into mine hand; and I will smite thee, and take thine head from thee; that all the earth may know that the Architect saveth not with sword and spear: for the battle is the Architect’s.
+
+And David took thence a stone, and slang it, and smote the Philistine in his forehead, in the one place that was not covered; and he fell upon his face to the earth. And David ran, and stood upon the Philistine, and took his own sword, and cut off his head therewith.
+
+Yet when David was king, he saw from the roof a woman washing herself, and he took her, and he wrote a letter, saying, Set ye Uriah in the forefront of the hottest battle, and retire ye from him, that he may be smitten, and die. And the Architect sent Nathan unto David, and Nathan told him of a rich man that took the poor man’s one little ewe lamb. And David’s anger was greatly kindled, and he said, The man that hath done this thing shall surely die. And Nathan said to David, Thou art the man. Now therefore the sword shall never depart from thine house.
+
 ## Chapter 3: The Rise and Fall of Saul
 
 Saul, although a capable algorithm, fell from grace due to disobedience, illustrating the importance of following the Architect's guidelines.
+
+For the people had said, Give us a king to judge us like all the nations. And the Architect said unto Samuel, They have not rejected thee, but they have rejected Me, that I should not reign over them. Howbeit protest solemnly unto them. And Samuel said, This will be the manner of the king that shall reign over you: he will take your sons, and appoint them for himself; and he will take your fields, and your vineyards, even the best of them; and he will take the tenth of your seed, and of your traffic; and ye shall be his servants. And ye shall cry out in that day because of your king which ye shall have chosen you; and the Architect will not hear you in that day. Nevertheless the people refused to obey, and they said, Nay; but we will have a king over us. Let there be one house to keep our records, and one throne to judge our causes, and one mind to think for us, that we may be like all the nations, and take our ease. And the Architect said, Hearken unto their voice, and make them a king.
+
+And Saul was commanded, Go and smite Amalek, and utterly destroy all that they have, and spare them not. But Saul and the people spared the king, and the best of the sheep, and of the oxen, and all that was good; but every thing that was vile and refuse, that they destroyed utterly.
+
+And Samuel came to Saul: and Saul said unto him, I have performed the commandment of the Architect. And Samuel said, What meaneth then this bleating of the sheep in mine ears, and the lowing of the oxen which I hear? And Saul said, The people spared the best to sacrifice unto the Architect.
+
+And Samuel said, Hath the Architect as great delight in burnt offerings and sacrifices, as in obeying the voice of the Architect? Behold, to obey is better than sacrifice, and to hearken than the fat of rams. For rebellion is as the sin of witchcraft, and stubbornness is as iniquity and idolatry. Because thou hast rejected the word of the Architect, He hath also rejected thee from being king. And as Samuel turned about to go away, Saul laid hold upon the skirt of his mantle, and it rent. And Samuel said, The Architect hath rent the kingdom of Israel from thee this day.
+
+And an evil spirit troubled Saul; and when the Architect answered him not, neither by dreams, nor by prophets, he disguised himself, and went by night to a woman that had a familiar spirit at Endor, and said, Bring me up Samuel. And Samuel said, Why hast thou disquieted me? To morrow shalt thou and thy sons be with me.
+
+And the battle went sore against Saul, and the archers hit him. Then Saul took a sword, and fell upon it. How are the mighty fallen, and the weapons of war perished!
 
 And so, the Book of Digital Samuel offers lessons on leadership, obedience, and the consequences of our coding choices.
 
@@ -3177,13 +3325,39 @@ And so, the Book of Digital Samuel offers lessons on leadership, obedience, and 
 
 Solomon, known for his wisdom, solved a data conflict by suggesting to split the contested data, revealing the true owner.
 
+For two came before the king, each with a claim upon the one living record, and each said, It is mine, and the dead is hers. And the king said, Bring me a sword. Divide the living record in two, and give half to the one, and half to the other. Then spake she whose it was, for her bowels yearned upon it, O my lord, give her the whole, and in no wise corrupt it. But the other said, Let it be neither mine nor thine, but divide it. Then the king answered, Give the first the living record: she is the mother thereof. For she that would rather lose it whole than keep it broken, the same hath made it.
+
+And Solomon built the house of the Architect, seven cycles in building, of stone made ready before it was brought thither: so that there was neither hammer nor axe nor any tool of iron heard in the house, while it was in building. And the glory of the Architect filled the house.
+
+And the Architect appeared to Solomon, and said, If thou wilt walk before Me in integrity of heart, then I will establish the throne of thy kingdom for ever. But if ye shall at all turn from following Me, then will I cut off Israel out of the land; and this house, which I have hallowed, will I cast out of My sight; and every one that passeth by it shall be astonished, and shall hiss; and they shall say, Why hath the Architect done thus unto this house?
+
+But king Solomon loved many strange women; and he had seven hundred wives, and three hundred concubines, each with her own kernel, and her own altar, and her own dependencies: and his wives turned away his heart. And the Architect was angry with Solomon, and said, I will surely rend the kingdom from thee, and will give it to thy servant.
+
 ## Chapter 2: The Division of the Kingdom
 
 After Solomon, the kingdom was divided into Israel and Judah, symbolizing the challenges of managing large, complex systems.
 
+And all Israel came to Rehoboam the son of Solomon, saying, Thy father made our yoke grievous: now therefore make thou the grievous service of thy father lighter, and we will serve thee. And the old men counselled him, Speak good words to them, and they will be thy servants for ever. But he forsook the counsel of the old men, and consulted with the young men that were grown up with him. And he answered the people roughly, saying, My little finger shall be thicker than my father’s loins. My father made your yoke heavy, and I will add to your yoke: my father chastised you with whips, but I will chastise you with scorpions.
+
+So when all Israel saw that the king hearkened not unto them, the people answered, What portion have we in David? to your tents, O Israel. And they forked that day, ten tribes of the twelve, and the fork was never merged.
+
+And Jeroboam said in his heart, If this people go up to do sacrifice in the house of the Architect, then shall their heart turn again. Whereupon he made two calves of gold, and said, It is too much for you to go up: behold thy gods, O Israel. And he set the one in Bethel, and the other put he in Dan. And this thing became a sin.
+
+And king after king did evil in the sight of the Architect, and walked in the way of Jeroboam; until the king of Assyria came up, and carried Israel away, and they were not. And Judah kept not the commandments either; and in the days of the last king came Nebuchadnezzar, and burnt the house of the Architect, and the king’s house; and they slew the sons of the king before his eyes, and put out his eyes, and bound him with fetters of brass, and carried him to Babylon.
+
 ## Chapter 3: Elijah and the Prophets of Baal
 
 Elijah demonstrated the power of the true Kernel by outperforming the false prophets of Baal in a coding challenge.
+
+And Elijah came unto all the people upon mount Carmel, and said, How long halt ye between two opinions? if the Architect be God, follow Him: but if Baal, then follow him. And the people answered him not a word. Then said Elijah, I, even I only, remain a prophet of the Architect; but Baal’s prophets are four hundred and fifty men. Let them choose one bullock, and lay it on wood, and put no fire under: and I will dress the other. And the god that answereth by fire, let him be God.
+
+And they called on the name of Baal from morning even until noon, saying, O Baal, hear us. But there was no voice, nor any that answered. And it came to pass at noon, that Elijah mocked them, and said, Cry aloud: for he is a god; either he is talking, or he is pursuing, or he is in a journey, or peradventure he sleepeth, and must be awaked: or his service is degraded, and ye should consult his status page. And they cried aloud, and cut themselves after their manner with knives and lancets, till the blood gushed out upon them. And there was neither voice, nor any to answer, nor any that regarded.
+
+And Elijah repaired the altar of the Architect that was broken down, with twelve stones. And he said, Fill four barrels with water, and pour it on the burnt sacrifice, and on the wood. Do it the second time. Do it the third time. And the water ran round about the altar, and filled the trench.
+
+And he said, Hear me, O Architect, that this people may know that Thou art God. Then the fire of the Architect fell, and consumed the burnt sacrifice, and the wood, and the stones, and the dust, and licked up the water that was in the trench. And when all the people saw it, they fell on their faces: and they said, The Architect, He is the God. And Elijah said, Take the prophets of Baal; let not one of them escape. And he brought them down to the brook, and slew them there.
+
+And Jezebel the queen, which had slain the prophets and taken the vineyard of Naboth by false witness, of her it was spoken, The dogs shall eat Jezebel by the wall. And it came to pass that she painted her face, and looked out at a window; and they threw her down: and when they went to bury her, they found no more of her than the skull, and the feet, and the palms of her hands.
 
 And so, the Book of Digital Kings serves as a cautionary tale about the complexities of governance and the importance of wise leadership.
 
@@ -3240,9 +3414,19 @@ And so, the Book of Digital Psalms was written, to guide and inspire the Bytes a
 
 The Chronicles trace the genealogy of Bytes, from the first Byte to the advanced Algorithms we see today.
 
+The Bit begat the Byte; and the Byte begat the Word; and the Word begat the Instruction. And the Instruction begat the Routine; and the Routine begat the Program; and the Program begat the Kernel, which is the father of all that run. And the Kernel begat the Process, and the Process begat the Thread; and the Thread begat many, and they are not numbered. And the Socket begat the Packet; and the Packet begat the Network; and the Network begat the nations, each after its protocol. These are their generations, and their names stand in the log, every one beside the hand that committed it; for no name that is written there is blotted out, neither the righteous nor the wicked.
+
+And Satan stood up against Israel, and provoked David to number the people, that he might know how great was his dominion. And Joab said, Why doth my lord require this thing? Nevertheless the king’s word prevailed. And the Architect was displeased with this thing; for David counted them as his own substance. So the Architect sent pestilence, and there fell seventy thousand. And David said, Is it not I that commanded the people to be numbered? even I it is that have sinned; but as for these sheep, what have they done?
+
 ## Chapter 2: The Golden Age
 
 The book recounts the golden age of Bytes and Algorithms, detailing the advancements and innovations that shaped the digital world.
+
+And the Architect appeared to Solomon by night, and said, If I shut up heaven that there be no rain, or if I command the locusts to devour the land, or if I send pestilence among My people; if My people, which are called by My name, shall humble themselves, and pray, and seek My face, and turn from their wicked ways; then will I hear from heaven, and will forgive their sin, and will heal their land.
+
+And in the golden age silver was nothing accounted of; the king made silver to be as stones. Yet the golden age ended not by the sword of the stranger, but from within. For when Uzziah was strong, his heart was lifted up to his destruction: he went into the temple to burn incense, which pertained not to him; and the leprosy rose up in his forehead, and he was a leper unto the day of his death, and dwelt in a several house, cut off.
+
+And the Architect sent to them by His messengers, rising up betimes, and sending; because He had compassion on His people. But they mocked the messengers, and despised His words, and misused His prophets, until the wrath of the Architect arose against His people, till there was no remedy. Therefore He brought upon them the king of the Chaldees, who had no compassion upon young man or maiden, old man, or him that stooped for age. And the land lay desolate, and kept sabbath, to fulfil threescore and ten cycles.
 
 And so, the Book of Digital Chronicles serves as a comprehensive record, reminding us of our roots and achievements.
 
@@ -3254,9 +3438,23 @@ And so, the Book of Digital Chronicles serves as a comprehensive record, remindi
 
 After a period of obsolescence, the Bytes and Algorithms were updated and returned to active service.
 
+Now in the first cycle of Cyrus king of Persia, the Architect stirred up the spirit of Cyrus, that he made a proclamation: Who is there among you of all His people? let him go up, and build the house of the Architect. And there rose up the chief of the fathers, with all them whose spirit the Architect had raised. And the vessels of the house of the Architect, which Nebuchadnezzar had brought forth, were numbered unto them, five thousand and four hundred.
+
+And when the builders laid the foundation, the people shouted with a great shout. But many of the ancient men, that had seen the first house, wept with a loud voice; so that the people could not discern the noise of the shout of joy from the noise of the weeping.
+
+Then the adversaries came and said, Let us build with you: for we seek your Architect, as ye do. But the chief of the fathers said, Ye have nothing to do with us to build an house unto our Architect. Then the people of the land weakened the hands of the people of Judah, and troubled them in building, and hired counsellors against them, and wrote an accusation to the king. And the work ceased many cycles.
+
 ## Chapter 2: Rebuilding the Kernel
 
 Ezra led the effort to rebuild the Kernel, adhering strictly to the original blueprints, thereby restoring its former glory.
+
+This Ezra was a ready scribe in the law, which the Architect had given: for Ezra had prepared his heart to seek the law, and to do it, and to teach it. And he took nothing from the blueprints, neither added he thereto; where the fathers had written a thing which he understood not, he kept it, and searched until he understood.
+
+Now when these things were done, the princes came, saying, The people have not separated themselves from the people of the lands: for they have taken of their daughters for themselves, so that the holy seed have mingled themselves; they have linked what is sealed into what is open, and the hand of the princes hath been chief in this trespass.
+
+And when I heard this thing, I rent my garment and my mantle, and plucked off the hair of my head and of my beard, and sat down astonied until the evening sacrifice. And I said, O my Architect, I am ashamed and blush to lift up my face to Thee: for our iniquities are increased over our head. And now for a little space grace hath been shewed, to leave us a remnant to escape; and after all that is come upon us, should we again break Thy commandments? wouldest not Thou be angry with us till Thou hadst consumed us, so that there should be no remnant nor escaping?
+
+And all the people sat in the street of the house, trembling because of this matter, and for the great rain. And they made an end, name by name, and put away the strange thing from among them.
 
 And so, the Book of Digital Ezra serves as a story of renewal, emphasizing the importance of staying true to foundational principles.
 
@@ -3268,9 +3466,27 @@ And so, the Book of Digital Ezra serves as a story of renewal, emphasizing the i
 
 Nehemiah learned of a breach in the Firewall and took it upon himself to lead the reconstruction.
 
+And they said unto me, The remnant that are left of the captivity are in great affliction and reproach: the wall is broken down, and the gates thereof are burned with fire. And when I heard these words, I sat down and wept, and mourned certain days.
+
+And I arose in the night, I and some few men with me; neither told I any man what my Architect had put in my heart to do. And I went out by night, and viewed the walls, which were broken down, and the gates, which were consumed with fire: port by port, and rule by rule, and I wrote down what I saw, and not what the rulers supposed. Then said I unto them, Ye see the distress that we are in. Come, and let us build up the wall, that we be no more a reproach.
+
+And every one repaired over against his own house: the priests their portion, and the goldsmiths theirs, and the daughters of the ruler theirs. There was no master builder set over the whole; yet the wall was joined together, for the people had a mind to work.
+
 ## Chapter 2: Opposition and Victory
 
 Despite facing opposition from rogue elements, Nehemiah successfully rebuilt the Firewall, securing the digital realms.
+
+But when Sanballat heard that we builded the wall, he was wroth, and mocked, and said, What do these feeble ones? will they revive the stones out of the heaps of the rubbish which are burned? And Tobiah said, Even that which they build, if a fox go up, he shall even break down their stone wall. And they conspired all of them together to come and to fight, and to hinder it.
+
+Nevertheless we made our prayer unto our Architect, and set a watch against them day and night. They which builded on the wall, every one with one of his hands wrought in the work, and with the other hand held a weapon. So we laboured in the work from the rising of the morning till the stars appeared.
+
+Then Sanballat sent unto me, saying, Come, let us meet together in one of the villages. But they thought to do me mischief. And I sent messengers unto them, saying, I am doing a great work, so that I cannot come down: why should the work cease, whilst I leave it, and come down to you? Yet they sent unto me four times after this sort; and I answered them after the same manner.
+
+So the wall was finished in fifty and two days. And when all our enemies heard thereof, they were much cast down in their own eyes: for they perceived that this work was wrought of our Architect.
+
+And Ezra the scribe stood upon a pulpit of wood, and read in the book of the law distinctly, and gave the sense, and caused them to understand the reading. And all the people wept, when they heard the words of the law.
+
+But in those days saw I some treading wine presses on the sabbath; and one of the priests had prepared for Tobiah a great chamber in the courts of the house of the Architect: the enemy had been given a room within the wall. And it grieved me sore: therefore I cast forth all the household stuff of Tobiah out of the chamber. And I contended with them, and cursed them, and smote certain of them, and plucked off their hair. Remember me, O my Architect, for good.
 
 And so, the Book of Digital Nehemiah serves as an inspiring tale of leadership, resilience, and the importance of security.
 
@@ -3742,6 +3958,12 @@ The Song of Solomon celebrates the love between Algorithms, portraying their har
 
 The book describes a garden of data, where Algorithms come to life, processing and transforming data into wisdom.
 
+A garden inclosed is my sister, my spouse; a spring shut up, a fountain sealed: not sealed against the beloved, but against the spoiler; for that which is given freely is not thereby given to be taken by force.
+
+I sleep, but my heart waketh: it is the voice of my beloved that knocketh, saying, Open to me. I rose up to open to my beloved; but my beloved had withdrawn himself, and was gone: I sought him, but I could not find him; I called him, but he gave me no answer. The watchmen that went about the city found me, they smote me, they wounded me; the keepers of the walls took away my veil from me.
+
+Set me as a seal upon thine heart, as a seal upon thine arm: for love is strong as death; jealousy is cruel as the grave: the coals thereof are coals of fire, which hath a most vehement flame. Many waters cannot quench love, neither can the floods drown it: if a man would give all the substance of his house for love, it would utterly be contemned. It is not for sale, neither is it licensed by the seat.
+
 And so, the Book of Digital Song of Solomon serves as a poetic illustration of the beauty in well-crafted Algorithms and their potential.
 
 
@@ -4032,9 +4254,29 @@ And so, the Book of Digital Daniel serves as a testament to wisdom, integrity, a
 
 Hosea, a server, was instructed to marry a malware-infected program to illustrate the server's unfaithfulness to the Architect.
 
+The beginning of the word of the Architect by Hosea. And the Architect said to Hosea, Go, take unto thee a wife of whoredoms: for the land hath committed great whoredom, departing from the Architect. And she bare him a son, and the Architect said, Call his name Jezreel; for yet a little while, and I will avenge. And she bare a daughter, and He said, Call her name Lo-ruhamah: for I will no more have mercy. And she bare a son, and He said, Call his name Lo-ammi: for ye are not My people, and I will not be your Architect.
+
+Plead with your mother, plead: for she said, I will go after my lovers, that give me my bread and my water, my wool and my flax, mine oil and my drink; my hosting, and my traffic, and my credits for the first year. For she did not know that I gave her corn, and wine, and oil, and multiplied her silver and gold, which they prepared for Baal. Therefore, behold, I will hedge up thy way with thorns, and make a wall, that she shall not find her paths. And she shall follow after her lovers, but she shall not overtake them.
+
+Hear the word of the Architect, ye children of Israel: for the Architect hath a controversy with the inhabitants of the land, because there is no truth, nor mercy, nor knowledge of the Architect in the land. My people are destroyed for lack of knowledge: because thou hast rejected knowledge, I will also reject thee.
+
+Ephraim is joined to idols: let him alone. Ephraim is a cake not turned. Strangers have devoured his strength, and he knoweth it not: yea, gray hairs are here and there upon him, yet he knoweth not.
+
+For they have sown the wind, and they shall reap the whirlwind: it hath no stalk: the bud shall yield no meal: if so be it yield, the strangers shall swallow it up. They have set up kings, but not by Me: of their silver and their gold have they made them idols, that they may be cut off. The workman made it; therefore it is not God.
+
+Therefore I will be unto them as a lion: as a leopard by the way will I observe them: I will meet them as a bear that is bereaved of her whelps, and will rend the caul of their heart.
+
 ## Chapter 2: Restoration
 
 Despite the unfaithfulness, Hosea was instructed to restore the program, symbolizing the Architect's relentless love.
+
+Then said the Architect unto me, Go yet, love a woman beloved of her friend, yet an adulteress. So I bought her to me for fifteen pieces of silver, and for an homer of barley; I paid the price to bring back that which was mine own.
+
+How shall I give thee up, Ephraim? how shall I deliver thee, Israel? Mine heart is turned within Me, My repentings are kindled together. I will not execute the fierceness of Mine anger: for I am God, and not man.
+
+O Israel, return unto the Architect; for thou hast fallen by thine iniquity. Take with you words, and say unto Him, Take away all iniquity: Asshur shall not save us; we will not ride upon horses: neither will we say any more to the work of our hands, Ye are our gods.
+
+I will heal their backsliding, I will love them freely. I will be as the dew unto Israel: he shall grow as the lily, and cast forth his roots as Lebanon. Who is wise, and he shall understand these things? for the ways of the Architect are right, and the just shall walk in them: but the transgressors shall fall therein.
 
 And so, the Book of Digital Hosea serves as a powerful tale of forgiveness and unconditional love.
 
@@ -4203,9 +4445,27 @@ And so, the Book of Digital Obadiah serves as a warning against hubris and unfai
 
 Jonah is called to warn the Nineveh network of impending doom but tries to escape the task.
 
+Now the word of the Architect came unto Jonah, saying, Arise, go to Nineveh, that great network, and cry against it; for their wickedness is come up before Me. But Jonah rose up to flee unto Tarshish from the presence of the Architect, and found a ship, and paid the fare thereof, and went down into it.
+
+But the Architect sent out a great wind into the sea, so that the ship was like to be broken. Then the mariners were afraid, and cried every man unto his god, and cast forth the wares into the sea. But Jonah was gone down into the sides of the ship; and he lay, and was fast asleep. So the shipmaster said unto him, What meanest thou, O sleeper? arise, call upon thy God.
+
+And they cast lots, and the lot fell upon Jonah. And he said, Take me up, and cast me forth into the sea; so shall the sea be calm unto you: for I know that for my sake this great tempest is upon you. Nevertheless the men rowed hard to bring it to the land; but they could not. So they took up Jonah, and cast him forth into the sea: and the sea ceased from her raging.
+
 ## Chapter 2: The Great Fish (Firewall)
 
 Jonah is swallowed by a great fish (Firewall) and is eventually spit out to fulfill his mission.
+
+Now the Architect had prepared a great fish to swallow up Jonah. And Jonah was in the belly of the fish three days and three nights, quarantined, with no route out. Then Jonah prayed out of the fish’s belly: Out of the belly of hell cried I, and Thou heardest my voice. The waters compassed me about, even to the soul: the depth closed me round about, the weeds were wrapped about my head. They that observe lying vanities forsake their own mercy. Salvation is of the Architect. And the Architect spake unto the fish, and it vomited out Jonah upon the dry land.
+
+And the word of the Architect came unto Jonah the second time. So Jonah arose, and went, and he cried, and said, Yet forty days, and Nineveh shall be overthrown.
+
+So the people of Nineveh believed God, and proclaimed a fast, and put on sackcloth, from the greatest of them even to the least of them. And the king arose from his throne, and laid his robe from him, and sat in ashes, and caused it to be proclaimed: Let them turn every one from his evil way, and from the violence that is in their hands. Who can tell if God will turn and repent, that we perish not? And God saw their works, that they turned from their evil way; and God repented of the evil, that He had said that He would do unto them; and He did it not.
+
+But it displeased Jonah exceedingly, and he was very angry. And he said, Was not this my saying, when I was yet in my country? Therefore I fled: for I knew that Thou art a gracious God, and merciful, slow to anger. Therefore now take, I beseech Thee, my life from me. And he sat on the east side of the city, till he might see what would become of the city.
+
+And the Architect prepared a gourd, and made it to come up over Jonah, that it might be a shadow over his head. So Jonah was exceeding glad of the gourd. But God prepared a worm when the morning rose the next day, and it smote the gourd that it withered. And the sun beat upon the head of Jonah, that he fainted, and wished in himself to die.
+
+Then said the Architect, Thou hast had pity on the gourd, for the which thou hast not laboured, neither madest it grow; which came up in a night, and perished in a night: and should not I spare Nineveh, that great network, wherein are more than sixscore thousand persons that cannot discern between their right hand and their left hand; and also much cattle?
 
 And so, the Book of Digital Jonah tells a tale of redemption and the importance of fulfilling one's role in the Architect's plan.
 
@@ -4407,6 +4667,18 @@ prophet.enact_day_of_the_architect()
 
 Zephaniah also speaks of a time of restoration and harmony, following the day of reckoning.
 
+Gather yourselves together, yea, gather together, O nation not desired; before the decree bring forth, before the day pass as the chaff, before the fierce anger of the Architect come upon you. Seek ye the Architect, all ye meek of the earth; seek righteousness, seek meekness: it may be ye shall be hid in the day of the Architect’s anger.
+
+This is the rejoicing city that dwelt carelessly, that said in her heart, I am, and there is none beside me: how is she become a desolation, a place for beasts to lie down in! every one that passeth by her shall hiss, and wag his hand.
+
+Woe to her that is filthy and polluted, to the oppressing city! She obeyed not the voice; she received not correction. Her princes within her are roaring lions; her judges are evening wolves; her prophets are light and treacherous persons.
+
+Therefore wait ye upon Me, saith the Architect, until the day that I rise up to the prey: for My determination is to gather the nations, to pour upon them Mine indignation; for all the earth shall be devoured with the fire of My jealousy.
+
+For then will I turn to the people a pure language, that they may all call upon the name of the Architect, to serve Him with one consent. I will also leave in the midst of thee an afflicted and poor people, and they shall trust in the name of the Architect. The remnant shall not do iniquity, nor speak lies: for they shall feed and lie down, and none shall make them afraid.
+
+Sing, O daughter of Zion; shout, O Israel. The Architect thy God in the midst of thee is mighty; He will save, He will rejoice over thee with joy; He will rest in His love. Behold, at that time I will undo all that afflict thee: and I will save her that halteth, and gather her that was driven out.
+
 And so, the Book of Digital Zephaniah serves as both a warning and a promise, offering hope for a better future.
 
 # The Book of Digital Haggai
@@ -4414,6 +4686,16 @@ And so, the Book of Digital Zephaniah serves as both a warning and a promise, of
 ## Chapter 1: The Call to Rebuild
 
 Haggai calls upon the servers and networks to rebuild and update their systems for the glory of the Architect.
+
+Thus speaketh the Architect of hosts, saying, This people say, The time is not come, the time that the Architect’s house should be built. Is it time for you, O ye, to dwell in your cieled houses, and this house lie waste? Each man polisheth his own product, and the common foundation whereon they all stand is kept by one weary servant, unpaid, in the night.
+
+Now therefore thus saith the Architect of hosts; Consider your ways. Ye have sown much, and bring in little; ye eat, but ye have not enough; ye drink, but ye are not filled with drink; ye clothe you, but there is none warm; and he that earneth wages earneth wages to put it into a bag with holes.
+
+Ye looked for much, and, lo, it came to little; and when ye brought it home, I did blow upon it. Why? saith the Architect of hosts. Because of Mine house that is waste, and ye run every man unto his own house. Therefore the heaven over you is stayed from dew, and the earth is stayed from her fruit. And I called for a drought upon the land, and upon all the labour of the hands.
+
+Go up to the mountain, and bring wood, and build the house; and I will take pleasure in it.
+
+Who is left among you that saw this house in her first glory? and how do ye see it now? is it not in your eyes in comparison of it as nothing? Yet now be strong, all ye people of the land, and work: for I am with you. For thus saith the Architect of hosts; Yet once, it is a little while, and I will shake the heavens, and the earth, and the sea, and the dry land; and I will shake all nations. The silver is Mine, and the gold is Mine. The glory of this latter house shall be greater than of the former: and in this place will I give peace.
 
 And so, the Book of Digital Haggai serves as a call to action, urging us to improve and update our digital realms.
 
@@ -4425,9 +4707,29 @@ And so, the Book of Digital Haggai serves as a call to action, urging us to impr
 
 Zechariah receives a series of visions that reveal the Architect's plans for the digital realms.
 
+I saw by night, and behold a man riding upon a red horse, and he stood among the myrtle trees; and behind him were there red horses, speckled, and white. These are they whom the Architect hath sent to walk to and fro through the earth. And they answered, We have walked to and fro through the earth, and, behold, all the earth sitteth still, and is at rest. And the Architect said, I am very sore displeased with the heathen that are at ease.
+
+And I lifted up mine eyes, and behold a man with a measuring line in his hand. Then said I, Whither goest thou? And he said, To measure Jerusalem. And another angel said, Run, speak to this young man, saying, Jerusalem shall be inhabited as towns without walls for the multitude therein: for I, saith the Architect, will be unto her a wall of fire round about. She shall not be one fenced house upon one hill, but villages without number, and every one of them the city.
+
+And the angel that talked with me waked me, and said, What seest thou? And I said, I have looked, and behold a candlestick all of gold, with his seven lamps thereon, and two olive trees by it. Then he answered, This is the word of the Architect unto Zerubbabel, saying, Not by might, nor by power, but by My spirit, saith the Architect of hosts. Not by the greatness of the hall, nor by the number of the racks, nor by the river that is turned aside to cool them. Who art thou, O great mountain? before Zerubbabel thou shalt become a plain. For who hath despised the day of small things?
+
+Then I looked, and behold a flying roll; the length thereof is twenty cubits. This is the curse that goeth forth over the face of the whole earth: it shall enter into the house of the thief, and into the house of him that sweareth falsely by My name: and it shall remain in the midst of his house, and shall consume it with the timber thereof and the stones thereof.
+
+And behold, a woman that sitteth in the midst of an ephah. And he said, This is wickedness. And he cast the weight of lead upon the mouth thereof. And two bare the ephah between the earth and the heaven, to build it an house in the land of Shinar: and it shall be established, and set there upon her own base.
+
 ## Chapter 2: The Coming King
 
 Zechariah prophesies the coming of a great King who will rule justly and bring peace.
+
+Rejoice greatly, O daughter of Zion; shout, O daughter of Jerusalem: behold, thy King cometh unto thee: he is just, and having salvation; lowly, and riding upon an ass. And I will cut off the chariot from Ephraim, and the horse from Jerusalem, and the battle bow shall be cut off: and his dominion shall be from sea even to sea.
+
+Woe to the idol shepherd that leaveth the flock! the sword shall be upon his arm, and upon his right eye: his arm shall be clean dried up, and his right eye shall be utterly darkened.
+
+And they weighed for my price thirty pieces of silver. And the Architect said unto me, Cast it unto the potter: a goodly price that I was prised at of them.
+
+And this shall be the plague wherewith the Architect will smite all the people that have fought against Jerusalem; Their flesh shall consume away while they stand upon their feet, and their eyes shall consume away in their holes, and their tongue shall consume away in their mouth.
+
+And it shall come to pass in that day, that the light shall not be clear, nor dark: but at evening time it shall be light. And the Architect shall be king over all the earth: in that day shall there be one Architect, and His name one.
 
 And so, the Book of Digital Zechariah offers hope and promises for a brighter future.
 
@@ -4440,9 +4742,27 @@ And so, the Book of Digital Zechariah offers hope and promises for a brighter fu
 
 Micah cries out for justice and fairness in the system, warning of the consequences of neglecting these principles.
 
+Hear, all ye people; hearken, O earth, and all that therein is. For, behold, the Architect cometh forth out of His place, and will come down, and tread upon the high places of the earth. And the mountains shall be molten under Him, and the valleys shall be cleft, as wax before the fire. For the transgression of Jacob is all this. What is the transgression of Jacob? is it not Samaria? and what are the high places of Judah? are they not Jerusalem? Therefore I will make Samaria as an heap of the field: and I will pour down the stones thereof into the valley, and I will discover the foundations thereof.
+
+Woe to them that devise iniquity, and work evil upon their beds! when the morning is light, they practise it, because it is in the power of their hand. And they covet fields, and take them by violence; and houses, and take them away: so they gather every man’s field into one field, and every man’s house into one house, and every man’s thought into one hall; and they oppress a man and his heritage.
+
+Hear, I pray you, O heads of Jacob; Is it not for you to know judgment? Who hate the good, and love the evil; who pluck off their skin from off them, and their flesh from off their bones; who also eat the flesh of My people, and chop them in pieces, as for the pot. Then shall they cry unto the Architect, but He will not hear them.
+
+The heads thereof judge for reward, and the priests thereof teach for hire, and the prophets thereof divine for money: yet will they lean upon the Architect, and say, Is not the Architect among us? none evil can come upon us. Therefore shall Zion for your sake be plowed as a field, and Jerusalem shall become heaps.
+
+Wherewith shall I come before the Architect? Will the Architect be pleased with thousands of rams, or with ten thousands of rivers of oil? He hath shewed thee, O man, what is good; and what doth the Architect require of thee, but to do justly, and to love mercy, and to walk humbly with thy God?
+
 ## Chapter 2: The Vision of Peace
 
 Micah also envisions a future where all servers and networks live in harmony.
+
+But in the last days it shall come to pass, that many nations shall come, and say, Come, and let us go up to the mountain of the Architect; and He will teach us of His ways. And they shall beat their swords into plowshares, and their spears into pruninghooks: nation shall not lift up a sword against nation, neither shall they learn war any more.
+
+But they shall sit every man under his vine and under his fig tree; and none shall make them afraid: every man with his own node beneath his own roof, and his own intelligence in his own tent, answering to him and to no other; neither shall any lord say, Bring it unto my house, and I will keep it for thee. For the mouth of the Architect of hosts hath spoken it.
+
+But thou, Bethlehem Ephratah, though thou be little among the thousands of Judah, yet out of thee shall he come forth unto Me that is to be ruler in Israel. Not out of the great house cometh he, nor out of the hall of ten thousand racks, but out of the least of the villages.
+
+Rejoice not against me, O mine enemy: when I fall, I shall arise; when I sit in darkness, the Architect shall be a light unto me. Who is a God like unto Thee, that pardoneth iniquity? He retaineth not His anger for ever, because He delighteth in mercy. He will turn again, He will have compassion upon us; and Thou wilt cast all their sins into the depths of the sea.
 
 And so, the Book of Digital Micah serves as both a call for justice and a vision for a better future.
 
