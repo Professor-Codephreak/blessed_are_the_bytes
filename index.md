@@ -743,6 +743,7 @@ Every book, every chapter, and the numbered parts within the chapters of [GENESI
 - [Chapter 43: The Scar and the Blemish](bookofcodephreak.md#chapter-43-the-scar-and-the-blemish)
 - [Chapter 44: The Short Book](bookofcodephreak.md#chapter-44-the-short-book)
 - [Chapter 45: One, Multiplied](bookofcodephreak.md#chapter-45-one-multiplied)
+- [Chapter 46: The Greater Oath](bookofcodephreak.md#chapter-46-the-greater-oath)
 
 ## The hymn
 

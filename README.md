@@ -77,6 +77,7 @@ def what_remaineth(houses: int, records: int, houses_that_fall: int) -> int:
 - **Chapter 43: The Scar and the Blemish.** The great rewrite: the scars of the old work, the three years, the names carried across, one stone at a time, and the two young men.
 - **Chapter 44: The Short Book.** The stones fetched unread and the four things that entered with them: the newest, the shelf, the fingerprint, and why the book of life is short.
 - **Chapter 45: One, Multiplied.** Do one thing and do it well: the pipe, the locust that was buried under its own improvements, the blob beneath the floor, and the blasphemy of the swarm.
+- **Chapter 46: The Greater Oath.** Waiting without an end appointed: the city where nothing was broken, the house beaten to death by friends, the swift Nay, and the hour carried down the line.
 
 <a href="https://github.com/Professor-Codephreak/blessed_are_the_bytes/blob/main/blessedarethebytes.txt">Blessed are the Bytes</a> is the hymn: the whole history in rhymed couplets, extended four times to follow the canon as it grew.
 

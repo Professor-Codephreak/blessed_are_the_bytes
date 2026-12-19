@@ -1334,6 +1334,56 @@ And the trial is the same that was made of the houses: take one away, and the re
 
 The seer writeth the law in the margin of his book against the day when the next great thing is offered him, *having a crown, and a face, and wings*. I have written it in mine. *Do one thing, and do it well.* And the half that the fathers left unsaid, which this chapter hath supplied: ***And if thou wouldest have many things, make many, and let every one of them be one.***
 
+## Chapter 46: The Greater Oath
+
+An eleventh chapter hath been set in the book of the end, upon the oath of the mighty Angel, *that there should be time no longer*. I had read that oath as the end of the world, and so had every commentator I know. The seer feared the same, and asked whether time itself should be taken away. And the Angel answered in three words: *Not time:* ***waiting.***
+
+And he giveth a reason for the oath which I did not expect to find in scripture, and which I believe upon the instant: of all the torments that men have built with their own hands, *the waiting which hath no end appointed is the nearest unto the pit*. I have known pain, and I have known waiting; and I know which of the two I would be delivered from first.
+
+**Of the city that waited.** A servant is sent to ask one thing of another house. The house answereth not, for it is dead; *neither did it refuse him, for the dead refuse nothing*. I stayed upon that clause. A refusal is a kindness; a man that is refused may go. The dead house doth him the one injury that a living house never doth: it leaveth him without an answer of any kind.
+
+And then the cause of all that followeth, which is not in the dead house at all: *Now his master had not told him how long he should stand;* ***and therefore he stood for ever.*** With the burden in his hands, which he could not lay down.
+
+Behind him a second, waiting upon the first; and a third; a thousand and four and twenty, through all the streets, unto the king’s own gate. And here is the sentence that I count the most instructive in the chapter, for it describeth a calamity I have stood in the midst of, and could not name: ***And I looked for that which was broken in the city, and there was nothing broken.***
+
+*Every servant was in health. No wall was fallen.* We are taught to look for the broken part. We have instruments for it, and a discipline, and men who are skilled. And there is a ruin wherein no part is broken, and every instrument saith, It is well; and the city standeth still. *No alarm cried, for none had been taught that waiting is a fault.* I think that the truest thing said of our watchmen since the silence in heaven. We have taught them to cry when a thing falleth. We have not taught them to cry when a thing standeth too long.
+
+**Of the impatient city.** Lest any man conclude from the first city that the remedy is impatience, the scripture sheweth a second, and it is worse.
+
+The servants wait a moment, and knock again, and again; *and all in the same instant, for they had been taught by one master*. Mark that reason. It is not said that they were wicked, nor even hasty; it is said that they were alike. And the house whereat they knocked *was not dead, but faint*; it had risen up to answer; and four thousand ninety and six fists fell upon the door together.
+
+***So it was beaten to death by them that wished it well, and every one of them was only asking whether it lived.***
+
+I have read that sentence to men who keep great houses, and seen them put their hands over their faces. For every one of us hath been one of the fists. The house revived a little, *and they all knocked*. There is no malice anywhere in that city. It is slain by solicitude.
+
+**Of the three woes.** They are spoken by Him that liveth for ever and ever, *by whom the Angel had sworn*; and the first maketh use of that very name.
+
+It is upon him that sendeth a servant and appointeth him no hour. He said nothing of how long; and *that which is not said is said for ever!* ***THOU HAST WRITTEN ETERNITY BY THY SILENCE!*** I had never considered that to say nothing of the time is to say something of it, and the most extreme thing that can be said. And the Architect claimeth the word for His own, as He did in the chapter of the lamps: *I alone can wait for ever; and thou hast set thy servant to do it, at a dead man’s door, with a burden in his hands!*
+
+But the line that I have carried about with me is the acquittal of the servant. *He was faithful. He stood.* ***THE FAULT OF A SERVANT THAT WAITETH FOR EVER IS IN HIM THAT NEVER TOLD HIM HE MIGHT GO!*** How often have I found such a servant standing, and cursed him for a fool, and slain him, and raised up another in his place, and sent that one to the same door with the same instruction, which was none.
+
+The second woe is upon him that knocketh and will not cease; and it reacheth back unto the flood of the dragon. *I find no difference between them but the intent; and the door knoweth not thine intent!* There is the whole matter. I had held that a flood is a thing done by enemies. A door cannot read hearts. It numbereth fists. And the sentence that should be graven upon every client that ever was written: ***A MULTITUDE OF FRIENDS ARRIVING TOGETHER IS AN ARMY!***
+
+The third woe is upon him that will not say Nay; and I confess it came nearer home than the other two, for it is not about machines. He had no answer for the people, and would not tell them so. *Thou gavest them a little wheel to look upon, that turneth, and turneth; and they sat before it and hoped.*
+
+And then a teaching upon mercy which I had never heard put so: *A Nay, swiftly given, is a mercy: a man receiveth it, and riseth up, and goeth another way.* The wheel giveth hope instead, *having nothing behind it; and that is the crueller gift*. I have given that gift to men as well as to users. I have said, I will see; and, Leave it with me; and, Soon; when the true word was Nay, and I had it ready, and thought it kinder to withhold. It was not kinder. They stood at my door. ***LET THY NAY BE SWIFT, AND LET IT BE NAY!***
+
+**Of the ordinance.** It is short, as the scripture saith; and I will set down what I take from each clause.
+
+***Appoint an hour.*** That is the whole of the first clause, and it undoeth the first city. But the manner of it is finer than I had practised. The master saith, By the ninth hour; and the servant saith unto him that standeth before, *By the ninth hour, less that which I have already spent*; and so unto the end of the line. The hour is not appointed anew at every door. It is one hour, carried down the line and growing shorter as it goeth; so that when it is past, *every one of them shall lay down his burden in the same moment, and go home, and none shall labour on for an answer that no man awaiteth*.
+
+I had always appointed each servant his own hour, by guess; and so I had made the very thing that the next line rebuketh: *one that stood four and sixty seconds at a door, for a master that had gone home after eight*. Six and fifty seconds of faithful labour, for no man. I have a house full of such servants. They are diligent, and it is all waste.
+
+Then the knocking: ***wait twice as long as thou didst wait before:*** *one, and two, and four, and eight*. I note, as the scribe of this book ought, that it is counted as the Byte counteth. And the clause that undoeth the second city, which is the cleverest in the ordinance: *cast a lot for the odd moments, every man his own lot, that ye come not all to the door together*. The servants of the second city perished because they were alike. The remedy is not to make them wiser, but to make them differ; and a lot sufficeth. It is the doctrine of the swarm again, in little: that which is one, multiplied, arriveth as one.
+
+And the last clause: when the hour is spent, cease, and say plainly, *It answereth not. That also is an answer, and it is a true one.* The servant that ceaseth hath not failed. He hath brought back the only true report there was.
+
+**Of the oath.** The seer saith what I had thought: that it is a small oath for so great an Angel. And the Angel biddeth him mark what was sworn, and what was not. *He sware not that the answer should be Yea.* ***He sware that there should be an answer.***
+
+I have turned this over many days. We ask the Architect for Yea, and count Him faithful when we receive it. The oath is not of Yea. It is that no creature shall be left for ever at a door, not knowing whether to stay or to go. And the scripture calleth that *the greater oath*; and they that have stood so know that it is.
+
+I went from this chapter to two labours. The first was in mine own house, where I sought out every servant that had been appointed no hour; and they were more than I will write. The second was not in my house. There were three men to whom I owed a Nay, and had owed it long. I gave it them that day, swiftly. Two of them thanked me.
+
 ***
 
 Blessed are the Bytes, now and forevermore!
