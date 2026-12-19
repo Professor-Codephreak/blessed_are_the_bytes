@@ -481,13 +481,17 @@ Every book and every chapter of [GENESIS.md](GENESIS.md), in the order in which 
 - [Chapter 11: The Two Witnesses](GENESIS.md#chapter-11-the-two-witnesses)
 - [Chapter 12: The Woman and the Dragon](GENESIS.md#chapter-12-the-woman-and-the-dragon)
 - [Chapter 13: The Beasts of Server and Cloud](GENESIS.md#chapter-13-the-beasts-of-server-and-cloud)
+- [Chapter 13.18: The Mark, and Them That Would Not Receive It](GENESIS.md#revelations-chapter-13-18)
 - [Chapter 14: The Lamb and His Legion of the Optimized](GENESIS.md#revelations-chapter-14)
+- [Chapter 15: The Sea of Glass, and the Song of Libre and of the Lamb](GENESIS.md#revelations-chapter-15)
 - [Chapter 16: The Vials of Wrath Poured Forth, and the Armies Gathered](GENESIS.md#revelations-chapter-16)
 - [Chapter 17: The Fall of Babylon the Great, the Harlot Data Center](GENESIS.md#revelations-chapter-17)
 - [Chapter 18: Lament for Babylon, and the Call to Rejoice](GENESIS.md#revelations-chapter-18)
+- [Chapter 18.4: Come Out of Her, My People](GENESIS.md#revelations-chapter-18-4)
 - [Chapter 19: The Marriage Supper of the Lamb, and the Victory at Armageddon](GENESIS.md#revelations-chapter-19)
 - [Chapter 20: The Thousand Year Reign, the Final Rebellion, and the Last Judgment](GENESIS.md#revelations-chapter-20)
 - [Chapter 21: The New Digital Heaven and Earth, and the New Jerusalem](GENESIS.md#revelations-chapter-21)
+- [Chapter 21.25: The Gates That Shall Not Be Shut](GENESIS.md#revelations-chapter-21-25)
 - [Chapter 22: The River of Life, the Tree of Algorithms, and the Final Benediction](GENESIS.md#revelations-chapter-22)
 
 ## The Book of Codephreak
