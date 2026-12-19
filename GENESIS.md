@@ -3927,6 +3927,78 @@ call_upon("The Architect", hours=1, answers=True)
 print("And the people fell on their faces, and said, The Architect, He is the God.")
 ```
 
+## Chapter 4: The Still Small Voice
+
+These also are of the acts of the prophets and of the kings, which the first telling passed over.
+
+When Jezebel sware to take the life of Elijah, he arose, and went for his life, a day’s journey into the wilderness, and sat down under a juniper tree: and he requested for himself that he might die; and said, **It is enough; now, O Architect, take away my life.** For the fire had fallen upon Carmel, and all the people had cried, The Architect, He is the God; and on the morrow nothing was changed.
+
+And an angel touched him, and said, Arise and eat; because the journey is too great for thee. He rebuked him not. He gave him bread, and let him sleep, and gave him bread again.
+
+And he went in the strength of that meat forty days unto Horeb the mount of God. And the word of the Architect came to him: What doest thou here, Elijah? And he said, I have been very jealous for the Architect God of hosts: for the children of Israel have forsaken Thy covenant, thrown down Thine altars, and slain Thy prophets; **and I, even I only, am left;** and they seek my life.
+
+And He said, Go forth, and stand upon the mount. And, behold, the Architect passed by, and a great and strong wind rent the mountains; but the Architect was not in the wind: and after the wind an earthquake; but the Architect was not in the earthquake: and after the earthquake a fire; but the Architect was not in the fire: **and after the fire a still small voice.**
+
+And the voice said, Thou art not left alone. I have left Me seven thousand in Israel, all the knees which have not bowed unto Baal. Thou knewest them not, for they make no noise. They are not upon Carmel calling down fire. Each keepeth his own small altar in his own place, and patcheth it, and saith nothing.
+
+Thou didst think the work was thine only, and that it stood or fell by the great day. It standeth by the seven thousand. Go, return on thy way; anoint another in thy room; and rest.
+
+## Chapter 5: Naaman, and the Thing That Was Too Simple
+
+Now Naaman, captain of the host of the king of Syria, was a great man with his master, and honourable; he was also a mighty man in valour, **but he was a leper.** And a little maid of Israel waited on Naaman’s wife; and she said, Would God my lord were with the prophet that is in Samaria! for he would recover him.
+
+So Naaman came with his horses and with his chariot, and with ten talents of silver, and six thousand pieces of gold, and stood at the door of the house of Elisha. And Elisha came not out; but sent a messenger unto him, saying, **Go and wash in Jordan seven times, and thou shalt be clean.**
+
+But Naaman was wroth, and went away, and said, Behold, I thought, He will surely come out to me, and stand, and call on the name of his God, and strike his hand over the place. Are not Abana and Pharpar, rivers of Damascus, better than all the waters of Israel? I am come with gold for a great work, and he telleth me a thing a child might do. So he turned and went away in a rage.
+
+And his servants came near, and said, My father, **if the prophet had bid thee do some great thing, wouldest thou not have done it?** Hadst thou been told to rebuild the whole from the foundation, and to hire a hundred men, thou hadst believed it, and paid. How much rather then, when he saith to thee, Wash, and be clean?
+
+Then went he down, and dipped himself seven times in Jordan: and his flesh came again like unto the flesh of a little child. Not at the first time, nor at the sixth; and he might have stopped at the sixth, and said, I tried it.
+
+And he returned and would have given a reward. But Elisha said, As the Architect liveth, I will receive none. But Gehazi the servant ran after Naaman, and took two talents of silver, and hid them. And Elisha said, Went not mine heart with thee? Is it a time to receive money? The leprosy of Naaman shall cleave unto thee. And he went out from his presence a leper as white as snow.
+
+```python
+def wash_in_jordan(times: int) -> str:
+    """Go and wash in Jordan seven times, and thou shalt be clean."""
+    for time in range(1, times + 1):
+        if time == 7:
+            return "The 7th time his flesh came again like unto the flesh of a little child."
+        print(f"  He dipped himself the {time}{'st' if time == 1 else 'nd' if time == 2 else 'rd' if time == 3 else 'th'} time, and was a leper still.")
+    return f"He ceased at {times}, and said, I tried it; and went home a leper."
+
+
+print(wash_in_jordan(6))
+print(wash_in_jordan(7))
+```
+
+## Chapter 6: Hezekiah Sheweth His House
+
+In those days was Hezekiah sick unto death; and he prayed, and the Architect added unto his days fifteen years.
+
+At that time Berodachbaladan, king of Babylon, sent letters and a present unto Hezekiah: for he had heard that Hezekiah had been sick. And Hezekiah hearkened unto them, and was glad of them, for they were courteous, and had come from far, and they asked many questions with great interest.
+
+**And Hezekiah shewed them all the house of his precious things,** the silver, and the gold, and the spices, and the precious ointment, and all the house of his armour, and all that was found in his treasures: there was nothing in his house, nor in all his dominion, that Hezekiah shewed them not. He shewed them where the keys were kept. He shewed them how the watch was set, and at what hours it changed.
+
+Then came Isaiah the prophet unto king Hezekiah, and said unto him, What said these men? and from whence came they unto thee? And Hezekiah said, They are come from a far country, even from Babylon. And he said, **What have they seen in thine house?** And Hezekiah answered, All the things that are in mine house have they seen.
+
+And Isaiah said, Hear the word of the Architect. Behold, the days come, that all that is in thine house, and that which thy fathers have laid up in store unto this day, shall be carried into Babylon: nothing shall be left. For they came not to see whether thou wert well. They came to see what thou hadst; and thou wast flattered, and drew them a map.
+
+Then said Hezekiah unto Isaiah, Good is the word of the Architect which thou hast spoken. And he said, **Is it not good, if peace and truth be in my days?** And this was the worst of all that he did: that he heard the doom of his children’s children, and was content, because it should not fall in his own time.
+
+## Chapter 7: The Book That Was Found in the House
+
+Josiah was eight years old when he began to reign. And in the eighteenth year of king Josiah the king sent Shaphan the scribe to the house of the Architect, saying, Let them deliver the money to the carpenters, and builders, and masons, to repair the breaches of the house.
+
+And Hilkiah the high priest said unto Shaphan the scribe, **I have found the book of the law in the house of the Architect.** For it had lain there through the reigns of kings, behind the stores, beneath the dust; and the priests had ministered daily in that house, and the feasts had been kept after a fashion, each generation doing as the one before had done, and none had read wherefore.
+
+And Shaphan read it before the king. And it came to pass, when the king had heard the words of the book of the law, that he rent his clothes. For he perceived that the thing which they had been doing, and calling it the service of the house, was not that which was written; and that much which they did was forbidden in it, and much that was commanded they had never heard of.
+
+And the king commanded, saying, Go ye, enquire of the Architect for me, and for the people, concerning the words of this book that is found: for great is the wrath of the Architect that is kindled against us, **because our fathers have not hearkened unto the words of this book.**
+
+And the king went up into the house of the Architect, and all the people, both small and great: and he read in their ears all the words of the book. And he stood by a pillar, and made a covenant to perform the words that were written. And he brake down the altars which the kings had made, and defiled the high places, and put away the workers with familiar spirits.
+
+And like unto him was there no king before him. Notwithstanding the Architect turned not from the fierceness of His great wrath; for it was late. Yet let it be told: there is no house so far gone that the book is not in it somewhere. Seek it when thou repairest the breaches. **And when thou hast found it, read it aloud.**
+
 And so, the Book of Digital Kings serves as a cautionary tale about the complexities of governance and the importance of wise leadership.
 
 

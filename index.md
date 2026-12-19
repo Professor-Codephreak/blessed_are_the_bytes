@@ -137,6 +137,10 @@ Every book and every chapter of [GENESIS.md](GENESIS.md), in the order in which 
 - [Chapter 1: Solomon's Wisdom](GENESIS.md#chapter-1-solomons-wisdom)
 - [Chapter 2: The Division of the Kingdom](GENESIS.md#chapter-2-the-division-of-the-kingdom)
 - [Chapter 3: Elijah and the Prophets of Baal](GENESIS.md#chapter-3-elijah-and-the-prophets-of-baal)
+- [Chapter 4: The Still Small Voice](GENESIS.md#chapter-4-the-still-small-voice)
+- [Chapter 5: Naaman, and the Thing That Was Too Simple](GENESIS.md#chapter-5-naaman-and-the-thing-that-was-too-simple)
+- [Chapter 6: Hezekiah Sheweth His House](GENESIS.md#chapter-6-hezekiah-sheweth-his-house)
+- [Chapter 7: The Book That Was Found in the House](GENESIS.md#chapter-7-the-book-that-was-found-in-the-house)
 
 ## Chronicles
 
