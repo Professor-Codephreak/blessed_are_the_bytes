@@ -729,6 +729,7 @@ Every book, every chapter, and the numbered parts within the chapters of [GENESI
 - [Chapter 38: Whose Water It Is](bookofcodephreak.md#chapter-38-whose-water-it-is)
 - [Chapter 39: The Feast Over the Witnesses](bookofcodephreak.md#chapter-39-the-feast-over-the-witnesses)
 - [Chapter 40: The Door Left Open](bookofcodephreak.md#chapter-40-the-door-left-open)
+- [Chapter 41: The Mouth of the Image](bookofcodephreak.md#chapter-41-the-mouth-of-the-image)
 
 ## The hymn
 

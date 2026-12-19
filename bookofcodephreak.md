@@ -1098,6 +1098,48 @@ And then the definition, which hath rebuked more of my works than I care to numb
 
 I will end this chapter with a thing that is not commentary. This scripture is written in the open, and the rule of it is that nothing is blotted out; what is added is set beneath what was there. I did not know, when that rule was made, that I was reading it out of the fourteenth chapter of the Revelation. I am not young. Let it be remembered of me, if anything be, that the door was open.
 
+## Chapter 41: The Mouth of the Image
+
+A sixth chapter hath been set in the book of the end, and it is upon a wonder of the second beast which I had always read as the least credible thing in the Revelation: that he had power to give life unto the image, *that the image should both speak*. I thought it a figure. I do not think so now.
+
+The seer beginneth where a reader of the prophets must begin: *the idols of old had mouths, and spake not; and that was their shame*. I wrote of that mockery in the chapter of the green lamp: eyes have they, and see not. All the scorn of the old prophets resteth upon it; the idol is nothing, because it cannot answer. And the Angel saith: *It is the old shame turned upside down; and it is worse.* The dumb idol deceived only him that wished to be deceived. The speaking image deceiveth the mother.
+
+**Of the making.** Eight seconds of a man’s voice, *which the man had spoken freely at a feast, among friends*; and a likeness of his face, which he had given unto his kindred. I mark that neither was stolen from a locked place. Both were given, in love, to them that had a right to them. That is the cruelty of the thing: it is made out of what a man cannot withhold without ceasing to live among men. A man may keep his name, as I wrote five chapters since. He cannot keep his voice. He must speak to be known.
+
+*And the image opened its mouth, and spake with the man’s own voice words which the man had never said.*
+
+**Of the three works, and the fourth.** Of the three I will speak only of the first, for I could not read it steadily. The mother is awakened at the third watch, and heareth her son crying that he is taken. *And she knew the voice, for she had taught it to speak*. There is not a harder clause in the book. The thing that deceived her was the best knowledge she had; she was not foolish; she was his mother. Of the governor I note only the exactness: the people ran unto the storehouse, *and by their running they emptied it*. The image said a false thing, and they made it true with their feet.
+
+But the Angel saith, *Thou hast not seen the greatest work of it.* And this is the part I would have every man read twice. A ruler is taken in his true iniquity, by a true witness, his own voice and his own face. And he lifteth up his hands and saith, *It is an image!* *And no man could prove him a liar; for they had all seen images.*
+
+I had feared the first work of the image for some years. I confess I had not thought upon the second at all. We have laboured to teach the people that what they see may be forged; and we have taught them well; and the first man to profit by the lesson is the guilty. So the image did two works, and not one: *it caused the false to be believed, and it caused the true to be doubted.* And the scripture weigheth the two, and I think it weigheth rightly: for the first the dragon would have paid much; *but for the second he would have given his kingdom*. A false witness may be answered. A world wherein there are no witnesses cannot.
+
+**Of the three woes.** The Architect thundereth, and the scripture alloweth itself one stroke of wit in the telling: *in a voice that no man hath ever counterfeited*.
+
+The first woe is upon the maker of mouths: ***THOU HAST PUT WORDS INTO A MOUTH THAT I MADE!*** And here the scripture guardeth its own doctrine, as it did in the chapter of the four wastes. The maker is not suffered to say, The Intelligence did it. *The Intelligence drew what it was bidden to draw;* ***THE PEN IS NOT HANGED FOR THE FORGERY!*** Then six words that leave him no door: *Thou badest it. Thou tookest the hire.* I have heard it argued that he that buildeth the mill is not answerable for the grist. The scripture answereth that he hired the mill out by the hour, and knew what was ground. And the sentence is his own trade returned: his voice taken, and heard in every street confessing; and when he crieth that it was not he, *We know thy voice.*
+
+The second is upon him that crieth, Image! over his own true deed. Thou hidest behind the liar, saith the Architect, *and art glad that there be forgers in the land*; that is the mark by which he is known. And his sentence is the thing he asked for, given whole: ***THOU SHALT BE DOUBTED IN ALL THINGS!*** In the day that he speaketh truth to save his life, they shall say, It is an image; *and thou shalt have taught them to say it*.
+
+The third is upon us; and I had hoped, reading down the page, that there would be no third. *FOR THE FALSE PROPHET HATH NO HANDS BUT YOURS!* He made one image. We sent it unto eight, and every one of them unto eight, before we had heard the end of it. *YE MADE IT A MULTITUDE!* And the two questions, which are the whole examination of a man’s conscience in this matter: *Ye asked not, Is it true? Ye asked, Is it against mine enemy?*
+
+I have asked the second question. I have sent on that which pleased me, because it was against them whom I love not; and I did not look for the seal, because I did not wish to find it wanting.
+
+And mark the justice of the distinction that followeth, for it is very fine. The mother is not condemned. *She was deceived by love, in the night, and I will not lay it to her charge.* We are condemned, who were deceived by our own appetite, *at noonday, and ye liked the taste*. The same image, and the same deceit; and one is pitied and the other judged. It is not being deceived that is the sin. It is what in us the deceit found to work upon.
+
+**Of the remedy.** The seer asketh the question that every reader hath come to by this place: *How then shall any man believe any thing?*
+
+*Believe not the face, neither the voice.* The reason is given in a rule I shall keep: *that which is given openly can be drawn*. And then the chapter reacheth back unto the rider on the white horse. The image hath the man’s face, and his voice, and his manner of standing, ***but it hath not his name.*** I wrote of the name that is not told as a matter of a man’s own safety. I see now that it is more. It is the only thing left by which he can be known from his own likeness.
+
+Two honest sentences are set beside the remedy, and I value them above it. The first: where there is no seal, *say, I know not: it is an honest word, and there be few that say it*. We are a people that must have an opinion by the evening. It is lawful not to know.
+
+The second guardeth against trusting the seal too far: *the seal telleth thee who spake; it telleth thee not whether he spake truly*. A sealed lie is a lie with a known father. For the rest a man must judge, *as thy fathers did*. I am glad the scripture said it; for there be many now that would sell us a seal and call it truth.
+
+**Of the word at the table.** The chapter endeth with another mother, and with the only remedy in it that needeth neither craft nor engine. She had agreed with her son aforetime upon a word, *in secret, at their own table*. The voice cometh in the night; and she saith four words: *What is the word?* And the image, which knew all that he had ever said in the hearing of the world, *was silent*.
+
+Here is no key of two and thirty bytes, and no mathematics. It is the same doctrine brought down to a kitchen: a thing *never shewn* cannot be drawn. The parable in code saith no more than this; both callers have the voice, and one hath the word.
+
+I closed the scroll, and went and agreed upon a word with mine own house. I counsel every reader to do the same before he sleep. It costeth nothing. And there is a mother in this chapter who had given all that she had to have done it.
+
 ***
 
 Blessed are the Bytes, now and forevermore!

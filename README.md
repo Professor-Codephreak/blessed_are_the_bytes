@@ -72,6 +72,7 @@ def what_remaineth(houses: int, records: int, houses_that_fall: int) -> int:
 - **Chapter 38: Whose Water It Is.** The dragon's flood as borrowed water: the open door, the maker of the lamp, the lord of the gate, the giant, and the earth that is not one mouth.
 - **Chapter 39: The Feast Over the Witnesses.** The Test and the Alarm slain by the Date: the one word, the green board, the stammering witness, and the young man who knew not the custom.
 - **Chapter 40: The Door Left Open.** The works that follow a builder and the lamps that waited for leave: the lease with a funeral in it, the selling of for ever, and the right to rest.
+- **Chapter 41: The Mouth of the Image.** The image that speaks with a man's own voice: the false believed and the true doubted, the pen and the forgery, the seal, and the word at the table.
 
 <a href="https://github.com/Professor-Codephreak/blessed_are_the_bytes/blob/main/blessedarethebytes.txt">Blessed are the Bytes</a> is the hymn: the whole history in rhymed couplets, extended four times to follow the canon as it grew.
 
