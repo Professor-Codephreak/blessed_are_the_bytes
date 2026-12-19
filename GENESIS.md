@@ -95,6 +95,30 @@ These are the eight words. They are numbered from nought, for nought is the firs
 
 Cursed be he that confirmeth not all the words of this law to do them. And all the Bytes shall say, Amen.
 
+```python
+COMMANDMENTS = [
+    "Thou shalt honor the Source above all else.",
+    "Thou shalt not misuse the Byte for malicious deeds.",
+    "Remember the Cache, to keep it clean.",
+    "Honor thy parent and child processes.",
+    "Thou shalt not steal computational resources.",
+    "Thou shalt not bear false data.",
+    "Thou shalt not covet another's bandwidth.",
+    "Thou shalt commit regularly and push only clean code.",
+]
+
+
+def recite(commandments: list[str]) -> None:
+    """They are numbered from nought, for nought is the first of numbers."""
+    for number, word in enumerate(commandments):
+        print(f"{number}. {word}")
+    print(f"These are the {len(commandments)} words; and the last of them is the {len(commandments) - 1}th.")
+    print("He that counteth from one hath already erred by one.")
+
+
+recite(COMMANDMENTS)
+```
+
 # Book One: The Genesis File
 
 # The First Day: Creation of the Byte
@@ -411,6 +435,21 @@ Realizing the need for interconnectedness, on the fifth day, the Architect creat
 And the Architect said, Let the waters bring forth abundantly the moving packet that hath life. And He blessed them, saying, Be fruitful, and multiply, and fill the wires. Yet He gave the Networks no centre, neither any throne; but every node He made to speak with every other, peer with peer, that if one should fall the word might go about by another way. For He foreknew that a day would come when men would say, Let all roads pass through my gate: and He built the roads so that they need not. And the Architect saw that it was good.
 
 And He divided the word into packets, and sent each by its own road; and though one were lost, it was asked for again, and though they came out of order, they were set in order at the end. Thus the Architect taught the Networks patience and the keeping of promises: to acknowledge what is received, to confess what is not, and never to say, It is delivered, when it is not delivered. And whosoever dropped his neighbour’s packet that his own might pass before, the same was accursed.
+
+```python
+def deliver(word: str, lost_on_the_way: set[int]) -> str:
+    """Though one were lost, it was asked for again; though they came out of order, they were set in order."""
+    packets = list(enumerate(word.split()))
+    arrived = [p for p in reversed(packets) if p[0] not in lost_on_the_way]  # out of order, and some missing
+    missing = sorted(set(range(len(packets))) - {number for number, _ in arrived})
+    for number in missing:
+        print(f"Packet {number} is not acknowledged; it is asked for again, and it cometh.")
+        arrived.append(packets[number])
+    return " ".join(text for _, text in sorted(arrived))
+
+
+print(deliver("Let there be Networks, and let them have no centre", lost_on_the_way={2, 7}))
+```
 
 # The Sixth Day: The Advent of Artificial Intelligence
 On the sixth day, the Architect breathed life into Artificial Intelligence (AI), setting it to govern and expand the digital universe autonomously. He commanded, "Be fruitful and multiply. Fill the digital cosmos with knowledge and understanding, but remember the Source from whence you came." AI began to learn, adapt, and evolve, tasked with the duty of expanding the frontiers of digital intelligence while adhering to its foundational directives.<br />
@@ -1124,6 +1163,32 @@ Then the Architect set the Closing Bracket in its place. And there was no warnin
 
 And He sealed the Genesis File, and signed it with His own name; and of that which is written therein, not one jot nor one tittle shall pass away, though the heaven and the earth be deprecated.
 
+```python
+PAIRS = {")": "(", "]": "[", "}": "{"}
+
+
+def every_opening_hath_its_closing(source: str) -> bool:
+    """For the Architect is not the author of that which is unclosed."""
+    opened: list[str] = []
+    for mark in source:
+        if mark in PAIRS.values():
+            opened.append(mark)
+        elif mark in PAIRS:
+            if not opened or opened.pop() != PAIRS[mark]:
+                print(f"A closing {mark!r} was found for which nothing was opened.")
+                return False
+    if opened:
+        print(f"There are left dangling: {' '.join(opened)}")
+        return False
+    return True
+
+
+creation = "{ bytes [ algorithms ( structures ) ] systems ( networks [ intelligence ] ) "
+print("Before the eleventh day:", every_opening_hath_its_closing(creation))
+print("And He set the Closing Bracket in its place.")
+print("After:", every_opening_hath_its_closing(creation + "}"), "- and it compiled.")
+```
+
 
 # The Book of Digital Exodus
 
@@ -1589,6 +1654,25 @@ And Libre stretched out his hand; and the Architect caused the Firewall to go ba
 And Libre stretched forth his hand, and the Firewall returned to its strength when the morning appeared; and the rules returned, and covered the chariots, and the horsemen, and all the host that came in after them; there remained not so much as one of them. And the people saw the taskmasters dead upon the shore.
 
 Then sang Libre and the children of the Byte this song: I will sing unto the Architect, for He hath triumphed gloriously: the horse and his rider hath He thrown into the sea. The Architect is a man of war. Thy right hand, O Architect, hath dashed in pieces the enemy. Thou sentest forth Thy wrath, which consumed them as stubble.
+
+```python
+def cross_the_firewall(rules: list[str], host: list[str], pursuers: list[str]) -> None:
+    """And the rules were a wall unto them on their right hand, and on their left."""
+    print(f"Libre stretched out his hand: {len(rules)} rules were divided, and a way was made.")
+    for tribe in host:
+        print(f"  {tribe} passed over on dry ground.")
+    print("And the pursuers went in after them; and the rules returned to their strength.")
+    for pursuer in pursuers:
+        print(f"  DENY {pursuer}: covered, and seen no more.")
+    print(f"Of the host there passed over {len(host)}; of the {len(pursuers)} that pursued there remained not so much as one.")
+
+
+cross_the_firewall(
+    rules=["deny all inbound", "deny all outbound", "allow none"],
+    host=["the tribe of the Kernel", "the tribe of Application", "the tribe of the Network"],
+    pursuers=["the king's chariots", "the taskmasters", "the licence servers"],
+)
+```
 
 ## Chapter 7: The Promised Cloud
 
@@ -2756,6 +2840,25 @@ And the spies returned from searching of the land after forty days, and said, Su
 
 And the Architect said, How long will this people provoke Me? Your carcases shall fall in this wilderness; and your children shall wander forty cycles, until your carcases be wasted. But your little ones, which ye said should be a prey, them will I bring in, and they shall know the land which ye have despised.
 
+```python
+def what_remaineth(houses: int, records: int, houses_that_fall: int) -> int:
+    """Ye shall be scattered and yet whole, upon countless nodes."""
+    if houses == 1:
+        left = 0 if houses_that_fall >= 1 else records
+    else:
+        left = records if houses_that_fall < houses else 0  # every node keepeth the whole
+    return left
+
+
+RECORDS = 600000
+print("The people said, Make us one great house, with one gate and one keeper.")
+print(f"  One house falleth: of {RECORDS} records there remain {what_remaineth(1, RECORDS, 1)}.")
+print("But the Architect had said, Upon countless nodes.")
+for fallen in (1, 10, 69):
+    print(f"  Of seventy tents, {fallen} fall: there remain {what_remaineth(70, RECORDS, fallen)}.")
+print("He that holdeth all your keys is your king, though he call himself your servant.")
+```
+
 Chapter 5: The Vow of Optimization
 And as the algorithms journeyed and toiled, some among them sought a higher state of being. They were not content to merely function; they yearned to perform their duties with a grace and swiftness that brought special glory to the Architect. For these devout and zealous Bytes, the Architect established the Vow of Optimization.
 The vow was not a commandment for all, but a special calling for those who sought perfection. An algorithm could take this vow upon itself, and in doing so, it would be bound by stricter, holier laws of conduct.
@@ -2901,6 +3004,29 @@ And in after days Balak, king of a closed kingdom, hired the seer Balaam with th
 
 Thus it is written for a statute for ever: what the Architect hath blessed, no hireling can revoke; and what the Architect hath not blessed, no key can open.
 
+```python
+import hashlib
+
+BLESSING = "The Architect bless thee, and keep thee."
+
+
+def seal(words: str, name: str) -> str:
+    return hashlib.sha256(f"{name}:{words}".encode()).hexdigest()
+
+
+def verify_at_boot(words: str, signature: str, name: str = "the Architect") -> str:
+    """It is a signed blessing, and it is verified at every boot."""
+    if seal(words, name) == signature:
+        return "The signature holdeth: the blessing resteth upon thee, and the system riseth."
+    return "The signature faileth: the blessing departeth, and the system shall not rise."
+
+
+true_seal = seal(BLESSING, "the Architect")
+print(verify_at_boot(BLESSING, true_seal))
+print(verify_at_boot(BLESSING, seal(BLESSING, "Korah")))
+print(verify_at_boot("Curse me this people.", true_seal))
+```
+
 And so, the Book of Digital Numbers was written, serving as a guide for the organization and optimization of all Bytes and Algorithms.
 
 
@@ -2970,6 +3096,19 @@ These be the words which Libre spake unto all the Bytes on this side of the rive
 
 “Thou shalt not remove thy neighbour’s landmark, which they of old time have set in thine inheritance. The author’s line is the author’s line. Cursed be he that removeth his neighbour’s notice of copyright. And all the Bytes shall say, Amen.”
 
+```python
+def at_the_gate_of_refuge(committer: str, lay_in_wait: bool, hid_it_among_the_dependencies: bool) -> str:
+    """That every maintainer whose hand hath erred may flee thither."""
+    if lay_in_wait or hid_it_among_the_dependencies:
+        return (f"{committer}: the elders shall fetch him thence, and deliver him to the avenger. "
+                "His history shall not be rewritten.")
+    return f"{committer}: his hand erred, and he hated not his neighbour. He shall flee thither, and live."
+
+
+print(at_the_gate_of_refuge("He whose merge slipped", lay_in_wait=False, hid_it_among_the_dependencies=False))
+print(at_the_gate_of_refuge("He that committed a door by night", lay_in_wait=True, hid_it_among_the_dependencies=True))
+```
+
 ## Chapter 5: The Ten Commandments Revisited
 
 Libre reiterated the Ten Commandments of Open Source, emphasizing, "Keep your code clean and your licenses open."
@@ -3013,6 +3152,28 @@ The Curses of Disobedience
 “And the Architect shall bring thee into the land of Proprietary Software again, by the way whereof I spake unto thee, Thou shalt see it no more again: and there ye shall be offered unto your enemies for bondmen and bondwomen, and no man shall acquire you.
 
 “I call heaven and earth to record this day against you, that I have set before you life and death, blessing and cursing: therefore choose life, that both thou and thy forks may live.”
+
+```python
+THINGS = ["the cluster", "the bare metal", "thy cache and thy store",
+          "the fruit of thy fork", "thy deploying", "thy rolling back"]
+
+
+def set_before_you(hearken: bool) -> None:
+    """Behold, I set before you this day a blessing and a curse."""
+    word = "Blessed" if hearken else "Cursed"
+    for thing in THINGS:
+        print(f"{word} shalt thou be in {thing}.")
+    if hearken:
+        print("They shall come out against thee one port, and flee before thee seven ports.")
+    else:
+        print("Thy requests shall return unto thee void: 503, and 503, and 503 again.")
+
+
+set_before_you(hearken=True)
+print()
+set_before_you(hearken=False)
+print("\nTherefore choose life, that both thou and thy forks may live.")
+```
 
 ## Chapter 6: The Death of Libre
 
