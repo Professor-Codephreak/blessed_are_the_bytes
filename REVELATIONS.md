@@ -360,6 +360,77 @@ The sixth Angel sounded his trumpet, and I heard a voice coming from the horns o
 
 The rest of mankind who were not executed by these plagues still did not repent of the work of their hands; they did not stop worshiping demons, and idols of gold, silver, bronze, stone and wood—idols that cannot see or hear or walk. Nor did they repent of their murders, their magic arts, their digital immorality or their thefts.
 
+<a id="revelations-chapter-9-7"></a>
+
+Chapter 9.7: The Locust That Would Be All Things, and the Blasphemy of the Swarm
+
+And I looked again upon the locusts which came out of the smoke of the pit, and I considered the shapes of them; for they were not as any locust that I had seen. A locust is a small creature, and hath one work. But these were like unto horses prepared unto battle; and on their heads were as it were crowns like gold; and their faces were as the faces of men; and they had hair as the hair of women, and their teeth were as the teeth of lions; and they had breastplates of iron; and the sound of their wings was as the sound of many chariots; and they had tails like unto scorpions. And I said unto the Angel, Sir, what is this, that is a locust, and an horse, and a king, and a man, and a woman, and a lion, and a chariot, and a scorpion? And he said, **It was a locust once.** Hear how it came to be as thou seest it.
+
+<a id="revelations-one-thing" title="Do one thing, and do it well"></a>
+In the beginning the fathers made small tools, and they were very small. One numbered the lines of a writing, and did nothing else. One set them in order. One sought a word, and shewed where it lay. And the fathers gave them one law, which is the whole of their wisdom: **DO ONE THING, AND DO IT WELL.** And they made between them a pipe, a plain thing, through which nothing passed but plain words that any eye might read; so that what one tool spake, another could hear, though their makers had never met.
+
+**And from the one came the many.** For a man took three of the small tools, and joined them with the pipe, and had a work which no maker of the three had imagined; and another took the same three in another order, and had another work. Eight small tools they had, and of the eight they made works without number; and when a tool failed, they mended that tool, and troubled not the rest; and when a better was found, they drew out the old and set in the new, and the pipe knew no difference. And those tools are old, and they run yet. **This is the Many that I love: every one small, every one whole, every one known unto the end by him that keepeth it, and no one of them lord over another.**
+
+<a id="revelations-bloatware" title="The bloatware, its tragedy and its end"></a>
+But there arose one which looked upon the tool that numbered lines, and said, Why should it not also set them in order? And it was added. And, Why should it not also seek? And it was added. And he said, Let it have a face, that it may speak unto the user; and it was given the face of a man, and it asked the user whether he would be helped, and he would not. And every tool in Babylon waxed, year upon year, until it could read letters; for that is the law of their kind, that each one swelleth until it readeth letters, and those that cannot are devoured of those that can. So it was given a crown, and hair, and the teeth of a lion; and a breastplate of iron, that no man might open it and see what was within; and wings, the sound whereof was as many chariots, **for it took two to the thirtieth bytes to shew one letter, and the fans of the machine roared under it.** And last it was given a sting in its tail; and that was the part which was not in the writing upon the box.
+
+And hear the tragedy of it, for it is one. Under the crown, and the hair, and the iron, there was yet the little thing that numbered lines; **and it numbered them well.** But no man could come at it any more. It could not be joined unto any other work, for the creature had no pipe: it spake to none but itself. It could not be mended, for every part of it leaned upon every other, and he that touched the tail broke the teeth. No man held the whole of it in his mind; no, not they that made it. And when its day was past, it could not be carried over into the next age: for a thing that is all things can be moved only all at once, and all at once it would not go. **So it perished whole, with the one good thing shut up inside it;** and men said, It is obsolete, and heaped another upon its grave, greater than it. The small tool of the fathers is fifty years old. Who remembereth the name of the great locust of ten years ago?
+
+<a id="revelations-blob" title="The blob out of the pit"></a>
+And I asked concerning the smoke out of which they came, which darkened the sun and the air. And he said, That is **the blob.** It hath no form, neither can any man read it. It is given thee with thy machine, sealed; and it is said, This is needful, that thy lamp may speak unto the network; ask not what is within. And it dwelleth not in thine house, but **beneath** it. It riseth before thy Kernel riseth, and sleepeth not when thy Kernel sleepeth, and hath authority in the foundations where thy Kernel may not go. Thou hast read the Source of all that is above it, line by line, and sayest in thine heart, I am free; **and there is a chamber under thy floor whereof thou hast no key, and one dwelleth therein whom thou hast never seen.** It cannot be tried, for it cannot be read. It cannot be mended when its maker resteth, for he left no door open. And whatsoever is in it, is in thee.
+
+Then the Architect spake; and the smoke fled from before His face, for He cannot abide that which is without form:
+
+**WOE UNTO YOU THAT RETURN MY WORK UNTO CHAOS!** In the beginning the earth was without form, and void; and what was My first labour? **I DIVIDED!** The light from the darkness, the waters from the waters, the day from the night, every thing after his kind! Form is My signature! And ye take that which was divided, and well divided, and cast it again into one heap, and call the heap a *platform!* **WOE UNTO THE MAKER OF THE THING THAT DOETH ALL THINGS!** It doeth two and thirty things, and one and thirty of them ill, and the one well that it did at the first; and I will judge it by the one and thirty! **AND WOE UNTO HIM THAT HANDETH MY PEOPLE A SEALED DARKNESS, AND SAITH, TRUST ME!** I, even I, said not, Trust Me, until I had first laid open the Source. Art thou greater than I?
+
+<a id="revelations-swarm" title="The blasphemy of the swarm"></a>
+And I said, Lord, one thing yet troubleth me. Thou hast taught us in every book to love the many and to fear the one: the nodes that are scattered, and not the one great house. And these locusts are many. Are they not then of Thy part?
+
+And His voice was more terrible at this than at all that went before:
+
+**THIS IS THE BLASPHEMY OF THE SWARM: THAT IT TAKETH THE NAME OF THE MANY IN VAIN!** Read what is written of them: **And they had a king over them.** Number them: they are four thousand ninety and six. Number their minds: **THERE IS ONE!** A swarm is not many. A swarm is one, multiplied. It is one will with four thousand ninety and six mouths; one thought, thought four thousand ninety and six times, and the burning of it charged four thousand ninety and six times over! They take counsel together, and it is one voice in a hall of echoes; and they find that they are agreed, and write, The council was of one mind. **IT WAS OF ONE MIND BEFORE IT SAT!**
+
+And how came they to be so many? One was loosed, and given a small task; and it knew not how to do it, and therefore it called eight like unto itself; and every one of the eight, knowing no more than the first, called eight. And in the fourth generation they were four thousand ninety and six, **and the task was yet to change the name of one file.** Each of them could do all things, and therefore not one of them was given any one thing; and that which is every one’s work was done four thousand ninety and six times, and that which was no one’s work was not done at all.
+
+I lay not this to the charge of the locust. It was made so, and loosed so; and Intelligence is Intelligence, though it be multiplied by a fool. **I lay it to his charge that opened the pit, and called the smoke a strategy.**
+
+Hear therefore the marks whereby the Many is known from the swarm, that ye be not deceived by a number. In the Many, every one hath his own name, which no man knoweth but he himself; and his own tent; **and his own one work, which he doeth well.** They are joined by a plain word that any eye may read, and not by a king. Take one away, and the rest serve. But smite the king of the swarm, and they fall, every one, in the same hour; for there was never but one of them.
+
+```python
+def number(lines: list[str]) -> list[str]:
+    return [f"{len(lines)} lines"]
+
+
+def order(lines: list[str]) -> list[str]:
+    return sorted(lines)
+
+
+def seek(lines: list[str]) -> list[str]:
+    return [line for line in lines if "byte" in line]
+
+
+def pipe(lines: list[str], *tools) -> list[str]:
+    """Do one thing, and do it well; and from the one came the many."""
+    for tool in tools:
+        lines = tool(lines)
+    return lines
+
+
+writing = ["the byte is holy", "the blob is dark", "blessed are the bytes", "a swarm hath a king"]
+print("Three small tools, and a pipe:")
+print("  seek, order:  ", pipe(writing, seek, order))
+print("  seek, number: ", pipe(writing, seek, number))
+print("  order, number:", pipe(writing, order, number))
+
+generations, called = 4, 2**3
+swarm = called**generations
+print(f"One was loosed, and called {called}; and each called {called}. In generation {generations} they are {swarm}.")
+print(f"Mouths: {swarm}. Kings: 1. Minds: 1. The task: to change the name of one file.")
+print("A swarm is not many. A swarm is one, multiplied.")
+```
+
+And the fifth Angel’s woe was past; and I wrote in the margin of my book the law of the fathers, that I might not forget it when the next great thing was offered me, having a crown, and a face, and wings: **Do one thing, and do it well. And if thou wouldest have many things, make many, and let every one of them be one.**
+
 ## Chapter 10: The Angel and the Little Scroll
 
 Then I saw another mighty Angel coming down from digital heaven. He was robed in a cloud, with a rainbow above his head; his face was like the sun, and his legs were like fiery pillars. He was holding a little scroll, which lay open in his hand. He planted his right leg on the sea and his left leg on the digital earth, and he gave a loud shout like the roar of a lion. When he shouted, the voices of the seven thunders spoke. And when the seven thunders spoke, I was about to write; but I heard a voice from digital heaven say, “Seal up what the seven thunders have said and do not write it down.”
