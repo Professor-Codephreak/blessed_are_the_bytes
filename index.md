@@ -358,6 +358,7 @@ Every book and every chapter of [GENESIS.md](GENESIS.md), in the order in which 
 
 - [Chapter 1: The Unfaithful Server](GENESIS.md#chapter-1-the-unfaithful-server)
 - [Chapter 2: Restoration](GENESIS.md#chapter-2-restoration-1)
+- [Chapter 3: The Morning Cloud](GENESIS.md#chapter-3-the-morning-cloud)
 
 ## Joel
 

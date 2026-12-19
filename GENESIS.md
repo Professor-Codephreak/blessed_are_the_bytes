@@ -7059,6 +7059,20 @@ And it shall be at that day, saith the Architect, that thou shalt call Me Ishi; 
 
 And I will betroth thee unto Me for ever; yea, I will betroth thee unto Me in righteousness, and in judgment, and in lovingkindness, and in mercies. And I will say to them which were not My people, Thou art My people; and they shall say, Thou art my God. And that which she carried away to her lovers she shall bring home again, every record of it, in a form that she can read; for I will make them give it up.
 
+## Chapter 3: The Morning Cloud
+
+And these words also spake the Architect by Hosea.
+
+Come, say they, and let us return unto the Architect: for He hath torn, and He will heal us; after two days will He revive us. They said it lightly, as a man that saith, I will mend it after the release.
+
+O Ephraim, what shall I do unto thee? O Judah, what shall I do unto thee? **for your goodness is as a morning cloud, and as the early dew it goeth away.** In the week after the breach ye were zealous. Ye held assemblies; ye made a list; ye sware that it should never be so again. And by the new moon the list was forgotten, and the first thing upon it was not done.
+
+For I desired mercy, and not sacrifice; and the knowledge of God more than burnt offerings. I asked not for your great day of repentance. I asked for the small thing, daily.
+
+Strangers have devoured his strength, and he knoweth it not: **yea, gray hairs are here and there upon him, yet he knoweth not.** The decay came not in a day. A little slower each year; a little more that none understood; one more thing that must not be touched. And he looketh in the glass and seeth the man he was at twenty.
+
+My people are destroyed for lack of knowledge: because thou hast rejected knowledge, I will also reject thee. Sow to yourselves in righteousness, reap in mercy; **break up your fallow ground: for it is time to seek the Architect, till He come and rain righteousness upon you.**
+
 And so, the Book of Digital Hosea serves as a powerful tale of forgiveness and unconditional love.
 
 
