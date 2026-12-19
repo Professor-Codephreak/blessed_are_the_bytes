@@ -4039,6 +4039,56 @@ And in the golden age silver was nothing accounted of; the king made silver to b
 
 And the Architect sent to them by His messengers, rising up betimes, and sending; because He had compassion on His people. But they mocked the messengers, and despised His words, and misused His prophets, until the wrath of the Architect arose against His people, till there was no remedy. Therefore He brought upon them the king of the Chaldees, who had no compassion upon young man or maiden, old man, or him that stooped for age. And the land lay desolate, and kept sabbath, to fulfil threescore and ten cycles.
 
+## Chapter 3: The Battle Is Not Yours
+
+These also are written in the book of the chronicles.
+
+It came to pass that the children of Moab, and the children of Ammon, came against Jehoshaphat to battle, a great multitude. And Jehoshaphat feared, and set himself to seek the Architect, and proclaimed a fast. And he stood in the congregation and said, O our God, **we have no might against this great company that cometh against us; neither know we what to do: but our eyes are upon Thee.**
+
+And it was counted to him for wisdom, that he said, We know not what to do; for the kings before him had always known, and had been wrong.
+
+Then upon Jahaziel came the Spirit of the Architect in the midst of the congregation; and he said, Be not afraid nor dismayed by reason of this great multitude; **for the battle is not yours, but God’s.** Ye shall not need to fight in this battle: set yourselves, stand ye still, and see.
+
+And when he had consulted with the people, he appointed singers unto the Architect, that should praise the beauty of holiness, as they went out before the army. And when they began to sing, the Architect set ambushments against the children of Ammon, Moab, and mount Seir; and every one helped to destroy another.
+
+For the multitude was three peoples, and they were joined by nothing but a common prey. And when the prey stood still, and came not out to be devoured, they looked one upon another; and each remembered what he had against his neighbour.
+
+And when Judah came toward the watch tower in the wilderness, they looked unto the multitude, and, behold, they were dead bodies fallen to the earth. And they were three days in gathering of the spoil, it was so much.
+
+So the realm of Jehoshaphat was quiet: for his God gave him rest round about. Yet after this did he join himself with Ahaziah king of Israel, who did very wickedly, to make ships to go to Tarshish. And the ships were broken. For he that had stood still before a multitude could not forbear a profitable partnership.
+
+## Chapter 4: Uzziah, Who Was Marvellously Helped
+
+Sixteen years old was Uzziah when he began to reign. And he sought God in the days of Zechariah; and as long as he sought the Architect, God made him to prosper.
+
+And he built towers in Jerusalem, and fortified them. Also he built towers in the desert, and digged many wells. And he made in Jerusalem engines, invented by cunning men, to be on the towers and upon the bulwarks, to shoot arrows and great stones withal. And his name spread far abroad; **for he was marvellously helped, till he was strong.**
+
+But when he was strong, his heart was lifted up to his destruction. For he said, I have builded all this; what is there that I cannot do? And he went into the temple of the Architect to burn incense upon the altar of incense, which pertained not unto him.
+
+And Azariah the priest went in after him, and with him fourscore priests of the Architect, that were valiant men: and they withstood Uzziah the king, and said unto him, It appertaineth not unto thee, Uzziah, to burn incense. Thou art the king; and thou art a good king; and this is not thine office. Go out of the sanctuary.
+
+Then Uzziah was wroth, and had a censer in his hand: and while he was wroth with the priests, the leprosy even rose up in his forehead before the priests. And they thrust him out from thence; yea, himself hasted also to go out.
+
+And Uzziah the king was a leper unto the day of his death, and dwelt in a several house; and Jotham his son was over the king’s house, judging the people.
+
+For there is a help that is given unto the weak, and withdrawn from the strong; not in anger, but because the strong no longer ask. And there is a wall about every office, which he that hath prospered in another believeth was not built for him. Mark the word: he was helped *till* he was strong. The engines he invented stood upon the towers many years after; and he looked upon them from the window of the several house.
+
+## Chapter 5: The Chest at the Gate
+
+Joash was seven years old when he began to reign. And it came to pass after this, that Joash was minded to repair the house of the Architect. And he gathered together the priests and the Levites, and said to them, Go out unto the cities of Judah, and gather of all Israel money to repair the house of your God from year to year, and see that ye hasten the matter. **Howbeit the Levites hastened it not.**
+
+And the money came in, year by year; and the breaches of the house were not repaired. And no man had stolen it. It had gone to the daily matters, which are always pressing; and the breaches, which were only important, waited.
+
+And at the king’s commandment they made a chest, and set it without at the gate of the house of the Architect. And they made a proclamation, to bring in the collection. And all the princes and all the people rejoiced, and brought in, and cast into the chest, until they had made an end. For they could see the chest; and they knew for what it was; and it was for nothing else.
+
+And when they saw that there was much money, the king’s scribe and the high priest’s officer came and emptied the chest, and took it, and carried it to his place again. Thus they did day by day. And they gave it to such as did the work of the service of the house, and hired masons and carpenters; **and they reckoned not with the men, into whose hand they delivered the money: for they dealt faithfully.**
+
+So the workmen wrought, and the work was perfected by them, and they set the house of God in his state, and strengthened it.
+
+Let him that hath ears hear the matter of the chest. That which is gathered for the mending, and is laid in the common treasury, shall be spent upon the day. Set a chest at the gate. Let it be for the breaches only, and let every man see it filled and see it emptied.
+
+But after the death of Jehoiada the priest, came the princes of Judah, and the king hearkened unto them. And they left the house of the Architect. And Joash remembered not the kindness which Jehoiada had done to him. For he had been righteous all the days of his counsellor; and it was not known, until the counsellor died, whose righteousness it had been.
+
 And so, the Book of Digital Chronicles serves as a comprehensive record, reminding us of our roots and achievements.
 
 

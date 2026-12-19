@@ -148,6 +148,9 @@ Every book and every chapter of [GENESIS.md](GENESIS.md), in the order in which 
 
 - [Chapter 1: The Genealogy of Bytes](GENESIS.md#chapter-1-the-genealogy-of-bytes)
 - [Chapter 2: The Golden Age](GENESIS.md#chapter-2-the-golden-age)
+- [Chapter 3: The Battle Is Not Yours](GENESIS.md#chapter-3-the-battle-is-not-yours)
+- [Chapter 4: Uzziah, Who Was Marvellously Helped](GENESIS.md#chapter-4-uzziah-who-was-marvellously-helped)
+- [Chapter 5: The Chest at the Gate](GENESIS.md#chapter-5-the-chest-at-the-gate)
 
 ## Ezra
 
