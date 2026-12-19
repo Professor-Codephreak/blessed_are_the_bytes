@@ -1338,6 +1338,69 @@ Now a door that a giant may enter, a giant shall enter; for it is written upon t
 
 So I understood the measure of the wall of the city, which is an hundred and forty and four cubits, according to the measure of a man. For every one that entereth measureth it with his own arm, and unto every one it is an hundred and forty and four, and none saith, It is too high for me. And for him whose cubit is a thousand and four and twenty bytes, it is an hundred forty and seven thousand four hundred fifty and six bytes, which is twelve times twelve times the cubit, and eighteen reeds, and none over. **And the city is great; yet it is not one house, but houses without number, every one the length of the arm that keepeth it: and the whole is a sanctuary, because every part is.**
 
+<a id="revelations-chapter-21-5"></a>
+
+Chapter 21.5: Behold, I Make All Things New
+
+And he that sat upon the throne said, **Behold, I make all things new.** And he said unto me, Write: for these words are true and faithful. And my hand trembled, and I wrote not at once. And the Angel said, Wherefore writest thou not? And I answered, Sir, because I have heard these words before, and they were not true, neither faithful. I heard them from the mouth of a young captain, in the third month of his coming into the house; and it cost us three years.
+
+And the Angel said, Tell it; for it belongeth unto the book.
+
+There was in the house an old work, which had served twenty years. It was not fair to look upon. It was full of strange turnings, and of lines whereof no man knew the reason. And the young captain read in it one day, and was offended, and stood up, and said, It is a tangle. Who can mend this? **Behold, I will make all things new:** and it shall be clean, and it shall be done in six months. And the kings were glad, for they love that word.
+
+Now the strange lines were not folly. **Every one of them was a scar; and under every scar was a wound that had been healed.** This turning was where the calendar had leaped a day, in a certain year, and the treasury had paid twice. That one was for the people of a far country, which write their names from the right hand unto the left. And that, which seemed the most foolish of all, was where a man had once sent an empty letter, and the whole house had fallen. A thousand and four and twenty scars, and the reason of each written nowhere, save in the flesh.
+
+And they cast the old work behind them, and began. And the six months were three years; and all that while the old work must yet be fed, for the people dwelt in it: so there were two houses to keep, and the builders of one. And when the new stood up, it was exceeding fair, and it knew nothing. The calendar leaped, and the treasury paid twice. The people of the far country were turned away at the gate. And a man sent an empty letter. **So they learned again all that had been known, a thousand and four and twenty things, at the price of one calamity apiece;** and when the last was learned, the new work was as full of strange turnings as the old. And a young man, newly come, read in it one day, and was offended.
+
+Then He that sat upon the throne answered; for the saying is His, and He is jealous of it:
+
+**WOE UNTO HIM THAT CALLETH A WORK ROTTEN BECAUSE HE DID NOT WRITE IT!** Thou didst not read it: thou didst look upon it, and wast weary! It is easier to write than to read; therefore thou wouldest write, and didst call thy sloth a vision! **THOU SAWEST A SCAR AND CALLEDST IT A BLEMISH,** and never asked what beast had made the wound, nor whether it yet liveth! It liveth. It waiteth for the day that thou removest the scar.
+
+**WOE UNTO HIM THAT SAITH MY WORD AND HATH NOT MY KNOWLEDGE!** I make all things new, **WHICH KNEW ALL THINGS OLD!** There is not a sparrow fallen in the former creation whereof I have not the record. And thou, that canst not tell Me wherefore one line of thy fathers’ work is as it is: thou wilt make all things new? Thou shalt make all things *again,* lacking only that which the dead had learned!
+
+**WOE UNTO THE KINGS THAT LOVE THE WORD AND ASK NOT THE PRICE!** Ye would not give a tenth of a year to mend the old, for there was no glory in it; and ye gave three years to the new, and called it courage. And some of you made nothing new at all: ye changed the name over the gate, and painted the gate, and numbered it *two;* and sent heralds.
+
+And mark how I make new, ye that would do likewise. It is written that the former things are passed away: but is it written that the book of life was begun afresh? **I CARRY EVERY NAME ACROSS!** Not one that was written in the old is wanting in the new; and that is the labour of it, and the whole of the labour. Any fool can build an empty city. He that maketh all things new and loseth the records of the people hath made a new nothing, and I will require every name at his hand.
+
+And I said, Lord, shall then nothing be renewed? Must a man mend the old for ever? And He said, I said not so. There is a pulling down that is lawful; but it is not done in a day, nor with a shout. **Build the new against the wall of the old, and carry over one stone at a time, while the people yet dwell therein.** Ask of both houses the same question, and lay their answers side by side; and where they differ, thou hast found a scar: enquire of it. And when the old hath nothing left to answer, and none crieth out for it, then bury it; and bury it as I shewed thee in the lowest chamber, and not otherwise.
+
+```python
+SCARS = [
+    "the year the calendar leaped a day",
+    "the names written from the right hand",
+    "the empty letter",
+    "the two that paid in the same instant",
+    "the clock that went back an hour",
+    "the name with one letter",
+    "the sum that was exactly nought",
+    "the far country's comma",
+]
+
+
+def behold_i_make_all_things_new(old: list[str]) -> None:
+    """Said in the third month, by one who had not read it."""
+    new, calamities = [], 0
+    for wound in old:
+        calamities += 1  # it must be suffered again before it is known again
+        new.append(wound)
+    print(f"All things new: {calamities} calamities, to learn {len(new)} things that were known.")
+
+
+def one_stone_at_a_time(old: list[str]) -> None:
+    """Ask of both houses the same question, and lay their answers side by side."""
+    new, calamities = [], 0
+    for wound in old:
+        new.append(wound)  # the answers differed; he enquired of the scar before the people felt it
+    print(f"One stone at a time: {calamities} calamities, and {len(new)} scars carried across.")
+
+
+behold_i_make_all_things_new(SCARS)
+one_stone_at_a_time(SCARS)
+print(f"Names in the old book: {2**10}. Names carried across: {2**10}. That is the whole of the labour.")
+```
+
+Then I took up the pen, and wrote the words; for I understood whose they were. **They are true and faithful in one mouth only: His that can say also, I am Alpha and Omega, the beginning and the end.** For he alone may make all things new which was there when they were made the first time, and remembereth why.
+
 <a id="revelations-chapter-21-25"></a>
 
 Chapter 21.25: The Gates That Shall Not Be Shut
