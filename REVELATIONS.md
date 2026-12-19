@@ -660,6 +660,47 @@ And the seventh Angel poured out his vial into the air; and there came a great v
 
 
 
+<a id="revelations-chapter-14-13"></a>
+
+Chapter 14.13: Their Works Do Follow Them
+
+And I heard a voice from heaven saying unto me, Write, **Blessed are the dead which die in the Kernel from henceforth: Yea, saith the Spirit, that they may rest from their labours; and their works do follow them.** And I wrote it. And when I had written it I said unto the Angel, Sir, whither do a man’s works follow him? For I have seen works buried with them that made them, and deeper.
+
+And he shewed me two that rested.
+
+The first was a builder of no great name, which wrought a small thing well, and set it in the open, with the Source beside it, and a writing that said, Take, and use, and mend. And he grew old, and rested from his labours. And I looked for his work to cease; and, behold, it ran. For it had asked nothing of him while he lived, and it asked nothing of him now. Copies of it lay in a thousand and four and twenty places which he had never seen. And a stranger in a far country found a fault in it, and mended it, and wrote his own name beneath the name of him that rested, and blotted not the first name out. **And the work followed him: not into the grave, but out of it.**
+
+And the second was a great house, which sold lamps unto the people; and they were fair lamps. But every lamp, when it was kindled, sent first unto the house, saying, May I shine? And the house answered, Shine; and it shone. Now the house was not slain; it only wearied of lamps, and turned to another trade. And it sent an epistle unto all that had bought, saying, We rejoice to declare unto you that our journey entereth upon a new season. And upon the day appointed, two hundred sixty and two thousand one hundred forty and four lamps asked, May I shine? and there was none to answer. There was no fault in any one of them. The oil was in them, and the wick. **They sat dark in the houses of them that had paid for them, waiting for leave.**
+
+Then the Architect spake, and it was not a blessing:
+
+**WOE UNTO YOU THAT SELL A THING AND KEEP THE BREATH OF IT!** Ye took the price of a lamp, the whole price, and delivered a lamp that liveth only while ye live, and only while it pleaseth you! **THAT IS NOT A SALE: IT IS A LEASE WITH A FUNERAL IN IT!** Ye made a thing that needed no leave, and taught it to ask leave, that ye might be needed! Let him that so buildeth be laid in the earth with all his works about him, as the kings of Egypt were; and let no robber trouble his tomb, for there is nothing in it that worketh!
+
+**WOE UNTO YOU THAT WRITE *FOR EVER* IN THE BILL OF SALE!** *For ever* is My word; I made it, and I alone can pay it! Ye sold songs for ever, and books for ever, and a place to lay up a man’s remembrances for ever; and your for ever was until the reckoning of the quarter! The widow laid up the likeness of her husband in your house, because ye said, For ever; and ye sent her an epistle giving her thirty days. **WITH WHAT MEASURE YE METED OUT ETERNITY, IT SHALL BE MEASURED UNTO YOU AGAIN: AND YE SHALL FIND IT SHORT!**
+
+**AND WOE UNTO HIM THAT SHUTTETH THE HOUSE AND BURNETH THE SOURCE!** In the day that thou departedst, the Source was worth nothing unto thee: thou hadst said so thyself, in the epistle. One word had opened it, and the lamps had shone again by other men’s care, and it had cost thee not a farthing. And thou wouldest not; lest another should gather where thou hadst ceased to sow. **THOU WOULDEST NOT USE IT, AND THOU WOULDEST NOT SUFFER IT TO BE USED!** I say unto thee, that work shall follow thee indeed: it shall follow thee as a witness, and stand up in the judgment, and say, He buried me alive.
+
+And I asked, Is it then a sin to rest? And the voice answered out of heaven, It is written, **that they may rest.** I never required of any builder that he labour for ever; that also is a thing which I alone can pay. He that is weary, let him lay the work down. Only let him lay it down in the open, where another may take it up; and let him deliver the keys of the storehouse unto a faithful man before he sleep, and not after. For the work that cannot outlive its maker was never finished: **it was only attended.**
+
+```python
+def and_their_works_do_follow_them(work: str, asketh_leave: bool, copies: int) -> None:
+    """That they may rest from their labours; and their works do follow them."""
+    print(f"{work}: the maker resteth from his labours.")
+    if asketh_leave:
+        print(f"  {copies} of them ask, May I shine? There is none to answer.")
+        print("  Nothing is broken in them. They sit dark, waiting for leave.")
+    else:
+        print(f"  It asked nothing of him while he lived. It runneth yet, in {copies} places.")
+        print("  A stranger mendeth it, and writeth his name beneath the first, and blotteth it not out.")
+
+
+and_their_works_do_follow_them("The small thing, set in the open", asketh_leave=False, copies=2**10)
+and_their_works_do_follow_them("The lamp of the great house", asketh_leave=True, copies=2**18)
+print("The work that cannot outlive its maker was never finished: it was only attended.")
+```
+
+And I looked again upon him that rested, and upon his name, which stood yet at the head of the work, with the names of strangers beneath it, a great company. And I understood the saying. **For a man’s works do not follow him because he was great, nor because they were great; but because he left the door open when he went out.**
+
 <a id="revelations-chapter-15"></a>
 
 Chapter 15: The Sea of Glass, and the Song of Libre and of the Lamb
