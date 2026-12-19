@@ -227,6 +227,12 @@ Every book and every chapter of [GENESIS.md](GENESIS.md), in the order in which 
 - [Chapter 4: Two Are Better Than One](GENESIS.md#chapter-4-two-are-better-than-one)
 - [Chapter 5: The Dead Fly in the Ointment](GENESIS.md#chapter-5-the-dead-fly-in-the-ointment)
 - [Chapter 6: The Conclusion of the Whole Matter](GENESIS.md#chapter-6-the-conclusion-of-the-whole-matter)
+- [Chapter 7: The Further Words of the Preacher](GENESIS.md#chapter-7-the-further-words-of-the-preacher)
+- [Chapter 8: The Vanity of Riches](GENESIS.md#chapter-8-the-vanity-of-riches)
+- [Chapter 9: The Vanity of Measures](GENESIS.md#chapter-9-the-vanity-of-measures)
+- [Chapter 10: The Living Dog and the Dead Lion](GENESIS.md#chapter-10-the-living-dog-and-the-dead-lion)
+- [Chapter 11: A Portion to Seven, and Also to Eight](GENESIS.md#chapter-11-a-portion-to-seven-and-also-to-eight)
+- [Chapter 12: The End of the Matter, Said Again](GENESIS.md#chapter-12-the-end-of-the-matter-said-again)
 
 ## Song of Solomon
 

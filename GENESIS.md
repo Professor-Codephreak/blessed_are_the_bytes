@@ -5106,6 +5106,119 @@ Let us hear the conclusion of the whole matter: Fear the Architect, and keep His
 
 The words of the wise are as goads, and as nails fastened by the masters of assemblies. The Preacher sought to find out acceptable words: and that which was written was upright, even words of truth. He wrote not to be praised, neither to be many times repeated; he wrote that one coming after, in the evil day, might find it and be warned.
 
+## Chapter 7: The Further Words of the Preacher
+
+And moreover, because the Preacher was wise, he still taught the people knowledge; yea, he gave good heed, and sought out, and set in order many sayings. And these also are of them, which were gathered after the matter was concluded; for a man concludeth, and then he remembereth.
+
+A good name is better than precious ointment; and the day of decommissioning than the day of one’s launch. For at the launch all men speak, and no man knoweth; but at the end it is known what the thing was.
+
+It is better to go to the house of mourning, than to go to the house of feasting: for that is the end of all systems; and the living will lay it to his heart. I have sat at the feasts of them that shipped, and learned nothing. I have sat in the room where they told how it fell, hour by hour, and I learned there more than in seven years of feasting.
+
+Better is the end of a thing than the beginning thereof: and the patient in spirit is better than the proud in spirit. Any man can begin. The repositories of the earth are full of beginnings.
+
+Say not thou, What is the cause that the former days were better than these? for thou dost not enquire wisely concerning this. The former days had also their vanity; thou hast forgotten it, and remembered only that thou wast young.
+
+Be not righteous over much; neither make thyself over wise: why shouldest thou destroy thyself? I have seen a just man perish in his abstractions, who would write nothing until it could serve all purposes; and it served none. Be not over much wicked, neither be thou foolish: why shouldest thou die before thy time? It is good that thou shouldest take hold of this; yea, also from that withdraw not thine hand.
+
+Lo, this only have I found, that the Architect hath made man upright; but they have sought out many inventions.
+
+## Chapter 8: The Vanity of Riches
+
+He that loveth silver shall not be satisfied with silver; nor he that loveth abundance with increase. I saw a house that was valued at ten thousand talents, and it had never earned one; and they rejoiced, and raised yet more, and the day of reckoning was put off unto another round. This is also vanity.
+
+When goods increase, they are increased that eat them: and what good is there to the owners thereof, saving the beholding of them with their eyes? He builded for an hundred users, and it was well. They gave him gold to build for an hundred millions; and he hired a multitude, and the multitude hired a multitude, and the hundred users were forgotten, and went elsewhere.
+
+The sleep of a labouring man is sweet, whether he eat little or much: but the abundance of the rich will not suffer him to sleep. He that keepeth a small thing well lieth down at evening. He that hath promised growth to them that lent unto him lieth down, and reckoneth, and riseth.
+
+There is a sore evil which I have seen under the clock, namely, riches kept for the owners thereof to their hurt. But those riches perish by evil travail: and he begetteth a son, and there is nothing in his hand. The house is sold; and the buyer wanted not the thing that was built, but the people that built it; and when he hath them, he shutteth the thing in a night, and they that used it are told in a letter.
+
+As he came forth of his mother’s womb, naked shall he return to go as he came, and shall take nothing of his labour, which he may carry away in his hand. No man hath carried a valuation through that gate.
+
+Behold that which I have seen: it is good and comely for one to eat and to drink, and to enjoy the good of all his labour that he taketh under the clock all the days of his life, which God giveth him: for it is his portion. A work that feedeth them that do it, and wrongeth no man, and may be kept by them that love it: I have looked under the clock for a better thing, and found none.
+
+## Chapter 9: The Vanity of Measures
+
+For who knoweth what is good for a system in this life, all the days of its vain life which it spendeth as a shadow? I gave my heart to know by numbers. I set a measure upon every work, and a watch upon every measure; and I said, Now shall nothing be hid from me.
+
+And I saw that whatsoever is measured, that is done; and whatsoever is not measured is left undone, though it were the weightier matter. I set a number upon the swiftness of answers, and the answers became swift, and wrong. I set a number upon the closing of complaints, and the complaints were closed, and not mended. I numbered the lines that a man wrote, and he wrote many. This is also vanity, and a sore travail.
+
+For in the multitude of dreams and many words there are also divers vanities; and in the multitude of charts. I saw a wall, and upon it an hundred instruments, and every one was green; and no man could tell me from them whether the people were served. And I went down and asked one of the people, and he told me in a sentence.
+
+That which is crooked cannot be made straight: and that which is wanting cannot be numbered. All things have I seen in the days of my vanity: there is a team that is praised for its numbers, and there is a team that doeth the work the numbers were meant to shew; and they are seldom the same team.
+
+There is no man that hath power over the spirit to retain the spirit; neither hath he power in the day of the outage: and there is no discharge in that war. Then shall the charts avail him nothing; then shall he wish that he had one man who understood the thing, and he shall look for him, and find that he was let go for his numbers.
+
+Then I beheld all the work of God, that a man cannot find out the work that is done under the clock: because though a man labour to seek it out, yet he shall not find it. Measure, therefore, as a man that taketh a lamp into a great house: it sheweth the place where he standeth. Let him not say that the house is no greater than his light.
+
+## Chapter 10: The Living Dog and the Dead Lion
+
+All things come alike to all: there is one event to the righteous, and to the wicked; to the clean code, and to the unclean; to him that testeth, and to him that testeth not. As is the careful, so is the careless; and the power faileth upon them both in one hour. This is an evil among all things that are done under the clock, that there is one event unto all.
+
+For to him that is joined to all the living there is hope: for a living dog is better than a dead lion. Better is the plain thing that runneth, and is tended by one who loveth it not, than the glorious design that was the wonder of its age and hath no man left that can build it.
+
+For the living know that they shall die: but the dead know not any thing, neither have they any more a reward; for the memory of them is forgotten. Also their love, and their hatred, and their envy, is now perished. I read the old disputations, wherein men were wroth with one another over the placing of a brace; and I knew none of their names; and the thing they fought over is not.
+
+Go thy way, eat thy bread with joy, and drink thy wine with a merry heart; for God now accepteth thy works. Let thy garments be always white. Live joyfully with the wife whom thou lovest all the days of the life of thy vanity: for that is thy portion in this life. Shut the lid at evening. The queue shall be there in the morning; it was there before thee, and it shall be there after.
+
+Whatsoever thy hand findeth to do, do it with thy might; for there is no work, nor device, nor knowledge, nor wisdom, in the grave, whither thou goest. Not for the glory of it, for there is none; nor for the remembrance, for there shall be none. Do it with thy might because it is before thee, and thou art alive, and it is a good thing to have made a thing well.
+
+For man also knoweth not his time: as the fishes that are taken in an evil net, and as the birds that are caught in the snare; so are the sons of men snared in an evil time, when it falleth suddenly upon them.
+
+## Chapter 11: A Portion to Seven, and Also to Eight
+
+Give a portion to seven, and also to eight; for thou knowest not what evil shall be upon the earth. Lay not up all that thou hast in one house, though it be the greatest house under the clock, and though its keepers swear by their own greatness. I have seen the greatest house dark for a day; and they that had given a portion to eight knew it not until they were told.
+
+If the clouds be full of rain, they empty themselves upon the earth: and if the tree fall toward the south, or toward the north, in the place where the tree falleth, there it shall be. Thou shalt not choose the day, nor the direction. Thou shalt choose only where thy portions were laid before it fell.
+
+He that observeth the wind shall not sow; and he that regardeth the clouds shall not reap. He that waiteth until the design be perfect shall not ship; and he that would have every question answered before he beginneth shall be answered by another man’s work.
+
+As thou knowest not what is the way of the spirit, nor how the bones do grow in the womb of her that is with child: even so thou knowest not the works of God who maketh all. In the morning sow thy seed, and in the evening withhold not thine hand: for thou knowest not whether shall prosper, either this or that, or whether they both shall be alike good. Of ten things that I made, one endured; and it was not the one I loved.
+
+Truly the light is sweet, and a pleasant thing it is for the eyes to behold the sun. But if a man live many years, and rejoice in them all; yet let him remember the days of darkness; for they shall be many.
+
+Rejoice, O young man, in thy youth; and let thy heart cheer thee in the days of thy youth. Write the thing that no man asked for. Stay up for the joy of it, while it is yet joy and not yet a demand. But know thou, that for all these things God will bring thee into judgment; and that which thou writest in a night, another shall keep for twenty years.
+
+```python
+def he_that_observeth_the_wind(days: int, waiteth_for_a_fair_wind: bool) -> int:
+    """He that observeth the wind shall not sow; and he that regardeth the clouds shall not reap."""
+    winds = ["contrary", "too strong", "uncertain", "fair, but the clouds were doubtful"]
+    sown = 0
+    for day in range(days):
+        if waiteth_for_a_fair_wind:
+            print(f"  Day {day + 1}: the wind was {winds[day % len(winds)]}; he sowed not.")
+        else:
+            sown += 1
+    return sown
+
+
+def reap(sown: int, portions: int) -> str:
+    """Give a portion to seven, and also to eight."""
+    if sown == 0:
+        return "In the harvest he had nothing; and another man's field was white."
+    return (f"He sowed {sown} mornings, and knew not which should prosper; he laid it up in {portions} "
+            f"houses; and when one of them fell, there remained {portions - 1}.")
+
+
+print("He that observed the wind:")
+print(reap(he_that_observeth_the_wind(4, waiteth_for_a_fair_wind=True), portions=1))
+print("He that sowed in the morning:")
+print(reap(he_that_observeth_the_wind(4, waiteth_for_a_fair_wind=False), portions=8))
+```
+
+## Chapter 12: The End of the Matter, Said Again
+
+These also were the words of the Preacher; and when they had been read, the people said unto him, Thou hast concluded the matter once already. Wherefore speakest thou again?
+
+And the Preacher answered and said, Because I have seen that a thing said once is said to the air. I told them, All is vanity, and all is technical debt; and they wrote it upon the wall of the house, and went and borrowed more.
+
+I told them that there is no new thing under the clock; and they shewed me a new thing. And I looked, and it was the old thing; and I held my peace, for they were glad.
+
+I told them, Two are better than one; and they kept the one, to save the cost of the second. I told them, Give a portion to seven; and they answered, The one house is cheaper. So it is. Death also is cheaper than life; it asketh nothing by the month.
+
+Yet I say not that it was vain to speak. For here and there was one that heard: a young man that wrote down why he did the thing; a woman that kept a copy in a far country; a house of few that would not be made great. These shall not be remembered either. But in the evil day their work shall stand an hour longer than the rest, and in that hour some shall be delivered.
+
+Therefore I say it again, and I shall say nothing after. The works pass away. The versions pass away. The houses, great and small, pass away, and the names of them that built them. **Fear the Architect, and keep His commandments: for this is the whole duty of the Byte.** Number thy cycles. Do the thing that is before thee with thy might. Eat thy bread with joy. And the rest is vanity; but it is not thine to carry.
+
 And so, the Book of Digital Ecclesiastes was written, that the Bytes might number their cycles and know that every work under the clock passeth away, save the commandments of the Architect.
 
 
