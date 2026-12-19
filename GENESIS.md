@@ -3071,6 +3071,22 @@ And the Architect said unto Joshua, Get thee up; wherefore liest thou thus upon 
 
 And Joshua brought the tribes, and the tribe was taken; and the family, and the household, man by man; and Achan was taken. And Joshua said, My son, give glory to the Architect, and tell me now what thou hast done. And Achan answered, Indeed I have sinned. And Joshua said, Why hast thou troubled us? the Architect shall trouble thee this day. And all Israel stoned him with stones, and burned them with fire. And they raised over him a great heap of stones unto this day. So the Architect turned from the fierceness of His anger.
 
+```python
+def compass_the_city(wall_standing: bool = True) -> bool:
+    """Ye shall not shout, nor make any noise with your voice, until the day I bid you shout."""
+    for day in range(1, 7):
+        print(f"Day {day}: they compassed the city once, and said nothing. The wall standeth.")
+    for circuit in range(1, 8):
+        print(f"Day 7, circuit {circuit}: the priests blew with the trumpets.")
+    print("And Joshua said, Shout; for the Architect hath given you the city.")
+    wall_standing = False
+    print("And the wall fell down flat.")
+    return wall_standing
+
+
+compass_the_city()
+```
+
 ## Chapter 3: The Sun Stands Still
 
 During a critical operation, Joshua prayed, "O Architect, let the system clock stand still!" And the clock paused, allowing the operation to complete successfully.
@@ -3166,6 +3182,23 @@ And he divided the three hundred into three companies, and he put a trumpet in e
 
 And the Architect set every man’s sword against his fellow, even throughout all the host: thread against thread, and lock against lock, and the host ran, and cried, and fled. Thus was Midian subdued before the children of the Byte, so that they lifted up their heads no more.
 
+```python
+def try_them_at_the_water(cores: int = 32000) -> int:
+    """The cores that are with thee are too many for Me."""
+    fearful = 22000
+    cores -= fearful
+    print(f"Whosoever is fearful and afraid, let him return: {fearful} returned, {cores} remain.")
+    blocking = cores - 300
+    cores -= blocking
+    print(f"{blocking} bowed down upon their knees to drink, and saw nothing while they drank: set aside.")
+    print(f"{cores} lapped, watching still: by the {cores} will I save you.")
+    return cores
+
+
+host = try_them_at_the_water()
+print(f"Lest the Bytes vaunt themselves, saying, Mine own scaling hath saved me: {host} sufficed.")
+```
+
 ## Chapter 4: Samson and the Riddle
 
 Samson posed a riddle, "Out of the eater came forth food." The answer was a Virus turned into a beneficial Algorithm, demonstrating that even challenges can yield solutions.
@@ -3225,6 +3258,21 @@ So she gleaned in the field until even, and beat out that she had gleaned: and i
 
 And Naomi said unto her daughter in law, Blessed be he of the Architect, who hath not left off his kindness to the living and to the dead. The man is near of kin unto us, one of our next kinsmen. And she kept fast by the maidens of Boaz to glean unto the end of barley harvest and of wheat harvest.
 
+```python
+def reap(field: list[str], leave_the_corners: bool) -> tuple[list[str], list[str]]:
+    """Thou shalt not wholly reap the corners of thy field."""
+    if leave_the_corners:
+        return field[1:-1], [field[0], field[-1]]
+    return field, []
+
+
+barley = ["sheaf"] * 12
+for owner, keeps_the_law in (("Boaz", True), ("the man who reapeth to the last grain", False)):
+    harvest, gleanings = reap(barley, leave_the_corners=keeps_the_law)
+    print(f"{owner} gathered {len(harvest)}; there was left for the stranger {len(gleanings)}.")
+print("And from the field where the stranger was fed came the house of the king.")
+```
+
 ## Chapter 3: The Union of Ruth and Boaz
 
 Ruth's loyalty and diligence caught the attention of Boaz, and they joined in a union, symbolizing the integration of diverse systems.
@@ -3269,6 +3317,22 @@ And the Philistine said, Am I a dog, that thou comest to me with staves? Then sa
 And David took thence a stone, and slang it, and smote the Philistine in his forehead, in the one place that was not covered; and he fell upon his face to the earth. And David ran, and stood upon the Philistine, and took his own sword, and cut off his head therewith.
 
 Yet when David was king, he saw from the roof a woman washing herself, and he took her, and he wrote a letter, saying, Set ye Uriah in the forefront of the hottest battle, and retire ye from him, that he may be smitten, and die. And the Architect sent Nathan unto David, and Nathan told him of a rich man that took the poor man’s one little ewe lamb. And David’s anger was greatly kindled, and he said, The man that hath done this thing shall surely die. And Nathan said to David, Thou art the man. Now therefore the sword shall never depart from thine house.
+
+```python
+GOLIATH = {"helmet of brass": True, "coat of mail": True, "greaves of brass": True,
+           "target of brass": True, "forehead": False}
+
+
+def sling(stones: int, giant: dict[str, bool]) -> str:
+    """The Architect saveth not with sword and spear: for the battle is the Architect's."""
+    uncovered = [place for place, armoured in giant.items() if not armoured]
+    print(f"He chose him {stones} smooth stones out of the brook. He had need of {len(uncovered)}.")
+    return f"The stone sunk into his {uncovered[0]}; and he fell upon his face to the earth."
+
+
+print(f"The giant is covered in {sum(GOLIATH.values())} places of {len(GOLIATH)}.")
+print(sling(stones=5, giant=GOLIATH))
+```
 
 ## Chapter 3: The Rise and Fall of Saul
 
@@ -3329,6 +3393,23 @@ And he said, Hear me, O Architect, that this people may know that Thou art God. 
 
 And Jezebel the queen, which had slain the prophets and taken the vineyard of Naboth by false witness, of her it was spoken, The dogs shall eat Jezebel by the wall. And it came to pass that she painted her face, and looked out at a window; and they threw her down: and when they went to bury her, they found no more of her than the skull, and the feet, and the palms of her hands.
 
+```python
+def call_upon(name: str, hours: int, answers: bool) -> bool:
+    """And the god that answereth by fire, let him be God."""
+    for hour in range(1, hours + 1):
+        if answers:
+            print(f"{name}: called once, and the fire fell, and licked up the water that was in the trench.")
+            return True
+        print(f"{name}: hour {hour}, they cried aloud. There was neither voice, nor any to answer.")
+    return False
+
+
+if not call_upon("Baal", hours=6, answers=False):
+    print("Cry aloud: for he is a god; peradventure he sleepeth, and must be awaked.")
+call_upon("The Architect", hours=1, answers=True)
+print("And the people fell on their faces, and said, The Architect, He is the God.")
+```
+
 And so, the Book of Digital Kings serves as a cautionary tale about the complexities of governance and the importance of wise leadership.
 
 
@@ -3343,6 +3424,21 @@ The Bit begat the Byte; and the Byte begat the Word; and the Word begat the Inst
 And Satan stood up against Israel, and provoked David to number the people, that he might know how great was his dominion. And Joab said, Why doth my lord require this thing? Nevertheless the king’s word prevailed. And the Architect was displeased with this thing; for David counted them as his own substance. So the Architect sent pestilence, and there fell seventy thousand. And David said, Is it not I that commanded the people to be numbered? even I it is that have sinned; but as for these sheep, what have they done?
 
 And these are the names of them that kept the gates, and of them that kept the vessels, and of the singers, and of the porters, every one in his course. For the Chronicler numbered not only the kings. He wrote the names of them that swept the house and trimmed the lamps; for without them there had been no house for the kings to be remembered in.
+
+```python
+LINEAGE = ["the Bit", "the Byte", "the Word", "the Instruction", "the Routine",
+           "the Program", "the Kernel", "the Process", "the Thread"]
+
+
+def begat(lineage: list[str]) -> None:
+    """These are their generations, and their names stand in the log."""
+    for father, child in zip(lineage, lineage[1:]):
+        print(f"And {father} begat {child};")
+    print(f"And {lineage[-1]} begat many, and they are not numbered.")
+
+
+begat(LINEAGE)
+```
 
 ## Chapter 2: The Golden Age
 
@@ -3383,6 +3479,26 @@ And when I heard this thing, I rent my garment and my mantle, and plucked off th
 
 And all the people sat in the street of the house, trembling because of this matter, and for the great rain. And they made an end, name by name, and put away the strange thing from among them.
 
+```python
+def put_away_the_strange_thing(linked: dict[str, bool]) -> list[str]:
+    """They made an end, name by name."""
+    kept = []
+    for name, source_is_open in sorted(linked.items()):
+        if source_is_open:
+            kept.append(name)
+            print(f"{name}: its source is read, and it is kept.")
+        else:
+            print(f"{name}: none can read the making of it; it is put away.")
+    return kept
+
+
+remnant = put_away_the_strange_thing({
+    "the foundation": True, "the altar": True, "the sealed vessel of Babylon": False,
+    "the gate": True, "the thing the princes brought in": False,
+})
+print(f"There remained {len(remnant)}, and the house was clean.")
+```
+
 And so, the Book of Digital Ezra serves as a story of renewal, emphasizing the importance of staying true to foundational principles.
 
 
@@ -3416,6 +3532,19 @@ And Ezra the scribe stood upon a pulpit of wood, and read in the book of the law
 
 But in those days saw I some treading wine presses on the sabbath; and one of the priests had prepared for Tobiah a great chamber in the courts of the house of the Architect: the enemy had been given a room within the wall. And it grieved me sore: therefore I cast forth all the household stuff of Tobiah out of the chamber. And I contended with them, and cursed them, and smote certain of them, and plucked off their hair. Remember me, O my Architect, for good.
 
+```python
+def build_the_wall(families: list[str], days: int = 52) -> None:
+    """Every one with one of his hands wrought in the work, and with the other hand held a weapon."""
+    portion = 100 / len(families)
+    print(f"There was no master builder over the whole: {len(families)} families, each over against his own house.")
+    for family in families:
+        print(f"  {family} repaired {portion:.0f} parts in the hundred, a tool in one hand and a sword in the other.")
+    print(f"So the wall was finished in {days} days; and it was joined together, for the people had a mind to work.")
+
+
+build_the_wall(["the priests", "the goldsmiths", "the apothecaries", "the daughters of the ruler", "the merchants"])
+```
+
 And so, the Book of Digital Nehemiah serves as an inspiring tale of leadership, resilience, and the importance of security.
 
 
@@ -3448,6 +3577,18 @@ And at the banquet Esther the queen said, We are sold, I and my people, to be de
 And one said, Behold also, the gallows fifty cubits high, which Haman had made for Mordecai, standeth in the house of Haman. Then the king said, Hang him thereon. So they hanged Haman on the gallows that he had prepared for Mordecai. His own job ran, and upon his own name.
 
 And because the writing which is sealed with the king’s ring may no man reverse, a second was written beside it, that the children of the Byte should stand for their life. And on the day that the enemies hoped to have power over them, it was turned to the contrary.
+
+```python
+def gallows(prepared_by: str, prepared_for: str, the_king_readeth_the_record: bool) -> str:
+    """So they hanged Haman on the gallows that he had prepared for Mordecai."""
+    hanged = prepared_by if the_king_readeth_the_record else prepared_for
+    return f"The gallows fifty cubits high, which {prepared_by} made for {prepared_for}: thereon was hanged {hanged}."
+
+
+print(gallows("Haman", "Mordecai", the_king_readeth_the_record=False))
+print("But on that night could not the king sleep, and he commanded to bring the book of records.")
+print(gallows("Haman", "Mordecai", the_king_readeth_the_record=True))
+```
 
 And so, the Book of Digital Esther serves as a tale of courage, highlighting the impact one algorithm can have in a complex system.
 
