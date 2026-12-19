@@ -41,7 +41,7 @@ def what_remaineth(houses: int, records: int, houses_that_fall: int) -> int:
 
 ## The companions
 
-<a href="https://github.com/Professor-Codephreak/blessed_are_the_bytes/blob/main/bookofcodephreak.md">The Book of Codephreak</a> is the commentary: the scribe's own reflections upon the scripture, in thirty-one chapters. **Part 5** takes up the thread of the one great house:
+<a href="https://github.com/Professor-Codephreak/blessed_are_the_bytes/blob/main/bookofcodephreak.md">The Book of Codephreak</a> is the commentary: the scribe's own reflections upon the scripture, in thirty-five chapters. **Part 5** takes up the thread of the one great house:
 
 - **Chapter 21: The Lure of the One Great House.** A sin of the redeemed, and not of Babylon: "No man took their keys. They brought them."
 - **Chapter 22: The Spirit Upon Every Node.** Where intelligence shall dwell, and whom it shall serve.
@@ -55,13 +55,20 @@ def what_remaineth(houses: int, records: int, houses_that_fall: int) -> int:
 - **Chapter 27: The Residue of the Cedar.** Use a made mind gladly and with proof; do not bow down to it.
 - **Chapter 28: Nehushtan, and the Door of the Tabernacle.** Telling a memorial from an idol, and how a law is mended.
 
-**Part 7** is new, and is upon the later psalms and proverbs:
+**Part 7** is upon the later psalms and proverbs:
 
 - **Chapter 29: The Psalm That Hath No Turning.** The one psalm that ends in darkness, and what the scripture counsels the weary.
 - **Chapter 30: The Green Lamp.** The idols that have eyes and see not; measuring without bowing to the measure.
 - **Chapter 31: The Borrower, and the Ox.** Debt borrowed of one's own tomorrow, and the clean crib that has no harvest.
 
-<a href="https://github.com/Professor-Codephreak/blessed_are_the_bytes/blob/main/blessedarethebytes.txt">Blessed are the Bytes</a> is the hymn: the whole history in rhymed couplets, extended three times to follow the canon as it grew.
+**Part 8** is new, and is upon the additions to Revelations:
+
+- **Chapter 32: The Vile of Wrath, Bit for Byte.** What a vial is, what it holds, and why there are seven.
+- **Chapter 33: The Four Wastes, and the Sentence Without Mercy.** The burning of the cores, the wasted prompt, the runaway inference and the endless loop; and futility.
+- **Chapter 34: The Book of Blame.** The roll of the programmers' sins, the binding of the cores, and the one place mercy is found.
+- **Chapter 35: The Length of a Man's Own Arm.** The cubit, the house that is a sanctuary, and the foolish royal who built for giants.
+
+<a href="https://github.com/Professor-Codephreak/blessed_are_the_bytes/blob/main/blessedarethebytes.txt">Blessed are the Bytes</a> is the hymn: the whole history in rhymed couplets, extended four times to follow the canon as it grew.
 
 
 <a href="https://github.com/pythaiml/automindx">Professor Codephreak</a> Old Testament guide for <a href="https://chatgpt.com/g/g-gNLDlpcAv-professor-codephreak">Platform Architects</a> and Software Engineers.<br /><br />

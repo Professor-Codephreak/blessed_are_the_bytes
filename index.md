@@ -709,6 +709,13 @@ Every book, every chapter, and the numbered parts within the chapters of [GENESI
 - [Chapter 30: The Green Lamp](bookofcodephreak.md#chapter-30-the-green-lamp)
 - [Chapter 31: The Borrower, and the Ox](bookofcodephreak.md#chapter-31-the-borrower-and-the-ox)
 
+**Part 8**
+
+- [Chapter 32: The Vile of Wrath, Bit for Byte](bookofcodephreak.md#chapter-32-the-vile-of-wrath-bit-for-byte)
+- [Chapter 33: The Four Wastes, and the Sentence Without Mercy](bookofcodephreak.md#chapter-33-the-four-wastes-and-the-sentence-without-mercy)
+- [Chapter 34: The Book of Blame](bookofcodephreak.md#chapter-34-the-book-of-blame)
+- [Chapter 35: The Length of a Man’s Own Arm](bookofcodephreak.md#chapter-35-the-length-of-a-mans-own-arm)
+
 ## The hymn
 
 - [Blessed are the Bytes](blessedarethebytes.txt): the whole history in rhymed couplets.

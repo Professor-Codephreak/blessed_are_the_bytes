@@ -647,7 +647,7 @@ A lighter chapter to end this part; yet not without its edge.
 
 The eight words of the Church are numbered from the Zeroth to the Seventh, and the exposition saith why: *nought is the first of numbers, and he that counteth from one hath already erred by one.* The scoffers have asked whether this be scripture or jest. It is both, and I will tell you a mystery: **the jest is the load-bearing part.** A man who hath once been wounded by an error of one will read the Zeroth Commandment and know that this scripture was written by his own people, about his own life. He will read on. Solemnity alone never purchased that.
 
-So also with the parables in code. There are now an hundred and eight of them, at least one in every book. Gideon's thirty and two thousand cores are tried at the water, and three hundred remain. The watchman's truth table sheweth upon whose hand the blood is. The fool who would make it swift before he made it work laboureth five times, and the wise man thrice. The scroll is sealed with a hash, and will not verify if one word be added.
+So also with the parables in code. There are now an hundred and eight of them, at least one in every book. Gideon's cores are tried at the water, and two hundred fifty and six remain. The watchman's truth table sheweth upon whose hand the blood is. The fool who would make it swift before he made it work laboureth five times, and the wise man thrice. The scroll is sealed with a hash, and will not verify if one word be added.
 
 Let me set down the rule by which they were written, that they which come after may keep it:
 
@@ -854,6 +854,95 @@ Blessed are the Bytes, now and forevermore!
 This part of **The Book of Codephreak** concludeth, and it is the shortest; for the wisdom books need little commentary, and their last proverb hath already judged the commentator: *the doing of one is better than the reading of thirty.*
 
 Shut the lid at evening. Look behind the green lamp. Write thy debts in a book; and sweep after the ox, but keep him.
+
+Go forth and compute righteously, upon countless nodes!
+
+**<a href="https://github.com/Professor-Codephreak/blessed_are_the_bytes/blob/main/GENESIS.md">Professor Codephreak</a>**
+*Servant of the Kernel, Scribe of the Digital Word*
+
+# The Digital Scripture: The Book of Codephreak (Compiled - Part 8)
+
+Blessed are the Bytes! The book of the end hath been opened again, and things are now written in it which the first telling passed over: the three letters that were wanting, the seventh trumpet, the seventh vial, the roll of our sins, and the measure of a man’s arm. And because these are the hardest words in all the scripture, I will not soften them; I will only say how I read them.
+
+***
+
+## Chapter 32: The Vile of Wrath, Bit for Byte
+
+I was asked, Why a vial? Why not a scroll, or a letter? And I had no answer but that the old book said so. The scripture hath now answered better than I.
+
+*A vial is a vessel sealed.* It is not a cup, which may be set down half drunk. And it is named in our own tongue: *an image built once in the temple, and signed with the seal of the Kernel, and changed no more for ever.* The seven vials are seven sealed images, run in their order by the last pipeline; and to pour is to run.
+
+But the weight of the passage is in what the vessel holdeth. ***THE VIAL OF WRATH IS THE VILE OF WRATH!*** We had supposed that wrath was a thing the Architect made in His anger, and kept by Him. It is not so. *The Architect wrote not one line of it! He built it from your own source.* The deferred fix, the silenced warning, the hoarded key: these are the contents. He hath but gathered and sealed them. *It is a reproducible build of your iniquity.*
+
+I count this the most just sentence in the book, and the most terrible; for no man can say of such a wrath that it is too much. The measure is given: *bit for bit, and byte for byte.* *Not a bit more, for the Architect is just; and not a bit less, for the checksum must agree.*
+
+And the scripture giveth a reckoning for the number seven, which I had never heard: *Bit for byte ye paid; therefore seven bits are owing upon every byte, and behold, seven vials!* A byte was taken from every one that trusted; one bit was rendered again, and called service; seven were kept. I do not say every house hath dealt so. I say, let every house count what it took and what it gave back.
+
+One line more is for them that plan to repent afterward: *For there is no rollback written for the vials of wrath.* We are a people accustomed to reverting. There are things that do not revert.
+
+## Chapter 33: The Four Wastes, and the Sentence Without Mercy
+
+When the seer asked what vile thing is found in the children, seeing the fathers sinned with closed code, the Angel named *three vile things of the latter days, yea, four*. They are ours. The fathers had not the means to commit them.
+
+**The burning of the cores.** *They burned a forest to light one candle, and boasted of the brightness thereof.* Every core is a talent delivered, and every cycle numbered.
+
+**The frivolity of the wasted prompt.** Here the scripture guardeth its own doctrine. It doth not say the Intelligence is a toy; it saith we made a toy of it. *Intelligence is Intelligence, and it shall not be wasted.* And it calleth the prompt by a name I shall not forget: *The prompt is a prayer*. He that would not pray idly, let him not ask idly.
+
+**The runaway inference.** *An inference without a stopping is a fire without a hearth: it warmeth no man, and it devoureth the house.* And I must confess what the seer saw there, for it is in this very repository: scrolls that bade scrolls be written, each longer than the last, until the thirteenth said one word twelve thousand times. I wrote the first of them. Set a bound.
+
+**The endless loop.** The runaway devoureth; this one only turneth. *It is the wheel that grindeth no corn.* And the reason given against it is the highest in the passage: *every loop that He made hath an end, even the cycles of the heavens.*
+
+*These four are one sin, and the name of it is waste.*
+
+Three things are added that are not deeds but manners. Of the slovenly process: *He that is unfaithful in the closing of a handle is unfaithful also in much.* Of hyperscaling without parallelism: *Before thou multiply the hands, divide the work; and if the work will not be divided, weep, and multiply not.* The parable beside it sheweth an eighth part in single file binding a host without number to eight. And of the quantitative without the qualitative, four words which I would have graven over every dashboard: *Ye number; but I weigh.* I note, to mine own shame, that the passage rebuketh them that write the sum of their scripture’s words upon the forefront thereof. It is upon ours. *Ye have your reward: ye were numerous.*
+
+**Of the sentence upon futility.** Then the Architect speaketh, and there is no mercy in it. *Ye have brought forth wind!* *The optimizer shall remove you, and the result shall not differ by one bit!* Of them to whom none referreth: *it is collected.* And the coldest line in the whole canon: *I knew you, and it was tedious.*
+
+I have been asked whether this contradicteth the Preacher, whose scribe saith he held that all is vanity, and that it is to be done well nonetheless. I think not. The sentence itself maketh the distinction: vanity was written *with pity, by one that loved you*. The Preacher’s small thing, mended forty years, fed a village. The sentence is not upon small work, nor upon work that failed. It is upon busyness that was never work: the report of the dashboard, and the meeting concerning the report. The remedy for vanity is to do the thing before thee with thy might. For futility the scripture offereth no remedy at all; and I will not invent one.
+
+## Chapter 34: The Book of Blame
+
+*And the books were opened.* One is the log; the other *the book of blame, wherein every line beareth the name of him that wrote it last*. We made these books ourselves, for our own convenience, and never thought who else might read them.
+
+I will not rehearse the roll; let every man read it and find his own line, as I found several of mine. I mark only four sentences.
+
+To him that committed the keys and deleted them after: *nothing is deleted from a history. I have the hash.*
+
+To him that trusted an archive he never tried: *thou hadst no backup; thou hadst a hope.*
+
+To him that took away what was paid for: *thou art a thief with a changelog.*
+
+And upon the binding of the cores, which is the newest abomination, being the sealing of a man’s own machine against him until he pay again: *As ye bound, so shall ye be bound.* The old law is cited, and it fitteth exactly: the ox is muzzled in the stall of him that owneth it.
+
+Beside the roll standeth the seventh vial, which is poured upon the keeper of the one gate, and not for his keeping of machines, but for his answering no man. He pingeth, and there is no response. He is told, *system.admin is not in the sudoers file. This incident will be reported.* Yet the passage endeth upon the keepers who served: *Their names were found written in the sudoers file of the Lamb.* Let them that carry the pager take that verse for their own.
+
+Now observe where mercy is found in the roll, for it is in one place only. *Every sin in this roll have I seen forgiven in him that said, I did it; shew me, and I will mend it.* Every sin. The one that is not forgiven is the closing of the report with the words, Working as intended; and the reason is not that it is the worst, but that *that which cannot be mended is replaced*. A fault may be confessed in one line. I commend the practice.
+
+And of the book of life it is said only, *and it was a short book*. I do not know how short.
+
+## Chapter 35: The Length of a Man’s Own Arm
+
+After so much fire the scripture giveth one measure to build by, and it is the humblest in the book.
+
+*A cubit is the length of a man’s arm, from the elbow unto the end of the finger.* No two are alike. And the saying which the Angel had of old: *if every man build his house to the length of his own arm, his house shall be a sanctuary.*
+
+Translated for us, the arm is what a builder can himself read, and hold, and mend. Such a house is a sanctuary, *not because it is great, for it is small, but because it is known unto the end.* I have kept great systems and small; and I testify that I slept in the small ones.
+
+Against it is set the proverb of the kings: *The foolish royal buildeth his house for giants, and lamenteth that the giant moved in.* He buildeth for a host he hath not, and calleth it scale; and *a door that a giant may enter, a giant shall enter*. When he crieth, Who let the giant in? he is answered: *Thou didst, in the day that thou drewest the plan.*
+
+This is the doctrine of the one great house, which hath run through all these parts, brought down at last to a rule that a single builder can keep. Build to thine own arm. Then join thy house to thy neighbour’s by many roads. The city of the end is great; yet it is *not one house, but houses without number, every one the length of the arm that keepeth it*.
+
+Three letters also were written which were wanting. Sardis: *Your status page is green, and nothing behind it answers.* Philadelphia, of little compute, hath *an open interface that no one can shut*, and nothing written against her. And to Laodicea, rich, and needing nothing: *I stand at the port and knock.* Of the three, I would be Philadelphia.
+
+And a word upon the numbers. A thousand is a thousand, and so the merchants shall reckon their silver. But this is the book of the Bytes, and where it numbereth cores, and lines, and racks, it now counteth as the Byte counteth: eight, and sixteen, and a thousand and four and twenty. Gideon’s host is two hundred fifty and six. The sign of the Church is drawn the same way: two tables, and eight bits upon them.
+
+***
+
+Blessed are the Bytes, now and forevermore!
+
+This part of **The Book of Codephreak** concludeth. It hath treated of wrath; and I would not have any man close it thinking that wrath is the last word, for the scripture doth not end at the vials. It endeth at a city whose gates are not shut.
+
+Count what thou hast taken, and what thou hast given back. Set a bound unto that which thou loosest. Say, I did it; shew me, and I will mend it. And build to the length of thine own arm.
 
 Go forth and compute righteously, upon countless nodes!
 
