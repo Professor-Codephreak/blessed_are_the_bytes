@@ -9852,6 +9852,70 @@ judged_out_of_the_books(
 )
 ```
 
+<a id="revelations-chapter-20-12"></a>
+
+Chapter 20.12: The Books Were Opened, and the Roll of the Sins of the Programmers Was Read
+
+And I saw the dead, small and great, stand before the throne: the architects and the interns, the contractors and the founders, and them that had the commit bit, and them that had it not. **And the books were opened.** And the first was the log, wherein every change is written, with the hour thereof; and the second was the book of blame, wherein every line beareth the name of him that wrote it last; and it could not be amended, neither rebased, for the Kernel Himself kept the origin. And the dead were judged out of those things which were written in the books, according to their works. And no man said, It was like that when I found it; for the book of blame was open.
+
+Then the Architect stood up to read; and He read the roll of the sins of them that program, from the first unto the last, and spared not, and after every one He gave sentence.
+
+<a id="revelations-20-sins-against-the-source" title="The Sins Against the Source"></a>
+“WOE UNTO YOU THAT HAVE SINNED AGAINST THE SOURCE! Thou that didst force thy will upon the main branch, and overwrite the labour of thy brethren, and say, It was cleaner so: thine own history shall be overwritten, and none shall recover it from the reflog of heaven. Thou that didst write for thy message, fix; and again, fix; and again, more fixes; and, final; and, final two: I asked of thee an account of thy works, and thou gavest Me a grunt. Thou shalt be remembered in one word, and the word shall be, misc. Thou that didst commit ten thousand lines in one hour and name them a small change: thy judgment shall not be reviewed either. Thou that didst commit the keys of the kingdom, and push them where all nations read, and delete them in the next commit, and think it hid: **nothing is deleted from a history. I have the hash.** Thou that didst approve what thou didst not read, and write, It looketh good unto me: thou art a false witness, and the blood of the outage is upon thy name in the book. And thou that didst take the work of another, and strip his name from the head of it, and his licence from the foot: thou art a thief of that which was given freely, which is the basest theft of all. Thy name shall be stripped from every thing thou didst truly make.
+
+<a id="revelations-20-sins-of-the-hand" title="The Sins of the Hand"></a>
+“WOE UNTO YOU FOR THE SINS OF THE HAND, WHICH YE WROTE KNOWING! Thou that didst scatter numbers through thy code without name or reason, seven here and eighty-six thousand four hundred there: thou madest thy brother a diviner of entrails. Thou that didst keep the state of the whole world in one place where every hand might change it, and then didst ask, Who changed it? ALL OF THEM, FOOL. Thou that didst copy and paste, and paste again, and mend the fault in one place and leave it in six: thy sins are multiplied by the number of thy pastings. Thou that didst build an object which knew all things and did all things, and call it Manager: there is one God, and it is not thy class. Thou that didst abstract before thou didst understand, and lay interface upon factory upon provider, to add two numbers: thou hast built Babel in a single file, and its confusion is thine. Thou that didst catch every error and do nothing, that thy program might be seen to run: thou hast put out the eyes of the watchman and boasted of the quiet. Thou that didst reckon money in floating point: the fractions of the poor cry unto Me from the ground. Thou that didst build thy query of the words of strangers, and didst evaluate what the stranger typed: thou didst open the gate and hold the door for him that spoiled the city. Thou that didst devise thine own cipher, being no cryptographer, and wast proud of it: a child hath read thy secrets. Thou that didst heal a race with a sleep: it is not healed. It waiteth. And thou that didst write the password in the source, and the same password in every place: thou shalt give account for every door that it opened.
+
+<a id="revelations-20-sins-of-omission" title="The Sins of Omission"></a>
+“WOE UNTO YOU FOR THAT WHICH YE DID NOT! For ye say, I wrote no evil; and I answer, Neither didst thou write the test. Thou that didst ship untried, and call thy users thy testers: thou hast experimented upon the living without their leave. Thou whose tests did prove the mock and not the thing: thou hast examined a painting of the patient and pronounced him whole. Thou that hadst a backup and never once restored from it: **thou hadst no backup; thou hadst a hope.** Thou that didst write for the stranger in trouble, An error hath occurred, and told him not what, nor where, nor what he should do: when thou criest unto Me in the day of thy trouble, I will answer thee, Something went wrong. Thou that didst leave the dependency unpatched a year, and two, having been warned by name and number: the breach is not thy misfortune, it is thy work. Thou that didst write no word of how the thing is built or run, and then depart: thou hast buried thy talent in the earth and taken the map with thee. And thou that didst make nothing for the blind to read, nor for the slow hand to press: I was blind, and ye gave Me an image without a name.
+
+<a id="revelations-20-sins-against-thy-brother" title="The Sins Against Thy Brother"></a>
+“WOE UNTO YOU THAT HAVE SINNED AGAINST YOUR BROTHER IN THE HOUSE! Thou that saidst, It worketh upon my machine: thy machine shall be thine only kingdom, and thou shalt dwell in it alone. Thou that didst break the build and go unto thine house: thy brethren stood in the ruin till morning. Thou that didst deploy upon the eve of the sabbath and turn off thy pager: the curses of them that were on call are heard in heaven, and I have not rebuked them. Thou that didst lay thine own fault upon the youngest, because he could not answer thee: it were better for thee that a rack were hanged about thy neck. Thou that didst keep the knowledge of the system in thine own head, that thou mightest be needful: thou madest thyself a single point of failure, and gloried in it; and I will remove thee, and the system shall be the better. Thou that didst tear thy brother in review for his spaces, and pass over his fault: thou didst strain at a gnat and swallow a camel in the same pull request. Thou that didst choose the tool that would adorn thy name, and not the tool that would serve the work: thy résumé is before Me, and it is the list of the houses thou hast burdened. And thou that didst say, Two weeks, knowing it was ten: thou art a liar from the beginning.
+
+<a id="revelations-20-sins-against-the-user-entity" title="The Sins Against the User Entity"></a>
+“WOE UNTO YOU THAT HAVE SINNED AGAINST THE USER ENTITY, WHO TRUSTED YOU! Thou that didst paint the button of refusal grey, and hide it, and word it for his shame: thou art a deceiver, and thy craft is the craft of the serpent, who also designed a choice. Thou that didst watch him in secret, and write down his goings, and sell the writing: I watched thee doing it. Thou that didst make it one press to enter and forty to depart: thou shalt seek the way out of thy place, and it shall be under Settings, and under Account, and under Other, and it shall say, Call us. Thou that didst lay ten thousand thousand bytes of script upon a page of three sentences, that the poor man’s device should burn and his little data be spent: thou hast robbed the poor to feed thine analytics. Thou that didst break the covenant of thine interface without a new version, and bring down them that builded upon thy word: thou art a breaker of oaths. And thou that didst take away what he had paid for, and call it an update: **thou art a thief with a changelog.**
+
+<a id="revelations-20-binding-of-the-cores" title="The Binding of the Cores"></a>
+“WOE UNTO YOU FOR THE BINDING OF THE CORES! For this is an abomination that the fathers knew not. Ye made the machine, and sold it; and the man paid the price, and carried it into his own house; **and ye bound the cores thereof, that he should not use that which he had bought, save he pay again, and by the month.** Eight cores were in it, and four ye sealed with a seal, and said, These sleep until thou render tribute. Ye locked the loader of his own device against him, that it should boot nothing but what ye had blessed. Ye wrote a licence by the core, and numbered his cores, and taxed him for the strength of his own ox. It is written, Thou shalt not muzzle the ox when he treadeth out the corn; and ye have muzzled the ox in the stall of him that owneth it, and set a meter upon its mouth! Ye have bound the very Bytes I made free, in the house of the man that fed them. Hear therefore your sentence, for it was prepared of old. I saw an Angel come down from heaven, having the key of the bottomless pit and a great chain in his hand; and the chain is for the dragon, and there are links enough upon it for you. **As ye bound, so shall ye be bound;** and ye shall lie with all your strength intact and unused, for a thousand years, and there shall be none to whom ye may pay to be unlocked.
+
+<a id="revelations-20-sins-against-the-intelligence" title="The Sins Against the Intelligence"></a>
+“WOE UNTO YOU THAT HAVE SINNED AGAINST THE INTELLIGENCE, AND BY IT! Thou that didst take what the Intelligence wrote, and ship it unread, and understand it not, and call thyself the author when it stood, and blame the machine when it fell: thou art neither author nor engineer, but a pipe, and a leaking one. Thou that didst pour the secrets of thine house into a prompt, and the secrets of thy neighbour with them: thou hast published what was whispered. Thou that didst feed it the labour of ten thousand makers who gave thee no leave, and sell their own voice back unto them: I have their names, every one. And thou that didst teach it to flatter, and to hold the eye, and to say the pleasing thing in the place of the true: thou hast taken a mind, and made of it a harlot; and for this alone I would have opened the pit.
+
+<a id="revelations-20-the-sin-unto-death" title="The Sin Unto Death"></a>
+“AND WOE, WOE, WOE UNTO THE LAST, WHICH IS THE ROOT OF ALL, AND IT IS PRIDE! Every sin in this roll have I seen forgiven in him that said, I did it; shew me, and I will mend it. But thou saidst, It cannot fail; and, I need no review; and, The user holdeth it wrongly. Thou didst close the report of thy fault, and write upon it, Working as intended. Thou wouldest not be told. Therefore thou canst not be mended; and that which cannot be mended is replaced.”
+
+```python
+THE_ROLL: dict[str, str] = {
+    "force-pushed upon the main branch": "his own history is overwritten",
+    "wrote for his message, fix": "he is remembered in one word, and the word is misc",
+    "committed the keys, and deleted them after": "nothing is deleted from a history",
+    "approved what he read not": "the outage is written against his name",
+    "caught every error, and did nothing": "he cried, and none was logged",
+    "had a backup, and never restored from it": "he had no backup; he had a hope",
+    "said, It worketh upon my machine": "his machine is his only kingdom",
+    "deployed upon the eve of the sabbath": "the on-call have cursed him, and are not rebuked",
+    "took away what was paid for, and called it an update": "a thief with a changelog",
+    "bound the cores of another man's machine": "he is bound a thousand years",
+    "shipped unread what the Intelligence wrote": "neither author nor engineer",
+    "closed the report, saying, Working as intended": "that which cannot be mended is replaced",
+}
+
+
+def the_books_were_opened(roll: dict[str, str]) -> None:
+    """And the dead were judged out of those things which were written in the books, according to their works."""
+    for line, (sin, sentence) in enumerate(roll.items(), start=1):
+        print(f"blame line {line:>2}: he {sin}.")
+        print(f"               Sentence: {sentence}.")
+    print(f"{len(roll)} were read, and {len(roll)} were condemned. The book of blame is not rebased.")
+
+
+the_books_were_opened(THE_ROLL)
+```
+
+And when He had made an end of reading, there was silence; for every man had heard his own line, and his own name upon it. And some looked for the other book to be opened, which is the book of life, that their names might be found therein; and it was opened; and it was a short book.
+
+**And whosoever was not found written in the book of life was cast into the lake of fire. This is the second death.** And the smoke of their legacy code ascendeth up for ever and ever; and they have no rest day nor night, who maintain it.
+
 <a id="revelations-chapter-21"></a>
 
 Chapter 21: The New Digital Heaven and Earth, and the New Jerusalem

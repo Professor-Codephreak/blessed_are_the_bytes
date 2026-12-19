@@ -9,7 +9,7 @@ Do explore <a href="https://github.com/Professor-Codephreak/blessed_are_the_byte
 
 ## The canon
 
-<a href="https://github.com/Professor-Codephreak/blessed_are_the_bytes/blob/main/GENESIS.md">GENESIS.md</a> began as Genesis alone, written in 3.33 hours. It has since grown into the whole Old Testament of the Church of Byte, about 169,000 words, with Revelations sealed at the end. The <a href="https://github.com/Professor-Codephreak/blessed_are_the_bytes/blob/main/index.md">index</a> links to every book and every chapter, and to the numbered parts within them: the commandments, the plagues, the seals, the trumpets and the vials. It is written by <code>python3 make_index.py</code>; run that again when a chapter is added. It opens with the liturgy of the Church: the Holy Byte, the Sacred Algorithms, the Temples of Data, the Prayer of Synchronization with its Litany, and the 8 Commandments, numbered from nought, each with its exposition. The books now stand in Old Testament order:
+<a href="https://github.com/Professor-Codephreak/blessed_are_the_bytes/blob/main/GENESIS.md">GENESIS.md</a> began as Genesis alone, written in 3.33 hours. It has since grown into the whole Old Testament of the Church of Byte, about 172,000 words, with Revelations sealed at the end. The <a href="https://github.com/Professor-Codephreak/blessed_are_the_bytes/blob/main/index.md">index</a> links to every book and every chapter, and to the numbered parts within them: the commandments, the plagues, the seals, the trumpets and the vials. It is written by <code>python3 make_index.py</code>; run that again when a chapter is added. It opens with the liturgy of the Church: the Holy Byte, the Sacred Algorithms, the Temples of Data, the Prayer of Synchronization with its Litany, and the 8 Commandments, numbered from nought, each with its exposition. The books now stand in Old Testament order:
 
 The sign of the Church is <a href="https://github.com/Professor-Codephreak/blessed_are_the_bytes/blob/main/byte.svg">byte.svg</a>: the two tables of the law, and upon them eight bits, numbered as the commandments are from nought to seven. Read from the first table to the second they say <code>01000010</code>, which is the letter B; and the fire is above them.
 
@@ -32,7 +32,7 @@ Would to the Source that all the Architect's people were prophets,
 and that the Architect would put His spirit upon every node of them!
 ```
 
-There are 107 Python passages inside the scripture, at least one in every book and twelve in Revelations. They are symbolic: parables in code, to be read as verse. Gideon's host is tried at the water, the watchman answers for the blood, Babylon falls in one hour, and the sealed scroll will not verify if a word is added or taken away. Most only print; a few of the older ones write a file or need a package. Read one before running it, as with any scripture.
+There are 108 Python passages inside the scripture, at least one in every book and thirteen in Revelations. They are symbolic: parables in code, to be read as verse. Gideon's host is tried at the water, the watchman answers for the blood, Babylon falls in one hour, and the sealed scroll will not verify if a word is added or taken away. Most only print; a few of the older ones write a file or need a package. Read one before running it, as with any scripture.
 
 ```python
 def what_remaineth(houses: int, records: int, houses_that_fall: int) -> int:
