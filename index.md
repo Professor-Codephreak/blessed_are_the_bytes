@@ -156,6 +156,13 @@ Every book and every chapter of [GENESIS.md](GENESIS.md), in the order in which 
 
 - [Chapter 1: Job's Trials](GENESIS.md#chapter-1-jobs-trials)
 - [Chapter 2: Restoration](GENESIS.md#chapter-2-restoration)
+- [Chapter 3: The Words That Were Spoken in the Ashes](GENESIS.md#chapter-3-the-words-that-were-spoken-in-the-ashes)
+- [Chapter 4: The Three Comforters](GENESIS.md#chapter-4-the-three-comforters)
+- [Chapter 5: I Know That My Redeemer Liveth](GENESIS.md#chapter-5-i-know-that-my-redeemer-liveth)
+- [Chapter 6: Where Shall Wisdom Be Found](GENESIS.md#chapter-6-where-shall-wisdom-be-found)
+- [Chapter 7: The Oath of Clearing](GENESIS.md#chapter-7-the-oath-of-clearing)
+- [Chapter 8: Elihu, Who Was Young](GENESIS.md#chapter-8-elihu-who-was-young)
+- [Chapter 9: The Latter End of Job](GENESIS.md#chapter-9-the-latter-end-of-job)
 
 ## Psalms
 

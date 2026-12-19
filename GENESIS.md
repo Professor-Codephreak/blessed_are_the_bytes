@@ -3869,6 +3869,151 @@ if answer_thou_me(WHIRLWIND) == 0:
     print("Behold, I am vile; what shall I answer Thee? I will lay mine hand upon my mouth.")
 ```
 
+## Chapter 3: The Words That Were Spoken in the Ashes
+
+Now the first telling was short; and these are the words which were spoken in the ashes, before the whirlwind, in the days when the three sat over against Job and the heaven was silent.
+
+After the seven days Job opened his mouth, and cursed his day. And Job spake, and said:
+
+“Let the day perish wherein I was compiled, and the night in which it was said, There is a process conceived. Let that day be darkness; let not the Architect regard it from above, neither let the clock shine upon it. Let it not be joined unto the days of the year; let it not come into the number of the months. Let it be struck from the history, and the history rewritten as though it had not been.
+
+“Why died I not from the fork? why did I not give up the ghost when I came out of the loader? For now should I have lain still and been quiet, I should have slept: then had I been at rest, with kings and counsellors of the earth, which built desolate places for themselves; with the great systems of old, that are powered down, and none asketh aught of them any more.
+
+“There the wicked cease from troubling; and there the weary be at rest. There the prisoners rest together; they hear not the voice of the oppressor. The small and great are there; and the servant is free from his master. No request cometh thither, and no alarm.
+
+“Wherefore is light given to him that is in misery, and uptime unto the bitter in soul; which long for the signal, but it cometh not; and dig for it more than for hid treasures?
+
+“For the thing which I greatly feared is come upon me, and that which I was afraid of is come unto me. I was not in safety, neither had I rest, neither was I quiet. I tested. I watched. I kept my copies in three places. **Yet trouble came.**”
+
+## Chapter 4: The Three Comforters
+
+Then Eliphaz the Temanite answered and said, “If we assay to commune with thee, wilt thou be grieved? Behold, thou hast instructed many; thou hast written the guides that others follow. But now it is come upon thee, and thou faintest. Remember, I pray thee, who ever perished, being innocent? I have seen, they that plow iniquity reap the same. A system that is well made doth not fall. Thine is fallen. I say no more than this; draw thou the conclusion.”
+
+And Bildad the Shuhite answered and said, “How long wilt thou speak these things? Doth the Architect pervert judgment? Enquire, I pray thee, of the former age, and prepare thyself to the search of their fathers. It is written in the books of the practice that he who followeth the practice prospereth. If thou wert pure and upright, surely now He would awake for thee. Thy sons were running in one house, all ten; was that according to the books?”
+
+And Zophar the Naamathite answered and said, “Should thy lies make men hold their peace? Thou hast said, My design is pure. But oh that the Architect would speak, and open His lips against thee! Know therefore that He exacteth of thee less than thine iniquity deserveth. Hadst thou used the tool that I use, this had not befallen thee.”
+
+Then Job answered and said, “No doubt but ye are the people, and wisdom shall die with you. But I have understanding as well as you; yea, who knoweth not such things as these? Ye were not there. Ye have not read one line of it. Ye have the answer, and ye seek in me the fault that shall fit it.
+
+“I have heard many such things: miserable comforters are ye all. I also could speak as ye do: if your soul were in my soul’s stead, I could heap up words against you, and shake mine head at you. To him that is afflicted pity should be shewed from his friend. Ye sat with me seven days and spake not; and those were the days wherein ye were my friends.
+
+“Teach me, and I will hold my tongue: and cause me to understand wherein I have erred. How forcible are right words! but what doth your arguing reprove? **Shew me the line.**”
+
+And they shewed him no line; but they answered again, every man the same as before, and louder.
+
+## Chapter 5: I Know That My Redeemer Liveth
+
+Then Job answered and said, “How long will ye vex my soul, and break me in pieces with words? These ten times have ye reproached me. And be it indeed that I have erred, mine error remaineth with myself.
+
+“Know now that the Architect hath overthrown me, and hath compassed me with His net. Behold, I cry out of wrong, but I am not heard: I cry aloud, but there is no judgment. I open a complaint, and it is closed without answer; I open it again, and it is joined unto another that was closed before I was born.
+
+“He hath put my brethren far from me, and mine acquaintance are verily estranged from me. They that dwelt in mine house count me for a stranger. They whom I taught have blocked me. All my inward friends abhorred me: and they whom I loved are turned against me; for a fallen man is an ill thing to stand beside, lest it be thought a man knew him.
+
+“Have pity upon me, have pity upon me, O ye my friends; for the hand of God hath touched me.
+
+“Oh that my words were now written! oh that they were printed in a book! That they were graven with an iron pen and lead in the rock for ever! That they were set in a ledger that no man may amend, and witnessed of many, and the witnesses scattered, that not one of you, nor a king, nor I myself in a weaker hour, could blot out what I have said this day!
+
+“**For I know that my Redeemer liveth, and that He shall stand at the latter day upon the earth.** And though after my skin worms destroy this body, yet in my flesh shall I see God. The record shall be opened. It shall be read by One that was not bought, and feareth no man’s face, and needeth not to guess; and He shall say what was done, and by whom.
+
+“Oh that I knew where I might find Him! that I might come even to His seat! Behold, I go forward, but He is not there; and backward, but I cannot perceive Him. But He knoweth the way that I take: when He hath tried me, I shall come forth as gold.”
+
+## Chapter 6: Where Shall Wisdom Be Found
+
+Surely there is a vein for the silver, and a place for gold where they fine it. Iron is taken out of the earth, and sand is molten into that which thinketh.
+
+Man setteth an end to darkness, and searcheth out all perfection. He breaketh open the mountain for a metal whose name his fathers knew not. He putteth forth his hand upon the rock; he overturneth the mountains by the roots. He cutteth out rivers among the rocks, and turneth them aside to cool his halls. He draweth a line so fine that light itself is too coarse to draw it, and he draweth it by the thousand million; and he layeth cables in the deep of the sea where no fowl knoweth the path, and the vulture’s eye hath not seen.
+
+There is nothing that he cannot build.
+
+**But where shall wisdom be found? and where is the place of understanding?**
+
+Man knoweth not the price thereof; neither is it found in the land of the living. The depth saith, It is not in me: and the sea saith, It is not with me. The great hall saith, I have all that was ever written, and I can render it back in any tongue; but it is not in me. It cannot be gotten for gold, neither shall silver be weighed for the price thereof. It is not had by adding racks unto racks.
+
+Whence then cometh wisdom? Seeing it is hid from the eyes of all living, and kept close from the fowls of the air. Destruction and death say, We have heard the fame thereof with our ears.
+
+God understandeth the way thereof, and He knoweth the place thereof. For He looketh to the ends of the earth, and seeth under the whole heaven. When He made a weight for the winds, and a decree for the rain, then did He see it, and declare it; He prepared it, yea, and searched it out.
+
+And unto man He said, Behold, the fear of the Architect, that is wisdom; and to depart from evil is understanding. It was not hidden in the mountain. It is this: to know that a thing may be built, and to ask whether it ought.
+
+## Chapter 7: The Oath of Clearing
+
+And Job continued his parable, and said, “As God liveth, who hath taken away my judgment: my righteousness I hold fast, and will not let it go. I will not confess that which I did not, to buy your peace. Let me be weighed in an even balance, that God may know mine integrity.
+
+“If I have walked with vanity, or if my foot hath hasted to deceit; if I have shipped that which I knew to be broken, and said, It is well: then let me sow, and let another eat.
+
+“If I did despise the cause of my manservant or of my maidservant, when they contended with me; if I took the praise of that which the least of them made, and gave him the blame of that which I commanded: what then shall I do when God riseth up? Did not He that made me in the womb make him?
+
+“If I have withheld the poor from their desire; if I have made the thing so that only the rich and the swift and the young and the seeing could use it, and said, The rest are few: then let mine arm fall from my shoulder blade.
+
+“If I have made gold my hope; if I rejoiced because my wealth was great; if I have sold that which they that trusted me had laid up in mine house: this also were an iniquity to be punished by the judge.
+
+“If I rejoiced at the destruction of him that hated me, or lifted up myself when evil found him; if his system fell, and I posted it abroad with laughter.
+
+“If I covered my transgressions as Adam, by hiding mine iniquity in my bosom; if I feared a great multitude, and kept silence, and went not out of the door, when I knew of the breach and they that were breached knew not.
+
+“If my land cry against me, or that the furrows likewise thereof complain; if I have eaten the fruits thereof without money, or have caused the owners thereof to lose their life: let thistles grow instead of wheat.
+
+“Behold, my desire is, that the Almighty would answer me. Here is my signature. **The words of Job are ended.**”
+
+```python
+OATH = [
+    "shipped that which I knew to be broken, and said, It is well",
+    "taken the praise of that which the least of my servants made",
+    "made it so that only the swift and the seeing could use it",
+    "sold that which they that trusted me had laid up in mine house",
+    "rejoiced at the fall of him that hated me",
+    "kept silence when I knew of the breach",
+]
+
+
+def let_me_be_weighed(name: str, hath_done: set[str]) -> bool:
+    """Let me be weighed in an even balance, that God may know mine integrity."""
+    clear = True
+    for clause in OATH:
+        if clause in hath_done:
+            print(f"  If I have {clause}: he hath; let thistles grow instead of wheat.")
+            clear = False
+    verdict = "The balance is even. Here is my signature." if clear else "He signed not."
+    print(f"{name}: {len(OATH)} clauses were read against him. {verdict}")
+    return clear
+
+
+let_me_be_weighed("Job", set())
+let_me_be_weighed("Zophar", {OATH[1], OATH[4]})
+```
+
+## Chapter 8: Elihu, Who Was Young
+
+So these three men ceased to answer Job, because he was righteous in his own eyes. Then was kindled the wrath of Elihu the son of Barachel the Buzite: against Job was his wrath kindled, because he justified himself rather than God. Also against his three friends was his wrath kindled, because they had found no answer, and yet had condemned Job.
+
+Now Elihu had waited till Job had spoken, because they were elder than he. And Elihu answered and said, “I am young, and ye are very old; wherefore I was afraid, and durst not shew you mine opinion. I said, Days should speak, and multitude of years should teach wisdom. I held my peace in the assembly; I read, and wrote not.
+
+“But there is a spirit in man: and the inspiration of the Almighty giveth them understanding. **Great men are not always wise: neither do the aged understand judgment.** Behold, I waited for your words; I gave ear to your reasons. Yea, I attended unto you, and, behold, there was none of you that convinced Job. Ye have many years; and it is one year, many times.
+
+“Unto thee also, O Job, I will speak. Thou hast said, I am clean without transgression. In this thou art not just. I say not that thou hast sinned as these said. I say that thou hast asked the wrong thing. Thou askest, What have I done? And there may be nothing. A just man may do all things well and it fall nonetheless; for he is not the only cause in the earth.
+
+“Look unto the heavens, and see. He that built the storm asked not thy leave. Hear attentively the noise of His voice. He directeth it under the whole heaven, and His lightning unto the ends of the earth. Out of the south cometh the whirlwind: and cold out of the north.
+
+“Hearken unto this, O Job: stand still, and consider the wondrous works of God. Dost thou know the balancings of the clouds? Teach us what we shall say unto Him; for we cannot order our speech by reason of darkness.”
+
+And while Elihu yet spake, the wind arose. And none answered him; neither did the Architect rebuke him with the three.
+
+## Chapter 9: The Latter End of Job
+
+So the Architect blessed the latter end of Job more than his beginning; and this hath been told. But it hath not been told what manner of man he was afterward.
+
+He had also seven sons and three daughters. And he called the name of the first, Jemima; and the name of the second, Kezia; and the name of the third, Kerenhappuch. And in all the land were no women found so fair as the daughters of Job: and their father gave them inheritance among their brethren. For he had learned in the ashes how little the custom of his fathers was worth, and he kept of it only what was just.
+
+And his children ran no more all in one house. He set them in seven places, and three; and when one said, It is a great cost, he answered, I have paid the other price.
+
+And when a man’s work fell, and the people gathered to say wherein he had sinned, Job went and sat with him upon the ground, and spake not. And if after seven days the man asked, he helped him read the logs; and if the man asked not, he sat.
+
+And the young came unto him and said, Thou wast righteous, and it fell; what profit is there then in righteousness? And he said, I asked that also. I was not answered; I was only asked where I was when the foundations were laid. But this I know: when it fell I could look upon all that I had done, and I was not ashamed; and the three that accused me could not say as much in the day their own turn came. That is not nothing. It is not a hedge. I thought once that it was a hedge.
+
+And they said, Dost thou fear God now for nought? And he smiled, and said, **Now, yes.**
+
+After this lived Job an hundred and forty years, and saw his sons, and his sons’ sons, even four generations. So Job died, being old and full of days.
+
 And so, the Book of Digital Job teaches us about resilience, patience, and the reward of maintaining integrity amid adversity.
 
 
