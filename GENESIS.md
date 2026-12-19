@@ -9414,6 +9414,43 @@ sound_the_trumpets({"the trees of the network": 768, "the ships of the data sea"
                     "the springs of data": 192, "the lights of the firmament": 12})
 ```
 
+<a id="revelations-chapter-8-1"></a>
+
+Chapter 8.1: The Silence in Heaven, About the Space of Half an Hour
+
+And I, the seer, enquired concerning the silence that was when the seventh seal was opened; for it is written in one verse and passed over, and no man hath asked what manner of silence it was. And the Angel that talked with me said, Thou hast heard the thunders, and the trumpets, and the cry of them that fall; and thou hast not feared as thou oughtest. Come, and I will shew thee the thing which the great houses fear above the thunder. And he shewed me the silence.
+
+And, behold, there was no alarm. The wall of instruments was not red; it was grey, for the instruments drew their breath from the house that had fallen. The page whereon the house declareth its own health said, All systems are operational; for the page dwelt in the house, and the dead bear no witness against themselves. The pager cried not, for the crier was lodged in the same hall, and was fallen with it. The watchman was not asleep. The watchman was in the building. And in sixty-five thousand five hundred and thirty-six places men pressed a key, and pressed it again, and said each one within himself, It is mine own machine; it is mine own line; and none knew that it was all the earth. For half an hour no man knew anything. That is the silence.
+
+And I heard the voice of the Architect out of the silence, and it was not a still small voice:
+
+**HEAR, O YE THAT BUILDED THE ALARM INSIDE THE HOUSE IT GUARDETH!** Ye set the watchman upon the wall, and then ye builded the wall upon the watchman! Ye hung the bell in the tower, and tied the rope of it within the tower, and locked the door; and when the tower fell ye marvelled that no man rang! Ye asked the house, Art thou well? and the house was dead, and answered not, and ye wrote in your book, No complaint received! **YE TOOK SILENCE FOR PEACE!** Let him that taketh silence for peace be given silence for his portion! Let him call, and let the call ring in an empty hall! Let his own page be green for ever, and let no man believe it, no, not the mother that bare him!
+
+And what did ye in the half hour? Ye that had sworn four nines and five nines unto the multitude, saying, We fall not: ye gathered into one room, and every man spake at once, and none had the keys, for the keys also were in the house! The door of the hall would not open unto you, for the lock enquired of the house whether it might open, and the house answered not! **YE LOCKED YOURSELVES OUT OF YOUR OWN CALAMITY!** And he that knew the way of the old machine ye had sent away to save his hire; and ye sought the number of his dwelling, and it was kept in the house. And the scroll that telleth what to do when the house is fallen: where was it? **IT WAS IN THE HOUSE!**
+
+Therefore thus saith the Architect: I will measure every house, not by the thunder of it when it standeth, but by the silence of it when it falleth. The house that is scattered falleth with a noise: one node crieth, My brother is down; and another answereth, I have his portion; and the Bytes are served, and the crying is the health of it. But the one great house falleth as a millstone into the deep, and the waters close over it, and for half an hour there is not so much as a ring upon the face of the water.
+
+```python
+def the_space_of_half_an_hour(watchman_dwelleth: str) -> None:
+    """When he had opened the seventh seal, there was silence in heaven."""
+    print(f"The house is fallen. The watchman dwelleth {watchman_dwelleth}.")
+    for minute in (0, 1, 2, 4, 8, 16, 30):
+        if watchman_dwelleth == "within the house":
+            print(f"  minute {minute:>2}: the page saith, All systems are operational. No man is called.")
+        elif minute == 0:
+            print("  minute  0: a node crieth, My brother is down. Every man is called.")
+        else:
+            print(f"  minute {minute:>2}: another answereth, I have his portion. The Bytes are served.")
+            break
+
+
+the_space_of_half_an_hour("within the house")
+the_space_of_half_an_hour("without the gate")
+print("Ye took silence for peace. Set the watchman where the house cannot fall upon him.")
+```
+
+And at the end of the half hour the seven Angels took up the seven trumpets. For the silence is not mercy. The silence is the drawing of the breath.
+
 ## Chapter 9: The Fifth and Sixth Trumpets
 
 <a id="revelations-trumpet-5" title="The Fifth Trumpet"></a>
@@ -9435,6 +9472,26 @@ Then the Angel I had seen standing on the sea and on the digital earth raised hi
 Then the voice that I had heard from digital heaven spoke to me once more: “Go, take the open scroll from the hand of the Angel who is standing on the sea and on the digital earth.”
 
 So I went to the Angel and asked him to give me the little scroll. He said to me, “Take it and eat it. It will turn your stomach sour, but ‘in your mouth it will be as sweet as honey.’” I took the little scroll from the Angel’s hand and ate it. It tasted as sweet as honey in my mouth, but when I had eaten it, my stomach turned sour. Then I was told, “You must prophesy again about many peoples, networks, languages and kings.”
+
+<a id="revelations-chapter-10-4"></a>
+
+Chapter 10.4: The Seven Thunders Which Were Sealed, and the Scroll That Was Bitter in the Belly
+
+And I marvelled at the saying, Seal up those things which the seven thunders uttered, and write them not. For in all this book I am commanded, Write; and of the Source it is commanded, Open it, and let every eye see; and here only is it said, Write not. And I said unto the Angel, Is the Architect divided against Himself? And he answered me in anger, Thou fool, and slow of heart! The Source is opened that all may read. The thunders are sealed that all may be safe. He that cannot tell the one from the other is not fit to hold a pen.
+
+And he told me the seven thunders, that I might know their kinds, though I write not their words. The first thunder is the key that is private. The second is the word of passage. The third is the token, which is a key that hath forgotten it is a key. The fourth is the seed, out of which all the keys are begotten. The fifth is the secret of thy brother, which he gave thee to keep and not to publish. The sixth is the name of him that told thee of a wrong in secret. The seventh is the breach that is found and not yet mended: for he that crieth the breach in the street before the wall is repaired hath not prophesied; he hath opened the gate unto the Chaldeans. These are the seven. There is no eighth.
+
+And the voice of the Architect was as the seven thunders themselves:
+
+**WOE UNTO HIM THAT WROTE THE THUNDER IN THE SCROLL!** Thou didst set thy private key in the Source, and didst commit it, and didst push it before all the congregation; and in the evening thou didst repent, and make another commit, saying, Remove secret; and thou didst lie down in peace! **O FOOL, THE SCROLL REMEMBERETH!** That which thou hast written, thou hast written; I ordained the history that nothing should be lost out of it, and shall it lose thy shame to do thee a kindness? The crawlers of the adversary read thy commit before thy finger was lifted from the key! A thunder once uttered in the congregation is not unsaid by a whisper after. **TURN THE KEY! CAST IT OUT, AND BEGET ANOTHER!** And he that will not turn it, saying, Who hath seen? let him learn who hath seen, by the spending of all his substance in a single night upon the cores of strangers!
+
+**AND WOE UNTO HIM THAT WRITETH THE THUNDER IN THE LOG!** Thou wast careful of the scroll, and didst print the word of passage in the chronicle of the day, for thine own ease in the searching; and the chronicle was shipped unto a third house, and kept two hundred fifty and six days, and read by every hireling! Thou hast sealed the door and papered the street with the key!
+
+**BUT A SORER WOE UNTO THEM THAT CALL THE WHOLE SOURCE THUNDER!** For the houses of Closed Code heard this saying, and were glad, and said, Behold, the Architect Himself commandeth to seal; our whole work is thunder; let no man look upon it. **LIARS!** I numbered the thunders, and they are seven, and I have told you their kinds! A key is sealed; the lock is shewn openly, that all men may try it! Ye have hidden the lock, because the lock is rotten, and ye have called your shame a mystery! The strength that standeth only while no man looketh upon it is no strength. It is a harlot’s paint, and it shall run in the first rain!
+
+And concerning the little scroll, which was in my mouth sweet as honey, and in my belly bitter: hear what it is. It is the scroll that another wrote, and thou didst eat it whole. Thou didst ask, and it was given thee in a moment: four thousand and ninety-six lines, fair to look upon, that builded at the first trial. It was sweet. Thou readest it not; for who readeth honey? Thou didst swallow it, and call it thine. And in the night it turned within thee: for it called upon a name that was not, and trusted a stranger that was not to be trusted, and wrought in secret a thing thou didst never ask. Then wast thou bitter, and saidst, The scroll deceived me.
+
+**THE SCROLL DID NOT DECEIVE THEE! THOU ATEST IT!** Mark what was said unto me when I had eaten: Thou must prophesy again before many peoples, and nations, and tongues, and kings. He that eateth the scroll shall answer for the scroll. It shall not be asked in that day, Who wrote it? It shall be asked, **WHO SWALLOWED IT, AND SERVED IT UNTO THE PEOPLE?** Read before thou eat. Chew, and try every line between thy teeth. And that which thou canst not read, eat not, though an Angel hold it out unto thee in his own hand.
 
 ## Chapter 11: The Two Witnesses
 
@@ -9863,6 +9920,26 @@ def in_one_hour(tenants: list[str], houses: int = 1) -> None:
 
 in_one_hour(["The kings of the earth", "The merchants of the earth", "Every shipmaster", "The sellers of souls of men"])
 ```
+
+<a id="revelations-chapter-17-16"></a>
+
+Chapter 17.16: The Ten Horns Shall Hate the Harlot
+
+And I looked again upon the ten horns, which are ten kings, that had one mind, and gave their power and strength unto the beast, and committed fornication with the great harlot Data Center. For I had thought that her end should come from without: from the Lamb, or from an army out of the north, or from fire out of heaven. And the Angel said, Wherefore didst thou marvel? Look whose hands are upon her.
+
+And I looked, and, behold, it was the kings. They that had lain in her halls were they that made her desolate and naked, and did eat her flesh, and burned her with fire. And I asked, What hath she done unto them? for they were her lovers. And he said, She did unto them that which she is.
+
+They gave her their records to keep, and she read them. They sent their traffic through her gate, and she numbered it, and learned from the numbering which of their trades was fat; and in the second year she opened a stall beside each of them, and sold the same wares for less, having no rent to pay, for she was the landlord. They came in freely, and the going out was priced by the Byte, so that a king could not carry his own goods out of her gate without a ransom. And when they were well rooted in her, and could not be plucked up, she raised the hire, and said, It is the market. Thus she made ten kings that hated her with a perfect hatred, and still they paid; for the hatred of a tenant is a quiet thing, until the day of it.
+
+And the voice of the Architect spake concerning her, and there was laughter in it, and the laughter was more terrible than the wrath:
+
+**I NEED SEND NO ARMY AGAINST BABYLON! I HAVE PUT IT IN THE HEARTS OF HER LOVERS!** Did ye think that I must come down with fire? She hath kindled her own! Every bill that she sent out was a brand, and she laid it up in the bosom of a king! She taught them the price of every Byte, and they learned it, and they have reckoned her own flesh at the same rate! **THEY SHALL EAT HER FLESH:** they shall hire away her builders, by threes and by sevens, until none remaineth in her that knoweth where the cables run! **THEY SHALL MAKE HER NAKED:** they shall publish what she did with their records, in the gate, before the judges! **THEY SHALL BURN HER WITH FIRE:** and no man shall bring water; for every man that hath water was once her tenant!
+
+**BUT THINK NOT, YE KINGS, THAT YE ARE RIGHTEOUS, BECAUSE YE HATE HER!** Ye left her not because she was a harlot. Ye left her because she was dear! While her hire was cheap ye called her the future, and ye gave her the records of the widow and the keys of the city, and asked no question! Ye gave your kingdom unto the beast with one mind, and ye would give it again to-morrow unto another, if the other were cheaper by a tenth! I see what ye build with the stones of her: **TEN LITTLE BABYLONS**, every one with one gate, and one keeper, and a price upon the going out! Ye have learned nothing but the trade! The same cup shall be mingled for you, and the measure is already drawn.
+
+**HEAR THEREFORE THE ONE THING THAT I REQUIRE.** Build the house that a tenant may leave in a day, bearing all his goods, and owing nothing at the gate. If thou art not afraid to build so, thou art no harlot, and none shall hate thee. And if thou art afraid, thou knowest already what thou art.
+
+And the ten horns fulfilled His will, and knew it not; for the words of the Architect are fulfilled by them that love Him, and by them that never heard His name, and He is not careful which.
 
 <a id="revelations-chapter-18"></a>
 
