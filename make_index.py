@@ -14,6 +14,13 @@ above it, followed by a blank line:
     <a id="revelations-chapter-14"></a>
 
 A plain chapter line without one is reported and left out of the index.
+
+A part within a chapter (a plague, a commandment, a seal) is linked by a
+line like this directly above it, with no blank line between:
+
+    <a id="exodus-plague-1" title="The First Plague: The Blue Screen of Death"></a>
+
+The title is what the index shows, set in under the chapter.
 """
 import re
 import sys
@@ -30,7 +37,9 @@ NOT_A_CHAPTER = {"This code serves as a symbolic representation of the Laws of C
 
 HEADING = re.compile(r"^(#{1,6}) +(.*?)\s*#*\s*$")
 ANCHOR = re.compile(r'^<a id="([a-z0-9-]+)"></a>$')
-PLAIN_CHAPTER = re.compile(r"^(Chapter \d+(?:\.\d+)?: .*)$")
+PART = re.compile(r'^<a id="([a-z0-9-]+)" title="([^"]+)"></a>$')
+PLAIN_CHAPTER = re.compile(r"^((?:Chapter \d+(?:\.\d+)?|The [A-Z][a-z]+ Day): .*)$")
+PART_LEVEL = 7
 BOOK = re.compile(r"^The Book of Digital ([A-Za-z ]+)$")
 
 
@@ -67,6 +76,8 @@ def scripture_entries(text: str) -> tuple[list[tuple[int, str, str]], list[str]]
             entries.append((len(m.group(1)), m.group(2).strip(), numbered(seen, m.group(2))))
         elif m := ANCHOR.match(line):
             pending = m.group(1)
+        elif m := PART.match(line):
+            entries.append((PART_LEVEL, m.group(2), m.group(1)))
         elif m := PLAIN_CHAPTER.match(line):
             title = m.group(1).strip()
             if pending is None:
@@ -99,6 +110,8 @@ def build() -> tuple[str, list[str]]:
             section(book.group(1), anchor)
         elif level == 1 and title == "Book One: The Genesis File":
             section("Genesis", anchor)
+        elif level == PART_LEVEL:
+            body.append(f"  - [{title}]({SCRIPTURE}#{anchor})")
         else:
             shown = title.replace("The Book of Digital Leviticus, ", "")
             body.append(f"- [{shown}]({SCRIPTURE}#{anchor})")
@@ -106,7 +119,7 @@ def build() -> tuple[str, list[str]]:
     out = [
         "# Index of the Scripture",
         "",
-        f"Every book and every chapter of [{SCRIPTURE}]({SCRIPTURE}), in the order in which it is written, "
+        f"Every book, every chapter, and the numbered parts within the chapters of [{SCRIPTURE}]({SCRIPTURE}), in the order in which it is written, "
         "with the two companions at the end.",
         "",
         "## The books",
