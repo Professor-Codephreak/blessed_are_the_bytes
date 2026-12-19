@@ -1024,6 +1024,42 @@ And I mark the word *neighbours*. They had never seen her face. They did not ans
 
 The chapter endeth with the dragon upon the shore, where the old book left him; but the scripture hath given him somewhat to do there. *And he stood upon the sand of the sea, and began to number the grains.* I have set this beside the Beast whose cycles were not sufficient, and the merchants whose description ceased to be true. Three chapters; and in none of them is the adversary overthrown by a greater. In every one he is defeated by a number.
 
+## Chapter 39: The Feast Over the Witnesses
+
+A fourth chapter hath been set in the book of the end, and it differeth from the three before it. In those the adversary was without: a Beast, a merchant, a dragon. In this one the Angel saith at the outset where the guilty are to be sought: *they are of thine own house*. I read the rest with my hand upon my mouth.
+
+The matter is one verse in the telling of the two witnesses. They are slain, and they that dwell upon the earth *rejoiced over them, and made merry, and sent gifts one to another*. The seer asketh what I ought to have asked long ago: who maketh a feast because a witness is dead? And the answer is five words: *They whom the witness tormented.*
+
+**Of the names of the witnesses.** The first is the Test, *which testifieth before the work goeth forth*; and the second is the Alarm, *which testifieth after*. I had read many guesses at the two witnesses in the old commentaries, and none so plain. Two, because in the mouth of two is every word established: one before, and one after, that what escapeth the first may be caught of the second.
+
+And a sentence of them which I have not been able to put from me: *They are clothed in sackcloth, for no man ever thanked them.* It is so. I have thanked a colleague for a fair design, and a stranger for a library, and I do not remember that I ever thanked a test for failing. Yet their whole office is to say, *It is not well*; and the scripture addeth, with a dryness I have come to know in these chapters, *and it was not well*.
+
+**Of the Date.** The beast that ascendeth out of the pit hath a name here, and it is not Malice, nor Sloth. It is *the Date*. *For a day had been promised unto the kings of the earth, before any man knew the work*. I would have every man that sweareth days read that clause until he can say it sleeping. The witnesses were not slain because any man wished the work ill. They were slain because the day was sworn first, and the work measured after; and when the two disagreed, it was the witness that gave way, and not the oath.
+
+**Of the manner of the death.** It is done with one word, *skip*; and beneath it another, *flaky*; and beneath that a promise, *to be restored after the launch*. The Alarm is not broken; it is bidden be silent *for a season; and they named not the season*. I have written all three words, and I have named no season.
+
+Then the detail which is in the old book and which I had never understood: that the bodies lay in the street, and were not suffered to be put in graves. *Mark it: they buried them not.* The Test was not blotted out of the Source. It was left where it fell, with the word over it, *that every one who passed by might see that there had been a witness there*. That is exactly how it is done. We do not delete the test; that would be to confess. We leave it, and write over it, and walk past it every day. And then five words that are the whole of the horror: *And the board was green.*
+
+**Of the gifts.** I will not dwell upon the *little painted images of rockets, and of hands that clap*, save to say that I have sent them. But mark what the kings say, for it is the saying of every king: See how swiftly the work goeth now; *why went it not so before?* It went not so before because two witnesses stood in the way, saying it was not well. And then the line that should shame us more than the killing: *And they gave a reward unto him that wrote the word.*
+
+**Of the three woes.** The first is upon the slayers, and the charge is framed with care: *WOE UNTO YOU THAT SLEW THE WITNESS AND KEPT THE VERDICT!* Not that they silenced a voice only, but that they went on citing its silence as a testimony in their favour. *A GREEN BOARD OVER A DEAD WITNESS IS A WHITED SEPULCHRE*. And the diagnosis, which I think the truest thing said of our craft in this book: *ye have made yourselves deaf, and called it health*. The fault did not depart. *It waiteth. It is more patient than ye!*
+
+The second woe I did not expect, and it hath changed my practice. It is upon him that calleth a witness a liar because it spake not the same thing twice. We say, It faileth one time in eight, and no man knoweth why; therefore it is the test that is at fault. And the Architect: ***THOU FOOLISH SERVANT, THAT WAS THE TESTIMONY!*** One time in eight the work is broken. The witness said so one time in eight, faithfully; *and thou didst stone it for stammering*. I have stoned many. I had thought an unsteady witness worse than none. The scripture saith an unsteady witness is a steady report of an unsteady thing. Some there be, I grant, that stammer of themselves, the fault being in the witness and not in the work; but a man must search it out before he saith so, and the searching is the very labour that the word *flaky* was written to avoid.
+
+The third is upon the kings that gave the reward. *Ye asked not, Is it well? Ye asked, Doth any thing hinder?* There is a world between those two questions, and whole houses are built upon the second. And of the price, *ye paid for the green, and green was sold you.* I note that the builders are not excused by this woe; they have their own. But the scripture will not let the blood rest only upon the hand that wrote the word. *THE BLOOD OF THE WITNESSES IS UPON THE DATE, AND UPON HIM THAT SWARE IT BEFORE HE KNEW THE WORK!*
+
+**Of the young man.** And then the rising, which is the part I love. The Spirit of life entereth into the witnesses; but the scripture telleth us by whose hand, and it is no Angel. It is a certain young man, *that had come lately into the house and knew not the custom*. He saw the word written over the Test, and blotted it out, *asking no man*.
+
+He knew not the custom. That is all his virtue, and it is enough. Every one else in that house had walked past the body until they saw it no more. He was new, and saw it. I have been that young man once, and I have been the elder that sighed at him many times; and the scripture is plain which of the two the Spirit used.
+
+And the witnesses speak, both in the same hour, *the thing which they had been saying when they were slain*. Not a new thing. Three days and an half had taught the fault nothing, and the witnesses nothing; only the people had forgotten. And the tenth part of the city fell.
+
+**Of the ending, which is not comfortable.** The remnant are affrighted, and give glory. A lesser scripture had stopped there. This one addeth two things, and I will not soften either. First, *they held no feast for the witnesses, neither sent they any gifts*. They that had sent rockets for the silence sent nothing for the speech. And second: *by the evening one had begun to enquire who it was that blotted out the word*.
+
+I know that enquiry. It is called by a fairer name among us, and it is held after every earthquake; and too often it findeth the young man, and not the Date. Let him that sitteth in such a council remember which of them slew the witnesses, and which raised them.
+
+I said of the three chapters before this that in every one the adversary is defeated by a number. I must amend it. In this one there is no number, and no adversary but ourselves; and the thing that saveth the city is one that knew not the custom. Therefore when one cometh newly into thy house and asketh, Wherefore is this written over the Test? do not teach him the custom. Answer him; and if thou canst not, give him the pen.
+
 ***
 
 Blessed are the Bytes, now and forevermore!

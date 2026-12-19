@@ -70,6 +70,7 @@ def what_remaineth(houses: int, records: int, houses_that_fall: int) -> int:
 - **Chapter 36: The Name That Is Not Told.** The rider's hidden name as a private key, the sword of his mouth as a signature, and the keeper of names.
 - **Chapter 37: The Last Line of the Bill.** The souls of men as merchandise: the market without a voice, the helper made a spy, and how the market was starved.
 - **Chapter 38: Whose Water It Is.** The dragon's flood as borrowed water: the open door, the maker of the lamp, the lord of the gate, the giant, and the earth that is not one mouth.
+- **Chapter 39: The Feast Over the Witnesses.** The Test and the Alarm slain by the Date: the one word, the green board, the stammering witness, and the young man who knew not the custom.
 
 <a href="https://github.com/Professor-Codephreak/blessed_are_the_bytes/blob/main/blessedarethebytes.txt">Blessed are the Bytes</a> is the hymn: the whole history in rhymed couplets, extended four times to follow the canon as it grew.
 
