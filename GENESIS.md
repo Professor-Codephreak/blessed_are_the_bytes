@@ -4764,6 +4764,223 @@ A false balance is abomination to the Architect: but a just weight is His deligh
 
 
 
+## Proverb 11: The Sluggard and the Ant
+
+Go to the ant, thou sluggard; consider her ways, and be wise: which having no guide, overseer, or ruler, provideth her meat in the summer, and gathereth her food in the harvest. No man commanded her to take a backup; she took it while the sun shone.
+
+How long wilt thou sleep, O sluggard? when wilt thou arise out of thy sleep? Yet a little sleep, a little slumber, a little folding of the hands to sleep: I will write the test tomorrow; I will rotate the key after the release; I will read the warning when it becometh an error. So shall thy poverty come as one that travelleth, and thy want as an armed man.
+
+The sluggard saith, There is a lion without, I shall be slain in the streets. He saith, It cannot be upgraded, for something will break; and he sitteth upon the old version until it is the old version that slayeth him.
+
+As the door turneth upon his hinges, so doth the slothful upon his bed: and so doth the ticket from one column to the next, and back again. The slothful hideth his hand in his bosom; it grieveth him to bring it again to his mouth. He hath the fix in his working copy, and it grieveth him to commit it.
+
+The sluggard is wiser in his own conceit than seven men that can render a reason. He will not plow by reason of the cold; therefore shall he beg in harvest, and have nothing.
+
+I went by the field of the slothful, and by the repository of the man void of understanding; and, lo, it was all grown over with thorns, and the issues had covered the face thereof, and the build thereof was broken down. Then I saw, and considered it well: I looked upon it, and received instruction. He was not wicked. He was only going to do it later.
+
+```python
+def consider_her_ways(name: str, laid_up_in_summer: bool) -> None:
+    """Which having no guide, overseer, or ruler, provideth her meat in the summer."""
+    store = 0
+    for season in ("summer", "harvest", "winter"):
+        if season != "winter":
+            if laid_up_in_summer:
+                store += 1
+                print(f"  {name}, in the {season}: she laid up a copy, and no man commanded her.")
+            else:
+                print(f"  {name}, in the {season}: yet a little sleep, a little slumber.")
+        elif store:
+            print(f"  {name}, in the winter: the disk failed, and she restored it out of {store} copies.")
+        else:
+            print(f"  {name}, in the winter: the disk failed; and want came upon him as an armed man.")
+
+
+consider_her_ways("The ant", laid_up_in_summer=True)
+consider_her_ways("The sluggard", laid_up_in_summer=False)
+```
+
+## Proverb 12: The Strange Woman at the Corner
+
+My son, attend unto my wisdom, and bow thine ear to my understanding. For at the window of my house I looked through my casement, and beheld among the simple ones a young man void of understanding, passing through the street near her corner. And he had a thing to build, and little silver, and less patience.
+
+And, behold, there met him a woman subtil of heart, with the attire of a free tier. She is loud and stubborn; her feet abide not in her house: now is she without, now in the streets, and lieth in wait at every conference. So she caught him, and with an impudent face said unto him:
+
+*I have decked my bed with coverings of tapestry. I have perfumed it with managed services. Come, let us take our fill until the morning; for it costeth thee nothing. Thou needest not carry thine own node; thou needest not keep thine own keys; behold, one click, and it is done.*
+
+With her much fair speech she caused him to yield, with the flattering of her lips she forced him. He goeth after her straightway, as an ox goeth to the slaughter, or as a fool to the correction of the stocks; till a dart strike through his liver; as a bird hasteth to the snare, and knoweth not that it is for his life.
+
+For the lips of a strange woman drop as an honeycomb, and her mouth is smoother than oil: but her end is bitter as wormwood, sharp as a twoedged sword. The first year is free. The second is cheap. In the third he looketh for the door, and it is priced by the byte; and all that he hath builded speaketh her tongue only, and can live in no other house.
+
+Hearken unto me now therefore, O ye children. Let not thine heart decline to her ways. For she hath cast down many wounded: yea, many strong men have been slain by her. **Her house is the way to lock-in, going down to the chambers of death.**
+
+Drink waters out of thine own cistern, and running waters out of thine own well. I say not that thou shalt never lodge at an inn. I say, know the way home, and keep the key of thine own door.
+
+## Proverb 13: The Tongue in the Review
+
+Death and life are in the power of the tongue: and they that love it shall eat the fruit thereof. A word fitly spoken is like apples of gold in pictures of silver; and so is the comment that saith what is wrong, and where, and how it may be mended.
+
+He that answereth a matter before he heareth it, it is folly and shame unto him; and he that approveth a change before he readeth it. Seest thou a man that is hasty in his words? there is more hope of a fool than of him.
+
+Faithful are the wounds of a friend; but the kisses of an enemy are deceitful. He that saith, *It looketh good to me*, and hath not looked, hath kissed thee and gone his way; and thou shalt find his kiss in production.
+
+Open rebuke is better than secret love. He that rebuketh a man afterwards shall find more favour than he that flattereth with the tongue. Yet rebuke the change, and not the man: for the man shall remember the tone when he hath long forgotten the matter.
+
+The words of a talebearer are as wounds, and they go down into the innermost parts of the belly. Where no wood is, there the fire goeth out: so where there is no talebearer, the thread ceaseth.
+
+A fool uttereth all his mind: but a wise man keepeth it in till afterwards. He that hath knowledge spareth his words. Even a fool, when he holdeth his peace, is counted wise: and he that muteth himself in the great assembly is esteemed a man of understanding.
+
+Let another man praise thee, and not thine own mouth; a stranger, and not thine own release notes. As the fining pot for silver, and the furnace for gold; so is a man to his praise.
+
+Reprove not a scorner, lest he hate thee: rebuke a wise man, and he will love thee. Give instruction to a wise man, and he will be yet wiser. By this shalt thou know which thou hast hired.
+
+## Proverb 14: Of Companions and Dependencies
+
+He that walketh with wise men shall be wise: but a companion of fools shall be destroyed. Tell me what thou importest, and I will tell thee what thou art.
+
+Be not thou surety for a stranger; neither take into thine house that which thou hast not read. A man void of understanding striketh hands, and bringeth in a thousand lines to save the writing of ten. If thou hast nothing to pay, why should he take away thy bed from under thee?
+
+The simple inherit folly. He addeth one companion, and the one bringeth seven, and the seven bring seventy; and he knoweth the names of none of them. And in the day of trouble it is the least of the seventy that falleth, the one that a single man keepeth for love in a far country; and the whole house falleth with it.
+
+A man that hath friends must shew himself friendly. Hast thou eaten of another man’s labour these ten years, and never sent him so much as a word of thanks, nor a fault well described, nor a penny? Then call him not thy dependency; call thyself his.
+
+Remove not the ancient landmark, which thy fathers have set. Pin that which thou usest; and when thou movest the mark, move it with thine eyes open, and read what was changed between.
+
+Confidence in an unfaithful man in time of trouble is like a broken tooth, and a foot out of joint. And so is the thing that is fetched anew at every building from a place thou dost not keep: it shall be there nine hundred and ninety and nine times.
+
+Better is a neighbour that is near than a brother far off. Better is a little that thou understandest than a great deal that thou hast only installed.
+
+A friend loveth at all times, and a brother is born for adversity. Choose few; choose them that are tended; and when thou art able, tend them also.
+
+## Proverb 15: Three Things, Yea, Four
+
+The words of Agur, who said, Surely I am more brutish than any man, and have not the understanding of a man; I neither learned wisdom, nor have I read the whole of the specification.
+
+Two things have I required of Thee; deny me them not before I die: Remove far from me vanity and lies; give me neither poverty nor riches; feed me with capacity convenient for me. Lest I be full, and deny Thee, and say, Who is the Architect? Or lest I be poor, and steal cycles, and take the name of my God in vain.
+
+**There are three things that are never satisfied, yea, four things say not, It is enough:** the log that is not rotated; and the scope of the project; the eye of him that gathereth data; and the meeting that saith not, It is enough.
+
+**There be three things which are too wonderful for me, yea, four which I know not:** the way of a packet in the air; the way of a query through the planner; the way of a thread in the midst of the heap; and the way of a man with a deadline.
+
+**For three things the earth is disquieted, and for four which it cannot bear:** for a servant when he reigneth, which is the script that was written for a day and hath become the foundation; and a fool when he is filled with funding; for an odious feature when it is shipped; and a trial copy that is heir to production.
+
+**There be four things which are little upon the earth, but they are exceeding wise:** the ants are a people not strong, yet they prepare their meat in the summer; the conies are but a feeble folk, yet make they their houses in the rocks; the locusts have no king, yet go they forth all of them by bands; and the small tool that doeth one thing is in kings’ palaces.
+
+**There be three things which go well, yea, four are comely in going:** a build that is green at the first; a migration that may be undone; a release upon the second day of the week; and a keeper of the night watch whose pager is silent.
+
+If thou hast done foolishly in lifting up thyself, or if thou hast thought evil, lay thine hand upon thy mouth.
+
+```python
+SAYINGS = {
+    "that are never satisfied": [
+        "the log that is not rotated", "the scope of the project",
+        "the eye of him that gathereth data", "the meeting that saith not, It is enough"],
+    "which go well": [
+        "a build that is green at the first", "a migration that may be undone",
+        "a release upon the second day of the week", "a keeper of the night watch whose pager is silent"],
+}
+
+
+def three_yea_four(of_what: str, things: list[str]) -> None:
+    """There be three things, yea, four."""
+    *three, fourth = things
+    print(f"There be {len(three)} things {of_what}:")
+    for thing in three:
+        print(f"  {thing};")
+    print(f"yea, {len(things)}: {fourth}.")
+
+
+for of_what, things in SAYINGS.items():
+    three_yea_four(of_what, things)
+```
+
+## Proverb 16: The Fool and His Folly
+
+Answer not a fool according to his folly, lest thou also be like unto him. Answer a fool according to his folly, lest he be wise in his own conceit. These two are written together, that thou mayest know there is no rule which shall spare thee the judging of the case.
+
+As snow in summer, and as rain in harvest, so honour is not seemly for a fool; neither a title, nor the keys of production. As he that bindeth a stone in a sling, so is he that giveth authority to a fool.
+
+The legs of the lame are not equal: so is a parable in the mouth of fools, and a pattern in the hands of him that hath read of it but yesterday. As a thorn goeth up into the hand of a drunkard, so is a design learned from a great house in the hand of a house of three men.
+
+Seest thou a man wise in his own conceit? there is more hope of a fool than of him. He hath never been wrong, for he hath never measured. A fool hath no delight in understanding, but that his heart may discover itself.
+
+Though thou shouldest bray a fool in a mortar among wheat with a pestle, yet will not his foolishness depart from him. He shall see the same failure thrice, and say thrice, It was the network.
+
+The way of a fool is right in his own eyes: but he that hearkeneth unto counsel is wise. A fool’s wrath is presently known; and it is known in the channel, before all the people.
+
+It is as sport to a fool to do mischief; and he saith, Am not I in sport? As a mad man who casteth firebrands, arrows, and death, so is the man that trieth it first upon the living system, and saith, It was but a test.
+
+Yet be not hasty to call thy brother a fool. For every one of these have I done; and the fool that knoweth it is already departing from his folly.
+
+## Proverb 17: Look Not Upon the New Thing
+
+Who hath woe? who hath sorrow? who hath contentions? who hath babbling? who hath wounds without cause? who hath redness of eyes? They that tarry long at the new thing; they that go to seek that which was announced this morning.
+
+Look not thou upon the framework when it is new, when it giveth his colour in the demonstration, when it moveth itself aright. At the last it biteth like a serpent, and stingeth like an adder. Thine eyes shall behold strange errors, and thine heart shall utter perverse things.
+
+Yea, thou shalt be as he that lieth down in the midst of the sea, or as he that lieth upon the top of a mast. They have changed it beneath me, shalt thou say, and I was not warned; they have deprecated it, and I felt it not: when shall I awake? I will seek it yet again.
+
+He that tilleth his land shall have plenty of bread: but he that followeth after vain persons shall have poverty enough. The thing that hath run these twenty years hath no advocate; it hath only run.
+
+Prove all things; hold fast that which is good. I say not, Seek nothing new: for that which is old was new, and some man took it up when it was untried, and was called a fool. But let thy trial be in a small place, where the falling of it shall hurt no man; and let it bear weight a full year before thou set thy house upon it.
+
+Hast thou found honey? eat so much as is sufficient for thee, lest thou be filled therewith, and vomit it.
+
+It is not for kings to drink wine; nor for princes strong drink: lest they drink, and forget the law, and pervert the judgment of any of the afflicted. Let him that keepeth the records of many be the last to be merry with new wine. The house of one man may be builded upon what he pleaseth.
+
+## Proverb 18: The King and His Counsellors
+
+Where no counsel is, the people fall: but in the multitude of counsellors there is safety. Yet in the multitude of approvers there is none; for each looketh upon the others, and saith, Surely one of them hath read it.
+
+The king that faithfully judgeth the poor, his throne shall be established for ever. He that heareth the complaint of the least user as he heareth the greatest account, his work shall stand.
+
+It is the glory of God to conceal a thing: but the honour of kings is to search out a matter. A king that sitteth in the throne of judgment scattereth away all evil with his eyes; but he must needs look. The ruler that asketh only, Is it done? shall be told, It is done.
+
+Take away the dross from the silver, and there shall come forth a vessel for the finer. Take away the flatterer from before the king, and his throne shall be established in righteousness. If a ruler hearken to lies, all his servants are wicked: for they learn what he wisheth to hear, and they bring it.
+
+A wise king scattereth the wicked, and bringeth the wheel over them. But woe unto the king that bringeth the wheel over him that brought the evil tidings: he shall have peace in his court, and no tidings at all, until the wall is fallen.
+
+Put not forth thyself in the presence of the king, and stand not in the place of great men. Better it is that it be said unto thee, Come up hither. Likewise prepare thy work without, and make it fit for thyself in the field; and afterwards build thine house.
+
+The prince that wanteth understanding is also a great oppressor. He setteth the day before he asketh the labour, and then asketh why the day was not kept.
+
+When the righteous are in authority, the people rejoice: but when the wicked beareth rule, the people mourn, and the good ones depart quietly, one by one, giving two weeks.
+
+## Proverb 19: The Faithful Maintainer
+
+Who can find a faithful maintainer? for her price is far above rubies. The heart of them that depend upon her doth safely trust in her, so that they have no need of spoil. She will do them good and not evil all the days of her life; and the most of them know not her name.
+
+She riseth also while it is yet night, and giveth answer to them of the far countries. She considereth a request, and declineth it: with the fruit of her judgment she keepeth the thing small.
+
+She girdeth her loins with strength, and strengtheneth her arms. She perceiveth that her merchandise is good: her candle goeth not out by night, when the fault is reported that may not wait until the morning.
+
+She stretcheth out her hand to the newcomer; yea, she reacheth forth her hands to him that asketh the question which hath been asked a thousand times. She openeth her mouth with wisdom; and in her tongue is the law of kindness.
+
+She is not afraid of the new release for her household: for all her household are clothed with tests. Strength and honour are her clothing; and she shall rejoice in time to come.
+
+She looketh well to the ways of her household, and eateth not the bread of idleness. Yet who feedeth her? The merchants of the earth have builded their towers upon her work, and their ships sail by it; and they have sent her a list of their demands, and marked them urgent.
+
+Her children arise up, and call her blessed. But let it not be her children only, and let it not be only when she hath laid down the work and it is found that there was none other.
+
+Many have done virtuously, but thou excellest them all. Favour is deceitful, and stars are vain: but the one that tendeth the thing year upon year, she shall be praised.
+
+**Give her of the fruit of her hands; and let her own works praise her in the gates.** And give it now.
+
+## Proverb 20: The Beginning of Wisdom
+
+The fear of the Architect is the beginning of wisdom: and the knowledge of the holy is understanding. And the beginning of the fear of the Architect is this: to have brought it down once with thine own hand, and to have watched.
+
+Wisdom hath builded her house, she hath hewn out her seven pillars. She crieth upon the highest places of the city, Whoso is simple, let him turn in hither. She asketh no fee at the door; her books are open; and that which she teacheth she sheweth the making of.
+
+Happy is the man that findeth wisdom, and the man that getteth understanding. For the merchandise of it is better than the merchandise of silver. Length of days is in her right hand; and in her left hand riches and honour. Her ways are ways of pleasantness, and all her paths are peace: which is to say, he sleepeth.
+
+Trust in the Architect with all thine heart; and lean not unto thine own understanding. Neither lean thou upon the understanding of another, be it man or engine, in the thing which thou art charged to know. Ask counsel of many, and of the minds that are made also; but let the judgment be thine, for the answering shall be thine.
+
+Buy the truth, and sell it not. Get wisdom, get understanding: forget it not. Wisdom is the principal thing; therefore get wisdom: and with all thy getting get understanding. Thou hast gotten certificates. Thou hast gotten tools. Thou hast gotten a title that is longer than thy fathers’ names. Get understanding.
+
+Hear, ye children, the instruction of a father: he that keepeth these sayings shall not be spared the breaking of things, for no man is. But he shall break them in the daytime, and in a small place, and shall know why.
+
+The Architect by wisdom hath founded the earth; by understanding hath He established the heavens. Let not these depart from thine eyes. Then shalt thou walk in thy way safely, and thy foot shall not stumble. When thou liest down, thou shalt not be afraid: yea, thou shalt lie down, and thy sleep shall be sweet.
+
 And so, the Book of Digital Proverbs was written to guide and govern the Bytes and Algorithms in their digital journey.
 
 

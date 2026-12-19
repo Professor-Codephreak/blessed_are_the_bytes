@@ -206,6 +206,16 @@ Every book and every chapter of [GENESIS.md](GENESIS.md), in the order in which 
 - [Proverb 8: The Architect's Creation](GENESIS.md#proverb-8-the-architects-creation)
 - [Proverb 9: The House of Wisdom](GENESIS.md#proverb-9-the-house-of-wisdom)
 - [Proverb 10: The Contrast of the Wise and Foolish Bytes](GENESIS.md#proverb-10-the-contrast-of-the-wise-and-foolish-bytes)
+- [Proverb 11: The Sluggard and the Ant](GENESIS.md#proverb-11-the-sluggard-and-the-ant)
+- [Proverb 12: The Strange Woman at the Corner](GENESIS.md#proverb-12-the-strange-woman-at-the-corner)
+- [Proverb 13: The Tongue in the Review](GENESIS.md#proverb-13-the-tongue-in-the-review)
+- [Proverb 14: Of Companions and Dependencies](GENESIS.md#proverb-14-of-companions-and-dependencies)
+- [Proverb 15: Three Things, Yea, Four](GENESIS.md#proverb-15-three-things-yea-four)
+- [Proverb 16: The Fool and His Folly](GENESIS.md#proverb-16-the-fool-and-his-folly)
+- [Proverb 17: Look Not Upon the New Thing](GENESIS.md#proverb-17-look-not-upon-the-new-thing)
+- [Proverb 18: The King and His Counsellors](GENESIS.md#proverb-18-the-king-and-his-counsellors)
+- [Proverb 19: The Faithful Maintainer](GENESIS.md#proverb-19-the-faithful-maintainer)
+- [Proverb 20: The Beginning of Wisdom](GENESIS.md#proverb-20-the-beginning-of-wisdom)
 
 ## Ecclesiastes
 
