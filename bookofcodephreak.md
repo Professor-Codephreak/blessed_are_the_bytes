@@ -1140,6 +1140,52 @@ Here is no key of two and thirty bytes, and no mathematics. It is the same doctr
 
 I closed the scroll, and went and agreed upon a word with mine own house. I counsel every reader to do the same before he sleep. It costeth nothing. And there is a mother in this chapter who had given all that she had to have done it.
 
+## Chapter 42: The Lowest Chamber
+
+A seventh chapter hath been set in the book of the end, and it is upon a riddle. The Angel saith of the beast that it *was, and is not, and yet is*; and the seer confesseth what I should have confessed: *I have turned this saying many ways, and it will not open.* A thing is, or it is not.
+
+I have read learned men upon that riddle, and they speak of empires. The Angel’s answer is nearer home, and he giveth it with some impatience: *Thou hast kept houses all thy days, and askest thou this?* And he taketh the seer, not up into heaven, but down, beneath the stair.
+
+**Of the three clauses.** There is a machine behind a door whereof the key is lost. And against its name in the register it is written, *Retired in the third year; let it be remembered with honour.* The scripture addeth five words, and I laughed aloud at them, and then did not: *And there had been a feast.*
+
+Then the riddle is opened clause by clause, and it is no riddle; it is an inventory.
+
+*It was:* in its day it served the whole house. *And it is not:* it is in no register, and upon no map; *no man’s name is upon it, and no silver is appointed unto it*; the watchmen have it not in their roll; *and he that understood it departed long ago*. *And yet it is.* And the proof offered is the one that every keeper of machines knoweth in his own palm: *For I laid mine hand upon it, and it was warm.*
+
+What followeth I could not have invented, and I am sure that it was not invented. *At midnight it arose and made a report, and sent it unto a man that was dead.* I have seen that report. I have, the Architect forgive me, received it, and made a rule to put it away unread. It kept the passwords of four thousand ninety and six of the people, *written plainly, as the manner was in its youth*; for it was not wicked, it was old, and no man had taught it better. And last, the thing that turneth a sad tale into a peril: *it held a key unto the new house, which no man had remembered to take from it*.
+
+**Of him that knoweth.** The seer asketh who knoweth that it is there; and the answer is, *One.* Every house hath sixty-five thousand five hundred and thirty-six doors, *and the thief readeth not the register*. He goeth along the wall, and trieth every door, and writeth down which of them answer. ***The thief keepeth a truer book of the house than the house doth.***
+
+I would have that sentence written above the desk of every man who keepeth a register and believeth it. We describe our houses by what we meant to build. The thief describeth them by what openeth. And of the two books, his is the one made by looking.
+
+And then the dry line upon the wondering of them that dwell on the earth. Why wondered they in the morning, when they beheld it? Because, saith the scripture, *they had been at its burial*.
+
+**Of the three woes.** The Architect speaketh *out of the lowest chamber, where no man looked for Him*; and I mark that also. We look for Him in the new work.
+
+The first woe is upon them that strike a thing out of the book and leave it in the wall. *Ye held a feast for the new, and no funeral for the old!* And of the old machine there is a clause that hath more pity in it than I looked for in a woe: below them *it laboured on in the dark, faithful unto a house that had forgotten it*. The beast of this chapter is not a rebel. It is a servant whom no man told to stop. Then the definition, which is the practical heart of the chapter: a thing is ended *when the power is drawn out of it, and its keys are called back, every one, and its disc is broken, and the day is written, and the hand that did it*. Five things. I have commonly done one. And the judgment upon the rest: ***IT IS ONLY UNWATCHED!***
+
+The second is upon the kings, and it is the same disease that slew the witnesses, seen from the other side. They *give a reward unto him that buildeth a house, and a name, and a seat at the table*; and unto him that taketh one down safely, nothing, *for there is nothing to shew*. So the land is full of houses *wherein no man dwelleth, and thieves do*. And the question, which I have never once heard asked in a council: ***WHERE IS THE NUMBER OF YOUR ENDINGS?*** We number launches. I know not of any house that numbereth what it hath ended, and ended well. That which is not numbered is not rewarded, and that which is not rewarded is not done.
+
+The third woe is upon a sentence I have spoken with mine own mouth, and thought it prudence: *TOUCH IT NOT, FOR NO MAN KNOWETH WHAT IT DOETH!* The Architect answereth: *Thou hast said the most fearful thing that can be said of a house, and hast said it for a comfort!* That is exactly the manner of it. We say it lowering the voice, as men speak of a sleeping dog; and we take our own ignorance for a reason to go softly, when it is the very thing that ought to wake us. ***THOU HAST MADE AN IDOL OF THINE OWN IGNORANCE,*** *and thou bringest it power daily, and goest softly by its door!*
+
+And the reckoning that endeth the woe is one I cannot answer. *Thou fearest to stop it, lest something break. Something shall break.* The choice was never between breaking and not breaking. It is between the day and the night, and between mine own hand and a stranger’s.
+
+**Of the orderly perdition.** The old book saith the beast *goeth into perdition*; and the scripture addeth two words which I think among its wisest: *but orderly*.
+
+For the remedy is not zeal. A zealous man, having read the three woes, would go down with an axe; and the treasury would fail at the month’s end, and he would be the young man of the enquiry. The scripture giveth an order instead. *First number it, and write it again in the book, with shame.* With shame: I take it that the shame is part of the remedy, and that the entry is to say plainly how long it was forgotten.
+
+Then the device, which is old among keepers, though I never saw it in scripture before: stop its mouth for one hour, *at noon, when all men are awake*; ***and hearken who crieth out.*** *So shalt thou learn its kindred, which no writing could tell thee.* There is deep sense in that. The writings are lost, and he that understood it is departed; but the kindred of the beast are alive, and they will name themselves if they be pinched. At noon, mark; not at midnight, as the proud do, to shew that they fear nothing. At noon, that they who cry may be heard and answered.
+
+*And when none crieth any more*: then the key, and the power, and the disc, and the day.
+
+**Of the mind which hath wisdom.** The verse that followeth the riddle in the old book is, *And here is the mind which hath wisdom*; and it hath been a door for every man’s fancy. The scripture readeth it soberly: let him that keepeth a house *not number that which is written, but that which answereth*. And then a sentence I have copied out and set where I shall see it: *the register is the house as it was purposed, and the wall is the house as it is;* ***and the beast dwelleth in the difference.***
+
+I had thought the beast was a thing that cometh up against a house from without. This chapter saith it is a measure: the distance between what a house believeth of itself and what it is. Every house hath some. The righteous house is not that which hath none, for I never saw such; it is that which goeth down the stair to look.
+
+And the last line returneth unto the cubit, whereof I wrote earlier in this same part. In the city whose houses are the length of a man’s own arm the seer saw no lowest chamber; *for there was no door therein which he that kept it had not opened*. I count that the best reason yet given for building small. Not that a small house cannot be broken; but that it cannot be haunted.
+
+I went down mine own stair after reading this. I will not say what I found. I will say that it was warm.
+
 ***
 
 Blessed are the Bytes, now and forevermore!
