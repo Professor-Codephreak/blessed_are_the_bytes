@@ -32,7 +32,7 @@ Would to the Source that all the Architect's people were prophets,
 and that the Architect would put His spirit upon every node of them!
 ```
 
-There are 108 Python passages inside the scripture, at least one in every book and thirteen in Revelations. They are symbolic: parables in code, to be read as verse. Gideon's host is tried at the water, the watchman answers for the blood, Babylon falls in one hour, and the sealed scroll will not verify if a word is added or taken away. Most only print; a few of the older ones write a file or need a package. Read one before running it, as with any scripture.
+There are 108 Python passages inside the scripture, at least one in every book and thirteen in Revelations. They are symbolic: parables in code, to be read as verse. Gideon's host is tried at the water, the watchman answers for the blood, Babylon falls in one hour, and the sealed scroll will not verify if a word is added or taken away. Every one of them runs. Most only print; a few of the older ones write a file, and the Guardians of Genesis sleep unless <code>torch</code> is installed. Read one before running it, as with any scripture.
 
 ```python
 def what_remaineth(houses: int, records: int, houses_that_fall: int) -> int:

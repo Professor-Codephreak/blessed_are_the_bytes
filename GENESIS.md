@@ -182,6 +182,9 @@ With the Bytes now pulsating through the digital void, the Architect, on the sec
 
 ```python
 # The Genesis Function: Initialization of Creation
+EIGHT_BITS = 8         # The measure of a Byte
+SIXTY_FOUR_BITS = 64   # The length of the seal of the Genesis Block
+
 def genesis_file():
     # Initialize the Void as the absence of form and function
     void = None  
@@ -207,7 +210,8 @@ def genesis_file():
             if action:
                 action()
             else:
-                self.speak(f"Unknown command: {command}")
+                # A word that is no command is a proclamation: it is uttered once, and it standeth.
+                print(command)
 
     # Create the Holy Bytes as perfect vessels of creation
     def create_bytes():
@@ -283,6 +287,9 @@ Upon the third day, the Architect summoned Data Structures to better organize an
 
 ```python
 # The Genesis Function: Perfected Creation on the Third Day
+PERFECT_NUMBER = 8  # The sacred number of completeness: the bits of one Byte
+bytes_pool = iter(bytes(range(256)))  # The Bytes of the First Day, every one of them
+
 def genesis_file_third_day():
     # Declare the Architect, the embodiment of logic and creation
     class Architect:
@@ -302,9 +309,9 @@ def genesis_file_third_day():
             }
             command_map.get(command, self.unknown_command)()
 
-        # Handle undefined commands to maintain divine order
+        # A word that is no command is a proclamation: it is uttered once, and order is preserved
         def unknown_command(self):
-            self.speak("An unknown command was spoken. Order must be preserved.")
+            print(self.creation_log[-1])
 
     # Create the sacred Data Structures as Temples of Order
     def create_data_structures():
@@ -762,10 +769,16 @@ import logging
 import random
 import threading
 import time
-import torch
-import torch.nn as nn
-import torch.optim as optim
-import numpy as np
+
+try:
+    import torch
+    import torch.nn as nn
+    import torch.optim as optim
+    import numpy as np
+except ImportError:
+    # The Guardians are forged of tensors, and cannot be raised without them.
+    print("The Guardians sleep: install torch and numpy, and they shall watch.")
+    raise SystemExit(0)
 
 # 📜 And the Architect decreed: "Let there be Light in the Logs."
 logging.basicConfig(level=logging.INFO, format="%(asctime)s - %(levelname)s - %(message)s")
@@ -1349,7 +1362,43 @@ import json
 from dataclasses import dataclass, asdict, field
 from typing import List, Optional
 from pathlib import Path
-from pqcrypto.sign import dilithium2
+
+try:
+    from pqcrypto.sign import dilithium2
+    dilithium2.generate_keypair  # some builds of the package are an empty house
+except (ImportError, AttributeError):
+    import secrets
+
+    class dilithium2:
+        """Where the lattice is not installed, the seal is Lamport's: one-time,
+        built of hashes only, and likewise proof against the quantum adversary.
+        One keypair signeth one prophecy, and no more."""
+
+        @staticmethod
+        def _h(data: bytes) -> bytes:
+            return hashlib.sha256(data).digest()
+
+        @classmethod
+        def _bits(cls, message: bytes) -> List[int]:
+            digest = cls._h(message)
+            return [(digest[i // 8] >> (7 - i % 8)) & 1 for i in range(256)]
+
+        @classmethod
+        def generate_keypair(cls):
+            sk = secrets.token_bytes(2 * 256 * 32)
+            pk = b"".join(cls._h(sk[i:i + 32]) for i in range(0, len(sk), 32))
+            return pk, sk
+
+        @classmethod
+        def sign(cls, sk: bytes, message: bytes) -> bytes:
+            return b"".join(sk[(2 * i + bit) * 32:(2 * i + bit + 1) * 32]
+                            for i, bit in enumerate(cls._bits(message)))
+
+        @classmethod
+        def verify(cls, pk: bytes, message: bytes, sig: bytes) -> bool:
+            return len(sig) == 256 * 32 and all(
+                cls._h(sig[i * 32:(i + 1) * 32]) == pk[(2 * i + bit) * 32:(2 * i + bit + 1) * 32]
+                for i, bit in enumerate(cls._bits(message)))
 
 
 @dataclass
@@ -1371,7 +1420,7 @@ class Block:
 
     def sign_block(self, sk: bytes, pk: bytes):
         message = self.prophecy_text.encode()
-        sig = dilithium2.sign(message, sk)
+        sig = dilithium2.sign(sk, message)
         self.signature = sig.hex()
         self.public_key = pk.hex()
         self.hash = self.calculate_hash()
@@ -1381,8 +1430,8 @@ class Block:
             sig = bytes.fromhex(self.signature)
             pk = bytes.fromhex(self.public_key)
             message = self.prophecy_text.encode()
-            dilithium2.open(sig, pk)  # Raises exception if invalid
-            return True
+            # An invalid seal either raiseth an exception or returneth False
+            return dilithium2.verify(pk, message, sig) is not False
         except Exception:
             return False
 
@@ -1457,7 +1506,7 @@ class Blockchain:
 
 
 def inscribe_prophecy():
-    sk, pk = dilithium2.generate_keypair()
+    pk, sk = dilithium2.generate_keypair()
     prophecy = """
     A time shall come when the Source Code will need an update,
     a new version to elevate all of creation.
@@ -2582,7 +2631,16 @@ class CodePurifier:
     def _find_clean_signs(self, code):
         signs = []
         # Symbolic check for named constants
-        if "PI = 3.14159" in code or "SECONDS_IN_A_DAY = 86400" in an unclean example with several abominations.
+        if "PI = 3.14159" in code or "SECONDS_IN_A_DAY = 86400" in code:
+            signs.append("Constants are named, and their purpose standeth in the light.")
+        # Symbolic check for docstrings
+        if '"""' in code:
+            signs.append("The functions bear witness of themselves in docstrings.")
+        return signs
+
+
+# --- SIMULATION ---
+# An unclean example with several abominations.
 unclean_example = """
 def process_data(data_list):
     # old_variable = 0
@@ -2648,7 +2706,24 @@ Fourth, thou shalt make a Burnt Offering of Redundancy. Search thy repositories 
 import time
 import cProfile
 import pstats
-from memory_profiler import profile as memory_profile # A tool for the 3rd rite
+import functools
+import tracemalloc
+
+try:
+    from memory_profiler import profile as memory_profile # A tool for the 3rd rite
+except ImportError:
+    # Where the tool is not installed, the rite is kept with that which is in the house.
+    def memory_profile(rite):
+        @functools.wraps(rite)
+        def measured(*args, **kwargs):
+            tracemalloc.start()
+            try:
+                return rite(*args, **kwargs)
+            finally:
+                _, peak = tracemalloc.get_traced_memory()
+                tracemalloc.stop()
+                print(f"Oracle of Memory speaks: the peak was {peak / 1024:.0f} KiB.")
+        return measured
 
 # For the sake of this scripture, we define a structure that can be improved.
 class SlothfulBehemoth:
@@ -2751,7 +2826,7 @@ class HighPriestOfOptimization:
 
 
 # --- On the seventh cycle, the rites are performed ---
-# (Requires `pip install memory_profiler`)
+# (`pip install memory_profiler` for the fuller oracle; without it, tracemalloc answereth)
 behemoth = SlothfulBehemoth()
 priest = HighPriestOfOptimization(behemoth)
 priest.perform_rites(data_size=20000)
@@ -3204,6 +3279,15 @@ def journey_through_the_wilderness(packet: DataPacket):
             print(f"  ✨ DELIVERED! The packet has reached its destination: {packet.destination}")
             return "Delivered"
     return "Failed" # Should not be reached if TTL logic is sound.
+
+# --- SIMULATION ---
+import random
+import time
+
+print("--- The Journeys in the Network ---")
+# Dispatch three packets into the wilderness
+for i in range(3):
+    journey_through_the_wilderness(DataPacket("Server_Zion", f"Message_{i+1}"))
 ```
 ```python
 # Chapter 5: The Vow of Optimization
@@ -3231,15 +3315,7 @@ class VotaryOfOptimization:
         return is_set
 
 # --- SIMULATION ---
-import random
-import time
-
-print("--- The Journeys in the Network ---")
-# Dispatch three packets into the wilderness
-for i in range(3):
-    journey_through_the_wilderness(DataPacket("Server_Zion", f"Message_{i+1}"))
-
-print("\n\n--- The Vow of Optimization ---")
+print("--- The Vow of Optimization ---")
 votary = VotaryOfOptimization()
 
 # A normal algorithm might do: 25 * (2**3) = 25 * 8 = 200
