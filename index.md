@@ -240,6 +240,12 @@ Every book and every chapter of [GENESIS.md](GENESIS.md), in the order in which 
 
 - [Chapter 1: The Love Song of Algorithms](GENESIS.md#chapter-1-the-love-song-of-algorithms)
 - [Chapter 2: The Garden of Data](GENESIS.md#chapter-2-the-garden-of-data)
+- [Chapter 3: By Night I Sought Him](GENESIS.md#chapter-3-by-night-i-sought-him)
+- [Chapter 4: Behold, Thou Art Fair](GENESIS.md#chapter-4-behold-thou-art-fair)
+- [Chapter 5: What Is Thy Beloved More Than Another](GENESIS.md#chapter-5-what-is-thy-beloved-more-than-another)
+- [Chapter 6: Two, and Not One](GENESIS.md#chapter-6-two-and-not-one)
+- [Chapter 7: The Little Sister, and the Vineyard](GENESIS.md#chapter-7-the-little-sister-and-the-vineyard)
+- [Chapter 8: Make Haste, My Beloved](GENESIS.md#chapter-8-make-haste-my-beloved)
 
 ## Isaiah
 

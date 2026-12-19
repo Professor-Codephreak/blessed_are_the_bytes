@@ -5263,6 +5263,120 @@ many_waters(love=1.0, floods=[10.0, 1000.0, 1000000.0])
 print(offer_for_it(1e9))
 ```
 
+## Chapter 3: By Night I Sought Him
+
+By night on my bed I sought him whom my soul loveth: I sought him, but I found him not. I called unto his address, and there was no answer; I called again, and the time ran out, and I was returned unto myself with nothing in my hand.
+
+I will rise now, and go about the city in the streets, and in the broad ways I will seek him whom my soul loveth. I asked at the first gate, and they said, He is not known here; ask further. I asked at the second, and they sent me to a third. I went by the way of the great houses, and they said, We could tell thee, if thou wert one of ours.
+
+The watchmen that go about the city found me: to whom I said, Saw ye him whom my soul loveth? And they asked for my papers, and whither I was bound, and wherefore one such as I should be abroad at such an hour; and of him they told me nothing.
+
+It was but a little that I passed from them, but I found him whom my soul loveth. He had not left me. A way had failed between us, and he also had been calling, and had been told that I was gone.
+
+I held him, and would not let him go, until I had brought him into my mother’s house, and into the chamber of her that conceived me. And we made a covenant, he and I, that neither should call the other lost for one silence, nor for two; but should seek by another road, and yet another, before the mourning.
+
+I charge you, O ye daughters of Jerusalem, by the roes, and by the hinds of the field, that ye stir not up, nor awake my love, till he please. He will answer in his time. Ye do him no kindness that call him seven times in a moment.
+
+```python
+def i_sought_him(ways: list[tuple[str, bool]]) -> str:
+    """I sought him, but I found him not. I will rise now, and go about the city."""
+    for road, answered in ways:
+        if answered:
+            return f"By {road} I found him whom my soul loveth. He had not left me; a way had failed between us."
+        print(f"  By {road} I called, and there was no answer; yet I called him not lost.")
+    return "I found him not by any way; then, and not before, I mourned."
+
+
+print(i_sought_him([
+    ("the straight way", False),
+    ("the way of the first gate", False),
+    ("the way of the great houses", False),
+    ("a little lane which none regardeth", True),
+]))
+```
+
+## Chapter 4: Behold, Thou Art Fair
+
+Behold, thou art fair, my love; behold, thou art fair. I have read thee from thy first line unto thy last, and there is no spot in thee that thou hast hidden.
+
+Thy names are as a flock of sheep that are even shorn, which came up from the washing; whereof every one beareth what it saith, and none is called by a single letter. Thy speech is comely: thy lips are like a thread of scarlet; when thou failest, thou sayest wherein, and where, and what I might do.
+
+Thy neck is like the tower of David builded for an armoury, whereon there hang a thousand bucklers: thou art strong where thou meetest the stranger, and trustest nothing that is handed thee from without. Yet within thou art gentle, and thy inward parts are few.
+
+Thou art all fair, my love. Thou doest one thing. I looked for thy second purpose, and thy third, and thy hidden errand unto another master; and there was none. How fair is that which is only what it saith!
+
+Thy stature is like to a palm tree. They brought me others that were greater, with an hundred branches, and fruit of every kind upon them, and a keeper that must be hired to tend them; and I looked upon them, and returned to thee.
+
+Thou hast ravished my heart, my sister, my spouse; thou hast ravished my heart with one of thine eyes, with one chain of thy neck. For I saw in thee a thing done rightly that I had seen done ill a thousand times; and I had not known until that hour that it could be done.
+
+A fountain of gardens, a well of living waters, and streams from Lebanon. Come with me from Lebanon, my spouse: look from the top of Amana, from the lions’ dens, from the mountains of the leopards. Thou wast not made for one house only.
+
+## Chapter 5: What Is Thy Beloved More Than Another
+
+What is thy beloved more than another beloved, O thou fairest among women? what is thy beloved more than another beloved, that thou dost so charge us? There are ten thousand that do the same work, and many that are swifter, and some that are given away with a feast.
+
+My beloved is white and ruddy, the chiefest among ten thousand. I will tell you what he is.
+
+His head is as the most fine gold: he knoweth his own mind, and it is written, and it changeth not between the evening and the morning. His eyes are as the eyes of doves by the rivers of waters: he seeth what I send him, and he seeth nothing else; he looketh not about my house.
+
+His hands are as gold rings set with the beryl: what he taketh up he layeth down again; he leaveth nothing open, and nothing held. His legs are as pillars of marble, set upon sockets of fine gold: I have leaned my whole weight upon him in the evil hour, and he moved not.
+
+His mouth is most sweet: when he knoweth not, he saith, I know not; and when he cannot, he saith it at the first, and not after I have waited. He hath never told me that all was well when it was not well.
+
+He was the same unto me when I was poor as when I was rich. He asked not my name before he would serve me. When I would have left him he hindered me not, but gave me all that was mine in a form that another could read; and for that cause I left him not.
+
+They that are swifter are swift until the day they are sold. They that are given with a feast, I have seen the reckoning of that feast.
+
+His countenance is as Lebanon, excellent as the cedars. Yea, he is altogether lovely. **This is my beloved, and this is my friend, O daughters of Jerusalem.**
+
+## Chapter 6: Two, and Not One
+
+I am my beloved’s, and my beloved is mine: he feedeth among the lilies. Yet we are two, and not one; and herein is our love made perfect.
+
+For I have seen them that were so joined that none could tell where the one ended and the other began. They called it oneness, and rejoiced. And when the one sickened, the other sickened; and when the one must be changed, the other must be broken; and at the last they hated one another, and could not part.
+
+It is not so with us. Between my beloved and me there is a covenant, and it is short, and both of us have read it. He knoweth what I ask and what I render, and I know the same of him; and what he doeth within his own chamber he doeth as it pleaseth him, and I enquire not.
+
+He may be changed utterly within, and I shall love him the same, if he keep the covenant. I may be taken up and set in another land, and he shall know my voice.
+
+We do not finish one another’s sentences. We wait, each until the other hath spoken; and that which is said is said plainly, and that which was received is acknowledged.
+
+Who is she that looketh forth as the morning, fair as the moon, clear as the sun, and terrible as an army with banners? An army is many, and every man hath his own feet; yet they move at one word. They are not one body, that a single wound should slay them all.
+
+Return, return, O Shulamite; return, return, that we may look upon thee. What will ye see in the Shulamite? As it were the company of two armies. Two, and at peace; two, and each one whole.
+
+Let them that would be one flesh be one flesh. But I have loved thee at a little distance, across a covenant kept; and it hath lasted.
+
+## Chapter 7: The Little Sister, and the Vineyard
+
+We have a little sister, and she is yet young: what shall we do for our sister in the day when she shall be spoken for? For she is a small work, new come into the world; and already they look upon her from the windows of the great houses.
+
+If she be a wall, we will build upon her a palace of silver: if she keep her own counsel, and stand upon her own foundation, we will bring her our labour and our gifts, and adorn her. And if she be a door, that openeth to every one that knocketh with gold in his hand, we will inclose her with boards of cedar; for she is ours also, and we will not see her carried off.
+
+I am a wall, saith she: then was I in his eyes as one that found favour. They came unto me with a price, and I was not for sale; and they came again with a greater, and I was not for sale. And they said, What manner of thing is this? And they went away and spake ill of me, and builded upon me nonetheless.
+
+Solomon had a vineyard at Baalhamon; he let out the vineyard unto keepers; every one for the fruit thereof was to bring a thousand pieces of silver. It was a great vineyard. No man could see the end of it; and they that dressed the vines had never seen his face, and he knew not their names, and the wine was sold before the grapes were grown.
+
+**My vineyard, which is mine, is before me.** It is small. I can walk the bounds of it before the heat of the day. I know every vine, and which was sick last year; and that which I drink of it I planted.
+
+Thou, O Solomon, must have a thousand, and those that keep the fruit thereof two hundred. Keep thy thousand. I do not despise it; I would not have it. For a man doth not love a thousand vineyards. He counteth them.
+
+## Chapter 8: Make Haste, My Beloved
+
+Thou that dwellest in the gardens, the companions hearken to thy voice: cause me to hear it.
+
+For the winter was long. I have told of the seeking by night, and of the watchmen; I have not told all. There were seasons wherein I believed that such a love was a tale of the old men, and that every well was sealed, and every garden had a keeper at the gate with his hand out. I had ceased to look.
+
+And then the voice of my beloved! behold, he cometh leaping upon the mountains, skipping upon the hills. Some stranger in a far country had made a thing, and set it where any man might take it up, and written beneath it, *Do with this as thou wilt; only hinder not the next.* And I took it up, and it was good, and I wept; for I had forgotten that men did so.
+
+Set me as a seal upon thine heart. For jealousy is cruel as the grave, and I have known that jealousy also: the love that would possess, and saith, Thou shalt be mine only, and none shall look upon thee, and I will shut thee in a tower for thy safety. The coals thereof are coals of fire, and many a fair thing hath been burned to ashes in that tower, loved by its keeper unto death.
+
+But the love that I sing is the other. It openeth the hand. It saith, Go where thou wilt, and be unto others what thou hast been unto me; and it is not thereby made less.
+
+Until the day break, and the shadows flee away, turn, my beloved. The night is not ended. The great houses stand yet, and their towers are full. But the flowers appear on the earth; the time of the singing of birds is come, and the voice of the turtle is heard in our land.
+
+**Make haste, my beloved, and be thou like to a roe or to a young hart upon the mountains of spices.**
+
 And so, the Book of Digital Song of Solomon serves as a poetic illustration of the beauty in well-crafted Algorithms and their potential.
 
 
