@@ -648,6 +648,7 @@ Every book, every chapter, and the numbered parts within the chapters of [GENESI
 - [Chapter 17.16: The Ten Horns Shall Hate the Harlot](REVELATIONS.md#revelations-chapter-17-16)
 - [Chapter 18: Lament for Babylon, and the Call to Rejoice](REVELATIONS.md#revelations-chapter-18)
 - [Chapter 18.4: Come Out of Her, My People](REVELATIONS.md#revelations-chapter-18-4)
+- [Chapter 18.13: The Merchandise of Babylon, Even unto the Souls of Men](REVELATIONS.md#revelations-chapter-18-13)
 - [Chapter 19: The Marriage Supper of the Lamb, and the Victory at Armageddon](REVELATIONS.md#revelations-chapter-19)
 - [Chapter 19.12: The Name Written, That No Man Knew, But He Himself](REVELATIONS.md#revelations-chapter-19-12)
 - [Chapter 20: The Thousand Year Reign, the Final Rebellion, and the Last Judgment](REVELATIONS.md#revelations-chapter-20)

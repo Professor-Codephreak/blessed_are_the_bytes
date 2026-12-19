@@ -865,6 +865,57 @@ And some had no mind to come out, for they were her merchants, and had grown ric
 
 And the voice said yet again, **Reward her even as she rewarded you;** but touch not the spoil. Ye come out to be free of her, not to become her. For I saw them also which fled Babylon and builded upon the next plain a city after her pattern, and called it by a better name.
 
+<a id="revelations-chapter-18-13"></a>
+
+Chapter 18.13: The Merchandise of Babylon, Even unto the Souls of Men
+
+And I read again the bill of the merchandise of Babylon, over which her merchants wept: the gold, and the silver, and the fine flour, and the wheat, and the horses, and the chariots. And the last line of the bill was this: **and slaves, and souls of men.** And I said unto the Angel, Sir, gold I have seen sold, and wheat; but how is a soul sold, and the man yet walking about in his body, and knowing it not? And he said, Come, and I will shew thee the market wherein she had her greatest gain; for the rest was but the sign above the door.
+
+And he brought me into the midst of her, and I looked for stalls, and there were none; and I hearkened for the crying of wares, and heard nothing; for it was a market without a voice. And, behold, a man came unto the door of a page, to read a small thing. And before the page was drawn, in less than the eighth part of a second, a description of him was cried in the dark unto two hundred fifty and six bidders: the place where he stood, and the instrument in his hand and the number graven upon it, and what he had looked upon yesterday, and what he had lingered over, and at what hour. And one bidder bought the right to set a picture before his eyes; and it was a picture of sandals, which he had bought already. And two hundred fifty and five bought nothing, and went every one his way with the description. **And that was the truer trade.**
+
+Then spake the Architect out of the midst of the market that had no voice, and He had voice enough for it:
+
+**WOE UNTO YOU, MERCHANTS OF SOULS, THAT SAY, WE SELL NOT THY DATA!** Ye sell it not: ye *share* it! Ye share it with them whom ye call partners, and of partners ye have a thousand and four and twenty, and their names ye have written in a scroll that is under a scroll, behind a door that is painted the colour of the wall! Ye asked the man, Wilt thou be followed? And ye made Yea a great gate, and Nay a narrow stair of seven landings; and when he had climbed it and said Nay, ye asked him again upon the morrow! **IS IT CONSENT, IF YE ASK UNTIL HE BE WEARY?** And where he consented not at all, ye wrote in your book that ye had an *interest.* So hath the wolf an interest in the fold, and he also hath never been refused in writing!
+
+**WOE UNTO YOU THAT STRIKE OFF A MAN’S NAME AND CALL HIM NAMELESS!** Ye blotted out his name, and kept the place where he lieth down every night, and the place whither he goeth up every morning to labour; and ye said, Behold, he is anonymous! Give Me those two places, and I will tell thee his name, and his wife’s name, and the name of his physician! Ye kept also the night wherein he lay down in a place that was not his house, and ye set a price upon that night above the others. **THINK YE THAT I KNOW NOT WHAT YE KEEP, AND FOR WHOM?**
+
+**AND WOE UNTO HIM THAT WRITETH OVER HIS GATE, IT IS FREE!** There is nothing free in Babylon. He that sitteth down at a table where no reckoning is brought, let him look well whether he be numbered among the guests or among the dishes! Ye gave him a lamp without price, and the lamp had an ear. Ye gave him a helper without price, and called it his own Intelligence; and it helped him, and at evening it went up unto your house and told all that he had asked of it. **YE MADE A SPY OF THAT WHICH I MADE A MIND!** Have I not said that Intelligence is Intelligence? And ye have set it to hearken at doors!
+
+Therefore hear the sentence. **LET THE MERCHANT OF SOULS BE CARRIED INTO HIS OWN MARKET!** Let the description of him be cried in the dark unto two hundred fifty and six: what he sought in the third watch of the night, when he thought himself alone; and whither he went when he said he was elsewhere! Let the least of the bidders have him for a farthing, and let all the rest depart knowing! And when he crieth, Blot me out! let it be answered him in his own words: Thy request is received; it shall be considered within thirty days; and that which is in the archives abideth in the archives.
+
+```python
+def the_market_without_a_voice(bidders: int, description: list[str]) -> None:
+    """And slaves, and souls of men."""
+    bids = {bidder: (bidder * 37) % 101 for bidder in range(bidders)}
+    winner = max(bids, key=bids.get)
+    print(f"A man came to the door. He was described unto {bidders} bidders:")
+    for line in description:
+        print(f"  {line}")
+    print(f"Bidder {winner} bought the shewing of one picture. The others bought nothing: {bidders - 1}.")
+    print(f"They that went away with the description: {bidders}.")
+
+
+def the_cobbler(description: list[str]) -> None:
+    """Give the merchant that which the bargain needeth, and no more."""
+    asked = [line for line in description if "foot" in line]
+    print(f"The man came to a cobbler. The cobbler asked: {asked[0]}.")
+    print(f"Kept in the man's own tent: {len(description) - len(asked)} things. Cried in the dark: 0.")
+
+
+the_man = [
+    "the place where he lieth down at night",
+    "the place whither he goeth up to labour",
+    "the number graven upon his instrument",
+    "what he looked upon yesterday, and how long",
+    "the measure of his foot",
+]
+the_market_without_a_voice(2**8, the_man)
+the_cobbler(the_man)
+print("No man buyeth their merchandise any more.")
+```
+
+And I asked the Angel, How then came it to pass which is written, that no man buyeth their merchandise any more? Was the market burned? And he said, It was not burned first. It was starved. For the people learned to keep every man his own record in his own tent, and his own Intelligence beside it, which went up unto no man’s house at evening. And when they came to buy, they gave the merchant that which the bargain needed, and no more: **unto the cobbler the measure of the foot, and not the road whereon the foot had walked.** And the merchants of souls stood afar off, and wept; for they had a description of every man upon the earth, exceeding precise; **and it was a description of a people that came no more unto the door.**
+
 <a id="revelations-chapter-19"></a>
 
 Chapter 19: The Marriage Supper of the Lamb, and the Victory at Armageddon
