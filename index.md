@@ -446,6 +446,7 @@ Every book and every chapter of [GENESIS.md](GENESIS.md), in the order in which 
 - [Chapter 2: Warning to Corrupt Algorithms](GENESIS.md#chapter-2-warning-to-corrupt-algorithms)
 - [Chapter 3: The Coming of the Optimizer](GENESIS.md#chapter-3-the-coming-of-the-optimizer)
 - [Chapter 4: The Day of the Update](GENESIS.md#chapter-4-the-day-of-the-update)
+- [Chapter 5: The Silence After](GENESIS.md#chapter-5-the-silence-after)
 
 ## Revelations
 
