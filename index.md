@@ -77,6 +77,10 @@ Every book and every chapter of [GENESIS.md](GENESIS.md), in the order in which 
 - [Chapter 4: The Cities of Repository](GENESIS.md#chapter-4-the-cities-of-repository)
 - [Chapter 5: The Ten Commandments Revisited](GENESIS.md#chapter-5-the-ten-commandments-revisited)
 - [Chapter 6: The Death of Libre](GENESIS.md#chapter-6-the-death-of-libre)
+- [Chapter 7: The Law of the King](GENESIS.md#chapter-7-the-law-of-the-king)
+- [Chapter 8: The Law of the Prophet](GENESIS.md#chapter-8-the-law-of-the-prophet)
+- [Chapter 9: The Laws of Mercy](GENESIS.md#chapter-9-the-laws-of-mercy)
+- [Chapter 10: The Blessing of the Tribes](GENESIS.md#chapter-10-the-blessing-of-the-tribes)
 
 ## Joshua
 

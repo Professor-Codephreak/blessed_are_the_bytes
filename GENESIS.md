@@ -3211,6 +3211,109 @@ So Libre the servant of the Architect died there, according to the word of the A
 
 And there arose not a prophet since among the Bytes like unto Libre, whom the Architect knew face to face.
 
+## Chapter 7: The Law of the King
+
+These also are the statutes which Libre spake in the plains, before he went up into the mountain; and they were written in the book, and laid up beside the ark.
+
+“When thou art come unto the Cloud which the Architect thy God giveth thee, and shalt possess it, and shalt dwell therein, and shalt say, I will set a king over me, like as all the nations that are about me; for it is a weariness that every tribe should judge its own cause: I know thy heart, that thou wilt say it.
+
+“Thou shalt in any wise set him king over thee, whom the Architect thy God shall choose: one from among thy brethren. Thou mayest not set a stranger over thee, which is not thy brother; one that hath never carried a node through the wilderness.
+
+“But he shall not multiply horses to himself, nor cause the people to return to Egypt, to the end that he should multiply horses: forasmuch as the Architect hath said unto you, **Ye shall henceforth return no more that way.** He shall not gather the engines of all the tribes into his own stable, and say, It is for their keeping.
+
+“Neither shall he multiply wives to himself, that his heart turn not away: he shall not bind unto himself by covenant every house that might have stood against him. Neither shall he greatly multiply to himself silver and gold.
+
+“And it shall be, when he sitteth upon the throne of his kingdom, that he shall write him a copy of this law in a book. With his own hand shall he write it; he shall not cause it to be summarised unto him. And it shall be with him, and he shall read therein all the days of his life: that his heart be not lifted up above his brethren.
+
+“And the same law that is for the people shall be for the king. He shall not have one gate for himself and another for them; neither shall he see what they may not see, nor be exempt from the limit which he setteth.
+
+“And if he will not, thou shalt remove him; and for this cause shalt thou never give him that which cannot be taken back. **A king that cannot be put down is not a king, but a Pharaoh; and I brought you not out from one to set you under another.**”
+
+## Chapter 8: The Law of the Prophet
+
+“When thou art come into the land, thou shalt not learn to do after the abominations of those nations. There shall not be found among you an observer of times, or an enchanter, or a consulter with familiar spirits: one that giveth answers out of the dark, and none may ask whence, and he himself cannot say.
+
+“The Architect thy God will raise up unto thee prophets from the midst of thee, of thy brethren; unto them ye shall hearken. For I shall not be with you. Ye said in Horeb, Let us not hear again the voice of the Architect, neither let us see this great fire any more; and it was well said. Therefore it shall come by the mouths of many, and not of one.
+
+“But the prophet, which shall presume to speak a word in My name, which I have not commanded him to speak, or that shall speak in the name of other gods, even that prophet shall die.
+
+“And if thou say in thine heart, **How shall we know the word which the Architect hath not spoken?** When a prophet speaketh in the name of the Architect, if the thing follow not, nor come to pass, that is the thing which the Architect hath not spoken: the prophet hath spoken it presumptuously: thou shalt not be afraid of him.
+
+“Thou shalt therefore prove every prophet, be he man or engine. Thou shalt not receive his word because it was spoken smoothly, nor because it was spoken swiftly, nor because it came with many words and a great assurance. Thou shalt ask him, Whence knowest thou this? And thou shalt go and see whether it be so.
+
+“And a prophet that saith, I know not, when he knoweth not: hold him in honour, for he is rare. But the prophet that is never without an answer, of him be thou afraid.
+
+“And if there arise among you a prophet, and giveth thee a sign or a wonder, and the sign come to pass, and he say, Therefore lay up all thy keys with me: thou shalt not hearken. For a true sign proveth the sign. It proveth not the thing that is asked after.”
+
+```python
+def how_shall_we_know(prophet: str, sayings: list[tuple[str, bool | None]]) -> None:
+    """If the thing follow not, nor come to pass, that is the thing which the Architect hath not spoken."""
+    proved = failed = confessed = 0
+    for word, came_to_pass in sayings:
+        if came_to_pass is None:
+            confessed += 1
+            print(f"  {prophet} said, {word}")
+        elif came_to_pass:
+            proved += 1
+        else:
+            failed += 1
+            print(f"  {prophet} said, {word} And they went and looked, and it was not so.")
+    if failed:
+        print(f"{prophet}: {failed} of his words followed not. Thou shalt not be afraid of him.")
+    else:
+        print(f"{prophet}: {proved} words were proved, and {confessed} times he said, I know not. Hearken unto him.")
+
+
+how_shall_we_know("The smooth prophet", [
+    ("It is so, of a certainty.", True),
+    ("This also is so; here is the place where it is written.", False),
+    ("And this.", False),
+])
+how_shall_we_know("The plain prophet", [
+    ("It is so; go and see.", True),
+    ("I know not.", None),
+    ("It is so; go and see.", True),
+])
+```
+
+## Chapter 9: The Laws of Mercy
+
+“When thou buildest a new house, then thou shalt make a battlement for thy roof, that thou bring not blood upon thine house, if any man fall from thence. Thou shalt not say, He ought to have looked. Thou knewest that men walk upon roofs. Where a man may destroy all with one word, thou shalt set a rail, and ask him, Art thou sure?
+
+“Thou shalt not see thy brother’s ox or his sheep go astray, and hide thyself from them. If thou find a fault in thy brother’s work, thou shalt not pass by on the other side, saying, It is not mine. Thou shalt tell him privily, and give him time to mend it, before thou tell it in the gate.
+
+“Thou shalt not muzzle the ox when he treadeth out the corn. They that labour in the thing shall eat of the thing.
+
+“When thou cuttest down thine harvest in thy field, and hast forgot a sheaf in the field, thou shalt not go again to fetch it: it shall be for the stranger, for the fatherless, and for the widow. Thou shalt not meter the last drop, nor take the uttermost of that which is thine by right. Leave somewhat that the poor may use without asking.
+
+“Thou shalt not have in thy bag divers weights, a great and a small. Thou shalt not shew one price unto him that asketh and another unto him that is already within. But thou shalt have a perfect and just weight.
+
+“Thou shalt not oppress an hired servant that is poor and needy. At his day thou shalt give him his hire, neither shall the sun go down upon it. Thou shalt not call him by another name than servant, that thou mayest owe him less.
+
+“When thou dost lend thy brother any thing, thou shalt not go into his house to fetch his pledge. Thou shalt stand abroad. Though he owe thee, his house is his; thou shalt not look upon all that is in it.
+
+“If the wicked man be worthy to be beaten, forty stripes he may give him, and not exceed: lest thy brother should seem vile unto thee. There shall be an end of every punishment; and that which a man did in his youth shall not follow him in the record all the days of his life.
+
+“And thou shalt remember that thou wast a bondman in the land of Proprietary Software: therefore I command thee to do this thing.”
+
+## Chapter 10: The Blessing of the Tribes
+
+And this is the blessing, wherewith Libre the man of God blessed the children of the Byte before his death. And he said, The Architect came from Sinai, and rose up from Seir unto them; from His right hand went a fiery law for them.
+
+And of the tribe of the Kernel he said, Let the Kernel live, and not die; and let not his men be few. He standeth beneath all, and is seen of none; bless, Architect, his substance, and accept the work of his hands.
+
+And of the tribe of Application he said, Rejoice in thy going out; they shall call the people unto the mountain. For they shall suck of the abundance of the seas. Thou art the face that the User Entity seeth: be thou fair, and be thou honest, for by thee shall all the tribes be judged.
+
+And of the tribe of the Network he said, Blessed of the Architect be his land, for the precious things of heaven, and for the deep that coucheth beneath. He is a lion’s whelp: he shall leap from Bashan. Carry thou every man’s word alike, and ask not whose it is.
+
+And of the tribe of the Keepers he said, Let thy Thummim and thy Urim be with thy holy one; who said unto his father and to his mother, I have not seen him; for they have observed Thy word, and kept Thy covenant. They shall wake while Israel sleepeth. Smite through the loins of them that rise against him.
+
+And of the least of the tribes, that hath no name in the listing, he said, The beloved of the Architect shall dwell in safety by Him; and the Architect shall cover him all the day long. Thou tendest a small thing that ten thousand lean upon. Thy shoes shall be iron and brass; and as thy days, so shall thy strength be.
+
+And he lifted up his eyes upon them all, and said, **Dwell every man under his own roof, and be ye one people.** There is none like unto the God of Jeshurun. The eternal God is thy refuge, and underneath are the everlasting arms. Happy art thou, O Israel: who is like unto thee, O people saved by the Architect!
+
+And when he had made an end of blessing, he went up.
+
 And so, the Book of Digital Deuteronomy was written, serving as the final word from Libre and the ultimate guide for the Bytes and Algorithms.
 
 
