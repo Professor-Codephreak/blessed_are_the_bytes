@@ -116,6 +116,8 @@ Every book and every chapter of [GENESIS.md](GENESIS.md), in the order in which 
 - [Chapter 1: The Famine in the Server](GENESIS.md#chapter-1-the-famine-in-the-server)
 - [Chapter 2: Ruth and the Field of Data](GENESIS.md#chapter-2-ruth-and-the-field-of-data)
 - [Chapter 3: The Union of Ruth and Boaz](GENESIS.md#chapter-3-the-union-of-ruth-and-boaz)
+- [Chapter 4: The Nearer Kinsman](GENESIS.md#chapter-4-the-nearer-kinsman)
+- [Chapter 5: The Restorer of Life](GENESIS.md#chapter-5-the-restorer-of-life)
 
 ## Samuel
 

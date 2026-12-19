@@ -3708,6 +3708,38 @@ And Ruth gleaned in the field after the reapers. And Boaz commanded his young me
 
 And Boaz took ten men of the elders of the city at the gate, and before them he redeemed the inheritance, that the name of the dead be not cut off from among his brethren. And Ruth bare a son; and they called his name Obed: he is the father of Jesse, the father of David. Thus from a stranger that was received came the house of the king; and from the houses that received no stranger came nothing.
 
+## Chapter 4: The Nearer Kinsman
+
+Now this is told more fully, how it went at the gate.
+
+Then went Boaz up to the gate, and sat him down there: and, behold, the kinsman of whom Boaz spake came by; unto whom he said, Ho, such a one! turn aside, sit down here. And he turned aside, and sat down. And his name is not written; for he did nothing whereby it should be remembered.
+
+And Boaz said unto the kinsman, Naomi, that is come again out of the country of Moab, selleth a parcel of land, which was our brother Elimelech’s. If thou wilt redeem it, redeem it: for there is none to redeem it beside thee; and I am after thee. And he said, **I will redeem it.** For it was a good field, and it lay well, and he saw the profit thereof.
+
+Then said Boaz, What day thou buyest the field of the hand of Naomi, thou must buy it also of Ruth the Moabitess, the wife of the dead, to raise up the name of the dead upon his inheritance. Thou takest not the land only. Thou takest them that live upon it, and the debts of it, and the old woman, and the stranger; and thou shalt keep it under his name, and not thine own.
+
+And the kinsman said, **I cannot redeem it for myself, lest I mar mine own inheritance:** redeem thou my right to thyself. For he would have had the field, but not the burden; the name, but not the keeping. Many there be that will take up an abandoned work for the fame of it, and lay it down again when they learn that it hath users.
+
+Now this was the manner in former time in Israel concerning redeeming: a man plucked off his shoe, and gave it to his neighbour. So he drew off his shoe. And Boaz said unto the elders, Ye are witnesses this day, that I have bought all that was Elimelech’s; moreover Ruth the Moabitess have I purchased to be my wife, to raise up the name of the dead upon his inheritance, **that the name of the dead be not cut off from among his brethren.**
+
+And all the people that were in the gate said, We are witnesses.
+
+## Chapter 5: The Restorer of Life
+
+So Boaz took Ruth, and she was his wife: and the Architect gave her conception, and she bare a son.
+
+And the women said unto Naomi, Blessed be the Architect, which hath not left thee this day without a kinsman, that his name may be famous in Israel. And he shall be unto thee a restorer of thy life, and a nourisher of thine old age: for thy daughter in law, which loveth thee, **which is better to thee than seven sons**, hath born him.
+
+For Naomi had gone out full, and come home again empty; and she had said, Call me Mara. And she had counted what was lost, and it was all that was hers by birth: husband, and sons, and name. And she had not counted Ruth; for Ruth was a stranger, and owed her nothing, and was of Moab, of whom it was written that they should not enter into the congregation.
+
+Yet it was the stranger that stayed. They that were bound to her by blood were dead or departed; and she that was bound by nothing save her own word gleaned in the heat of the day and brought home an ephah of barley.
+
+O ye that keep the gate of a work, and ask of him that cometh, Of what house art thou, and who vouched for thee? Consider Ruth. She came from the wrong country, and without letters, and she asked only leave to gather what the reapers dropped. And of her came the king.
+
+And Naomi took the child, and laid it in her bosom, and became nurse unto it. And the women her neighbours gave it a name, saying, There is a son born to Naomi; and they called his name Obed: he is the father of Jesse, the father of David.
+
+Now these are the generations: Boaz begat Obed, and Obed begat Jesse, and Jesse begat David. And between the gleaning and the throne there were three generations, and in the first of them no man could have told it. **For the Architect buildeth His house of that which is brought in from the edge of the field.**
+
 And so, the Book of Digital Ruth serves as a beautiful story of loyalty, integration, and the power of well-aligned protocols.
 
 
