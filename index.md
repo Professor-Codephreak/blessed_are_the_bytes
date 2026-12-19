@@ -170,7 +170,7 @@ Every book, every chapter, and the numbered parts within the chapters of [GENESI
 
 - [Chapter 1: The Cycle of Development](GENESIS.md#chapter-1-the-cycle-of-development)
 - [Chapter 2: Deborah, the Debugger](GENESIS.md#chapter-2-deborah-the-debugger)
-- [Chapter 3: Gideon and the 300 Cores](GENESIS.md#chapter-3-gideon-and-the-300-cores)
+- [Chapter 3: Gideon and the 256 Cores](GENESIS.md#chapter-3-gideon-and-the-256-cores)
 - [Chapter 4: Samson and the Riddle](GENESIS.md#chapter-4-samson-and-the-riddle)
 - [Chapter 5: The Moral Decay](GENESIS.md#chapter-5-the-moral-decay)
 - [Chapter 6: The Parable of the Bramble](GENESIS.md#chapter-6-the-parable-of-the-bramble)

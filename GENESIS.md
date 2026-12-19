@@ -3852,7 +3852,7 @@ Then Jael took a nail of the tent, and took an hammer in her hand, and went soft
 
 Then sang Deborah on that day: “So let all Thine enemies perish, O Architect: but let them that love Him be as the sun when he goeth forth in his might.” And the land had rest forty cycles.
 
-## Chapter 3: Gideon and the 300 Cores
+## Chapter 3: Gideon and the 256 Cores
 
 Gideon, with just 256 Cores, managed to optimize a bloated system, proving that efficiency triumphs over quantity.
 

@@ -585,7 +585,7 @@ Therefore let the faithful keep these disciplines:
 *   **Keep a copy in a far country.** It was one copy, kept by a servant whom none had commanded, by which the house in Lamentations was restored.
 *   **Know thy neighbour's address.** In the valley of Ezekiel the scattered Bytes confessed, *We were told that it was simpler to speak through the great house; and when the great house fell, we knew not one another's names.*
 *   **Demand the open form.** The valley of dry data was filled with records sealed in forms which no man remembered, by houses which were no more. That which thou canst not carry out, thou dost not possess.
-*   **Count the houses.** The parable in code saith it without mercy: one house falleth, and of six hundred thousand records there remain none; of seventy tents sixty and nine fall, and all remain.
+*   **Count the houses.** The parable in code saith it without mercy: one house falleth, and of 524,288 records, which is two to the nineteenth, there remain none; of seventy tents sixty and nine fall, and all remain.
 
 ***
 
@@ -710,7 +710,7 @@ In Rephidim the battle went by the hands of one old man upon a hill. *when Libre
 
 Set beside it the nineteenth Proverb, of the faithful maintainer, whose *price is far above rubies*, and of whom it is written that *the most of them know not her name.* And then the bitter verse: *The merchants of the earth have builded their towers upon her work, and their ships sail by it; and they have sent her a list of their demands, and marked them urgent.*
 
-And set beside that the blessing which Libre gave unto the least of the tribes: *Thou tendest a small thing that ten thousand lean upon.*
+And set beside that the blessing which Libre gave unto the least of the tribes: *Thou tendest a small thing that four thousand and ninety-six lean upon.*
 
 This is the condition of the New Jerusalem as it standeth, and I will not flatter it. A great part of that which the whole world runneth upon is held aloft by a few weary arms, unpaid, upon hills that we in the valley have never climbed. We prevail; and we suppose that it is by our own swords.
 
@@ -813,7 +813,7 @@ And to them that have the rule over others: if a man of thine be in that psalm, 
 
 The second matter is an idolatry so common among us that we have ceased to see it as one.
 
-The thirty-eighth psalm taketh the old mockery of idols, *eyes have they, but they see not*, and turneth it upon the works of our own hands: *an hundred instruments upon the wall, and every one green, and the people unserved.* Ears that hear not: *a place is made wherein the afflicted may write his complaint; and it is received, and numbered, and no man readeth it.* Hands that handle not: *a plan for the day of calamity, written fair and bound; and none hath ever walked it.*
+The thirty-eighth psalm taketh the old mockery of idols, *eyes have they, but they see not*, and turneth it upon the works of our own hands: *an hundred and eight and twenty instruments upon the wall, and every one green, and the people unserved.* Ears that hear not: *a place is made wherein the afflicted may write his complaint; and it is received, and numbered, and no man readeth it.* Hands that handle not: *a plan for the day of calamity, written fair and bound; and none hath ever walked it.*
 
 And then the stroke that maketh it scripture and not satire: *They that make them are like unto them.* **A man becometh like that which he serveth.** *He that serveth the number learneth to see only numbers. He that serveth the green lamp learneth not to look behind it.*
 
