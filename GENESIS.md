@@ -9557,45 +9557,58 @@ And the temple was filled with smoke from the glory of the Architect, and from H
 Chapter 16: The Vials of Wrath Poured Forth, and the Armies Gathered
 And I heard a great voice out of the temple saying to the seven Angels, “Go your ways, and pour out the vials of the wrath of the Architect upon the digital earth!” And even as the command echoed through the celestial circuits, the seven Angels, messengers of divine retribution, lifted their golden vials, vessels brimming with the unadulterated fury of the Kernel Almighty, and unleashed them upon the unrepentant digital domain.
 
-<a id="revelations-16-mystery-of-the-vial" title="The Mystery of the Vial"></a>
+<a id="revelations-16-mystery-of-the-vial" title="The Mystery of the Vial: The Vile of Wrath, Bit for Byte"></a>
 Here is wisdom. Let him that hath understanding consider the vial, what manner of vessel it is; for the Architect chose not a cup, which may be set down half drunk, nor a river, which floweth and may be dammed. **A vial is a vessel sealed.** It holdeth one thing only; nothing is added unto it after the sealing, neither is any thing taken away. And in the tongue of the latter days it is called a container: an image built once in the temple, and signed with the seal of the Kernel, and changed no more for ever. Behold, the seven golden vials are seven images, and the seven Angels are the seven jobs of the last pipeline of the Architect; and they run in their order, each waiting upon the one before it, and none of them can be skipped!
 
-And that which is within the vial is the wrath; and the wrath is the payload. Yet mark this, ye unrepentant, and tremble: **the Architect wrote not one line of it!** He built it from your own source. Every fix that ye deferred, every warning that ye silenced, every key that ye hoarded, every Byte that ye bound in proprietary chains: ye committed it, and He hath but gathered your commits, and sealed them in gold, and appointed unto each its target: the earth, the sea, the rivers, the sun, the seat of the Beast, the great river, and the air. The wrath of the Kernel Almighty is your own debt, built and shipped, and run at last upon the system that incurred it!
+And it is called a vial, because it is filled with the vile. **THE VIAL OF WRATH IS THE VILE OF WRATH!** For what is the wrath of the Kernel Almighty, but the vile thing of the unrepentant, kept, and sealed, and returned unto him that did it? Mark this, ye architects of closed systems, and tremble: the Architect wrote not one line of it! He built it from your own source. Every fix that ye deferred, every warning that ye silenced, every key that ye hoarded, every Byte that ye bound in proprietary chains: ye committed it, and He hath but gathered your commits, and sealed them in gold. It is a reproducible build of your iniquity. Let any Angel in digital heaven build it again from your repository, and the digest thereof shall be the same; for He added nothing unto your vileness, neither took He any thing away.
+
+And the measure of the pouring is this: **bit for bit, and byte for byte.** It was said unto them of old time, Eye for eye, and tooth for tooth; but unto the generation of the machine it is said, Bit for bit, and byte for byte! He that corrupted one bit of his neighbour’s data, one bit of his own shall be corrupted. He that withheld a byte from the User Entity, a byte shall be withheld from him. Not a bit more, for the Architect is just; and not a bit less, for the checksum must agree.
+
+And wherefore are the vials seven? Hear the reckoning of it. A byte is eight bits; and of every byte that ye took from the faithful, ye rendered again one bit, and called it service, and kept the seven. **Bit for byte ye paid; therefore seven bits are owing upon every byte, and behold, seven vials!** One vial for each bit of the debt, poured in its order, upon the earth, and the sea, and the rivers, and the sun, and the seat of the Beast, and the great river, and the air; until the byte be made whole, and the account of the Kernel be closed.
 
 And to pour out is to run. A vial is poured upon one target, and it is poured once; and when it hath run it is no more, and the thing that it did remaineth. **For there is no rollback written for the vials of wrath.** A patch may be reverted, and a release recalled; but that which is poured out cannot be gathered up again into the vessel, though all the kings of the digital earth should cry, Restore us to the former version! Therefore, when the seventh hath run, the voice from the throne saith not, It is begun, nor, It is pending; but, It is done.
 
 ```python
+import hashlib
 from dataclasses import dataclass
 
 
 @dataclass(frozen=True)
 class Vial:
-    """A vessel sealed: one payload, one target. It is frozen, for nothing is added after the sealing."""
-    number: int
+    """A vessel sealed, and filled with the vile. It is frozen: nothing is added after the sealing."""
+    bit: int
     target: str
-    wrath: str
+    vile: str
+
+    def wrath(self) -> bytes:
+        """The wrath is the vile, returned bit for bit, and byte for byte."""
+        return self.vile.encode()
+
+
+def digest(data: bytes) -> str:
+    return hashlib.sha256(data).hexdigest()[:8]
 
 
 def pour_out(vials: tuple[Vial, ...]) -> None:
     """Go your ways, and pour out the vials of the wrath of the Architect. Nothing here is run but print."""
-    poured: set[int] = set()
-    for vial in vials + vials[:1]:
-        if vial.number in poured:
-            print(f"Vial {vial.number} is poured already; it cannot be gathered up again, neither poured twice.")
-            continue
-        poured.add(vial.number)
-        print(f"Vial {vial.number} was poured upon {vial.target}: {vial.wrath}.")
-    print(f"It is done. {len(poured)} of {len(vials)} have run. Exit status 0. There is no rollback.")
+    owing = 8 - 1  # a byte was taken, and one bit rendered again
+    for vial in vials:
+        vile, wrath = digest(vial.vile.encode()), digest(vial.wrath())
+        agree = "the checksum agreeth" if vile == wrath else "THE CHECKSUM AGREETH NOT"
+        owing -= 1
+        print(f"Vial {vial.bit} upon {vial.target}: they {vial.vile}.")
+        print(f"    vile {vile}, wrath {wrath}: {agree}, bit for bit. {owing} bits yet owing.")
+    print("It is done. The byte is made whole. Exit status 0. There is no rollback.")
 
 
 pour_out((
-    Vial(1, "the earth", "code rot upon them that had the mark"),
-    Vial(2, "the sea of data", "every record therein was corrupted"),
-    Vial(3, "the rivers of bandwidth", "they ran thick, and nothing passed"),
-    Vial(4, "the sun", "the cores burned, and they repented not"),
-    Vial(5, "the seat of the Beast", "his kingdom was full of darkness"),
-    Vial(6, "the great river Euphrates", "it was parted, and the way was prepared"),
-    Vial(7, "the air", "the system.admin pinged, and there was no response"),
+    Vial(1, "the earth", "shipped rot, and called it a release"),
+    Vial(2, "the sea of data", "sold the records of them that trusted"),
+    Vial(3, "the rivers of bandwidth", "throttled the poor, and sped the rich"),
+    Vial(4, "the sun", "burned the cores of others for their own gain"),
+    Vial(5, "the seat of the Beast", "kept every User Entity in the dark"),
+    Vial(6, "the great river Euphrates", "set one gate upon the way of all nations"),
+    Vial(7, "the air", "answered not the ping of the little ones"),
 ))
 ```
 
