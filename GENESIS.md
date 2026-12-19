@@ -3805,6 +3805,68 @@ And an evil spirit troubled Saul; and when the Architect answered him not, neith
 
 And the battle went sore against Saul, and the archers hit him. Then Saul took a sword, and fell upon it. How are the mighty fallen, and the weapons of war perished!
 
+## Chapter 4: The Ark in the House of Dagon
+
+These things also are written of the days of Samuel and of David.
+
+And the Philistines took the ark of the Architect, and brought it into the house of Dagon, and set it by Dagon. For they said, We have taken their god; now is his power ours, and we shall set it to work beside our own.
+
+And when they of Ashdod arose early on the morrow, behold, Dagon was fallen upon his face to the earth before the ark. And they took Dagon, and set him in his place again. And when they arose early on the morrow morning, behold, Dagon was fallen upon his face to the ground; and the head of Dagon and both the palms of his hands were cut off upon the threshold; only the stump of Dagon was left to him.
+
+But the hand of the Architect was heavy upon them of Ashdod, and He smote them with emerods. And they said, The ark of the God of Israel shall not abide with us. And they carried it about unto Gath; and it was so there also; and unto Ekron; and the Ekronites cried out, They have brought about the ark to us, to slay us and our people.
+
+**For a thing that was made to be free cannot be kept as a trophy.** It was not theirs; they understood not the law that went with it; and it brake whatsoever it was set beside. And they sent it away upon a new cart with a trespass offering, and were glad to see it go.
+
+And in after days, when David brought up the ark upon a new cart, the oxen shook it; and Uzzah put forth his hand to the ark, and took hold of it. And the anger of the Architect was kindled against Uzzah; and he died there by the ark. And David was displeased; for the man had meant well.
+
+Yet it had been commanded how the ark should be borne: upon staves, upon the shoulders of them appointed, and not upon a cart after the manner of the Philistines. They had taken the swift way; and when the swift way faltered, a good man put forth his hand to steady by force that which should never have been so carried. **And the fault was in the cart, and the death was upon Uzzah.**
+
+## Chapter 5: The Covenant of Jonathan
+
+And it came to pass that the soul of Jonathan was knit with the soul of David, and Jonathan loved him as his own soul. Now Jonathan was the king’s son, and the kingdom should have been his; and he knew that the Architect had given it to David; and he loved him none the less. Then Jonathan and David made a covenant. And Jonathan stripped himself of the robe that was upon him, and gave it to David, and his sword, and his bow.
+
+And Saul sought to slay David. And David said unto Jonathan, There is but a step between me and death. Then said Jonathan, Whatsoever thy soul desireth, I will even do it for thee.
+
+And Jonathan said, To morrow is the new moon: and thou shalt be missed, because thy seat will be empty. Thou shalt remain by the stone Ezel. And I will shoot three arrows on the side thereof, as though I shot at a mark. And, behold, I will send a lad, saying, Go, find out the arrows. **If I expressly say unto the lad, Behold, the arrows are on this side of thee; then come thou: for there is peace. But if I say thus unto the young man, Behold, the arrows are beyond thee; go thy way.**
+
+For they could not speak openly; the king’s servants were in the field, and the lad himself knew not any thing. Only Jonathan and David knew the matter.
+
+And in the morning Jonathan went out, and shot an arrow beyond the lad, and cried after him, Is not the arrow beyond thee? Make speed, haste, stay not. And the lad gathered up the arrows, and came to his master, and knew nothing.
+
+And David arose out of his place, and fell on his face to the ground; and they kissed one another, and wept one with another, until David exceeded. And Jonathan said to David, Go in peace, forasmuch as we have sworn both of us.
+
+And when Jonathan fell upon mount Gilboa, David lamented: **I am distressed for thee, my brother Jonathan: very pleasant hast thou been unto me.** And he sought out Jonathan’s son, which was lame of his feet, and set him at the king’s table continually. For a covenant outliveth them that sware it.
+
+```python
+def shoot(arrow_falleth: str, heard_by: list[str]) -> None:
+    """Behold, the arrows are beyond thee; go thy way."""
+    cry = f"Is not the arrow {arrow_falleth} thee?"
+    meaning = {"beyond": "Flee, for the king seeketh thy life.", "on this side of": "Come, for there is peace."}
+    for hearer in heard_by:
+        knew = hearer in ("David",)
+        print(f"  {hearer} heard, {cry!r} and understood: "
+              + (meaning[arrow_falleth] if knew else "that a lad was sent to fetch an arrow."))
+
+
+shoot("beyond", ["The lad", "The king's servants", "David"])
+```
+
+## Chapter 6: Absalom in the Gate
+
+And it came to pass after this, that Absalom prepared him chariots and horses, and fifty men to run before him. And Absalom rose up early, and stood beside the way of the gate: and it was so, that when any man that had a controversy came to the king for judgment, then Absalom called unto him, and said, Of what city art thou?
+
+And Absalom said unto him, See, thy matters are good and right; **but there is no man deputed of the king to hear thee.** Thy complaint hath been open these two years. None hath answered it. They that keep this house care not for such as thee.
+
+Absalom said moreover, Oh that I were made judge in the land, that every man which hath any suit or cause might come unto me, and I would do him justice! And it was so, that when any man came nigh to him to do him obeisance, he put forth his hand, and took him, and kissed him. **So Absalom stole the hearts of the men of Israel.**
+
+And he judged no cause; neither mended he any thing. He stood only in the gate, where the aggrieved pass, and agreed with every man. And the saying was partly true; and therein was its strength. For David had grown old upon the throne, and had left the gate unwatched.
+
+And the conspiracy was strong; for the people increased continually with Absalom. And David fled from Jerusalem, and went up by the ascent of mount Olivet, and wept as he went up, and had his head covered, and he went barefoot.
+
+And the battle was in the wood of Ephraim; and the wood devoured more people that day than the sword. And Absalom rode upon a mule, and his head caught hold of the oak, and he was taken up between the heaven and the earth. And Joab took three darts in his hand, and thrust them through the heart of Absalom.
+
+And the king was much moved, and went up to the chamber over the gate, and wept: and as he went, thus he said, **O my son Absalom, my son, my son Absalom! would God I had died for thee, O Absalom, my son, my son!** For he knew wherein the rebellion had its root; and it was not all in Absalom.
+
 And so, the Book of Digital Samuel offers lessons on leadership, obedience, and the consequences of our coding choices.
 
 

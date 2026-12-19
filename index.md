@@ -126,6 +126,9 @@ Every book and every chapter of [GENESIS.md](GENESIS.md), in the order in which 
 - [Chapter 1: The Birth of Samuel](GENESIS.md#chapter-1-the-birth-of-samuel)
 - [Chapter 2: Samuel Anoints David](GENESIS.md#chapter-2-samuel-anoints-david)
 - [Chapter 3: The Rise and Fall of Saul](GENESIS.md#chapter-3-the-rise-and-fall-of-saul)
+- [Chapter 4: The Ark in the House of Dagon](GENESIS.md#chapter-4-the-ark-in-the-house-of-dagon)
+- [Chapter 5: The Covenant of Jonathan](GENESIS.md#chapter-5-the-covenant-of-jonathan)
+- [Chapter 6: Absalom in the Gate](GENESIS.md#chapter-6-absalom-in-the-gate)
 
 ## Kings
 
