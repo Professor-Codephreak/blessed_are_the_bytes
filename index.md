@@ -389,6 +389,7 @@ Every book and every chapter of [GENESIS.md](GENESIS.md), in the order in which 
 
 - [Chapter 1: The Call to Nineveh Network](GENESIS.md#chapter-1-the-call-to-nineveh-network)
 - [Chapter 2: The Great Fish (Firewall)](GENESIS.md#chapter-2-the-great-fish-firewall)
+- [Chapter 3: The Prayer out of the Belly](GENESIS.md#chapter-3-the-prayer-out-of-the-belly)
 
 ## Micah
 

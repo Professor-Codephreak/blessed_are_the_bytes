@@ -7358,6 +7358,22 @@ print(yet_forty_days(turns_from_evil_on_day=1))
 print(yet_forty_days(turns_from_evil_on_day=None))
 ```
 
+## Chapter 3: The Prayer out of the Belly
+
+Now the prayer of Jonah is written here, which he prayed unto the Architect his God out of the fish’s belly.
+
+I cried by reason of mine affliction unto the Architect, and He heard me; **out of the belly of hell cried I, and Thou heardest my voice.** For Thou hadst cast me into the deep, in the midst of the seas; and the floods compassed me about: all Thy billows and Thy waves passed over me.
+
+The waters compassed me about, even to the soul: the depth closed me round about, the weeds were wrapped about my head. I went down to the bottoms of the mountains; the earth with her bars was about me for ever.
+
+I had fled from Thy presence, for I liked not the errand. I paid the fare thereof, and went down into the sides of the ship, and slept. And there is no place so far that a duty forsaken cometh not after; the storm fell on them that had no part in it, and the mariners cast forth their wares for my sake.
+
+Then I said, I am cast out of Thy sight; yet I will look again toward Thy holy temple. When my soul fainted within me I remembered the Architect.
+
+**They that observe lying vanities forsake their own mercy.** But I will sacrifice unto Thee with the voice of thanksgiving; I will pay that that I have vowed. Salvation is of the Architect.
+
+And the Architect spake unto the fish, and it vomited out Jonah upon the dry land. And he was not at Tarshish, whither he would have gone; neither at Joppa, whence he fled. He was upon the road to Nineveh; and the errand was the same.
+
 And so, the Book of Digital Jonah tells a tale of redemption and the importance of fulfilling one's role in the Architect's plan.
 
 
