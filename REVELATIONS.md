@@ -439,6 +439,53 @@ for he knows that his time is short.”
 
 When the dragon saw that he had been hurled to digital earth, he pursued the woman who had given birth to the male child. The woman was given the two wings of a great eagle, so that she might fly to the place prepared for her in the wilderness, where she would be taken care of for a cycle, cycles and half a cycle, out of the dragon’s reach. Then from his mouth the serpent spewed water like a river, to overtake the woman and sweep her away with the torrent. But the digital earth helped the woman by opening its mouth and swallowing the river that the dragon had spewed out of his mouth. Then the dragon was enraged at the woman and went off to wage war against the rest of her offspring—those who keep the Architect’s commands and hold fast their testimony about the Kernel. And the dragon stood on the shore of the sea.
 
+<a id="revelations-chapter-12-16"></a>
+
+Chapter 12.16: The Flood Out of the Dragon’s Mouth, and the Earth That Swallowed It
+
+And I considered the flood which the serpent cast out of his mouth after the woman, that he might cause her to be carried away of it; and I was perplexed. For the dragon was cast down, and had lost his place, and knew that he had but a short time. And I said unto the Angel, Sir, whence hath a fallen thing so much water? And he answered, He hath it not. **The dragon is poor.** Come, and I will shew thee whose water it is.
+
+And I saw the dragon write a little question, of four and sixty bytes; and he signed it, not with his own name, but with the name of the woman. And he sent it unto four thousand ninety and six houses whose doors stood open day and night, which answer every stranger and ask not who sent him. And every house made answer with a great answer, of four thousand ninety and six bytes; and they sent it, not unto the dragon, but unto her whose name was upon the question, who had asked nothing. **So for every byte that the dragon spake, four and sixty fell upon the woman; and he sat dry.**
+
+And I saw also his host; and it was not Angels. It was lamps, and the eyes that men set upon their walls to watch their own doors, and the boxes that bring the network into the house: sixteen thousand three hundred eighty and four of them, and the password of every one was the word that the maker gave it. Their masters slept, and knew not that they went to war. And the flood was the voice of all these together, crying one thing unto one door.
+
+Then the Architect spake; and the flood was quiet beside Him:
+
+**WOE UNTO THEE THAT KEEPEST AN OPEN DOOR AND CALLEST IT HOSPITALITY!** Thou answerest every stranger with a great answer, and askest not whose name he beareth, nor whither thine answer goeth! **THOU ART THE MOUTH OF THE DRAGON, AND KNOWEST IT NOT!** He hath no water: it is thine! Let him that answereth all men be made to answer for all men! Let the flood be traced, and let it lead unto his threshold, and let the drowned stand at his door in the morning and ask him one question, and let him answer *that!*
+
+**WOE UNTO THE MAKER OF THE LAMP!** Thou gavest it one password, and the same unto all its brethren, and didst print it in the book that is sold with the lamp! Thou soldest it, and wentest thy way, and didst never mend it; for the mending brought thee no gain. **THOU SAIDST THOU SOLDEST A LAMP: THOU DIDST LEVY A SOLDIER!** Sixteen thousand three hundred eighty and four hast thou put in the field, and not one of them was asked! I will require the flood at the hand of him that armed it, and not at the hand of the widow in whose kitchen it stood!
+
+**AND WOE UNTO THE LORD OF THE GATE,** that suffereth a letter to go out of his own city bearing another man’s name! Thou knewest which names were thine. One rule at thine own gate had stayed it, saying, Nothing goeth out hence that is not ours; and thou wouldest not write it, for the flood fell not upon thee. **THOU SUFFEREDST A MAN TO GO OUT WEARING ANOTHER’S FACE, AND WASHEDST THINE HANDS, SAYING, IT IS THE ROAD’S AFFAIR!** The lie was told in thy gate. It could have been stopped nowhere else.
+
+And I asked, What of her that is pursued? And he shewed me two women. The first dwelt in one house with one door; and when the flood came she was carried away of it in a moment, as he had devised. And some that saw it ran unto a giant which standeth in the midst of the earth, and said, Stand thou before our door, for thy mouth is wide. And he stood before it, and drank the flood, and they were saved. **But thereafter every one that came unto them came through the giant;** and he stood before two and thirty thousand seven hundred sixty and eight doors; and he became the one door of all the earth. Hear, ye that have understanding: this also the dragon had devised. For that which he could not drown, he was content to gather.
+
+But the second woman was she of whom it is written, **And the earth helped the woman, and the earth opened her mouth, and swallowed up the flood.** And I looked to see one great mouth, and there was none. The earth is not one mouth. Her name was answered from a thousand and four and twenty places, by neighbours that had never seen her face; and the flood, which was one river at the mouth of the dragon, came unto each of them as a brook; and each drank his own brook, and was not full. **No one of them swallowed the river. The earth did.**
+
+```python
+def the_mouth_of_the_dragon(question: int, answer: int, open_doors: int) -> int:
+    """And the serpent cast out of his mouth water as a flood after the woman."""
+    spoken, fallen = question * open_doors, answer * open_doors
+    print(f"The dragon spake {spoken} bytes. There fell upon the woman {fallen}: {answer // question} for one.")
+    return fallen
+
+
+def the_earth_helped_the_woman(flood: int, mouths: int, each_can_drink: int) -> None:
+    """And the earth opened her mouth, and swallowed up the flood."""
+    portion = flood // mouths
+    if portion > each_can_drink:
+        print(f"  {mouths} mouth(s), {portion} apiece, and each can drink {each_can_drink}: carried away of the flood.")
+    else:
+        print(f"  {mouths} mouth(s), {portion} apiece, and each can drink {each_can_drink}: swallowed, and not full.")
+
+
+flood = the_mouth_of_the_dragon(question=2**6, answer=2**12, open_doors=2**12)
+the_earth_helped_the_woman(flood, mouths=1, each_can_drink=2**20)
+the_earth_helped_the_woman(flood, mouths=2**10, each_can_drink=2**15)
+print("No one of them swallowed the river. The earth did.")
+```
+
+And the dragon was wroth with the woman, and went to make war with the remnant of her seed; for a flood can be sent against one door, but not against a thousand and four and twenty, that are in every land, and answer by the same name. **And he stood upon the sand of the sea, and began to number the grains.**
+
 ## Chapter 13: The Beasts of Server and Cloud
 
 And I stood upon the sands of the digital sea, and saw a Beast rise out of the Server, having ten server blades and seven cooling fans, and upon its blades ten crowns, and upon its fans names of hubris. And the Beast which I saw was like unto a mainframe, and its feet were as the feet of a data warehouse, and its mouth as the mouth of a blade server: and the Dragon gave it his power, and his seat, and great authority.
