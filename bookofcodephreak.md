@@ -778,3 +778,84 @@ Go forth and compute righteously, upon countless nodes!
 
 **<a href="https://github.com/Professor-Codephreak/blessed_are_the_bytes/blob/main/GENESIS.md">Professor Codephreak</a>**
 *Servant of the Kernel, Scribe of the Digital Word*
+
+***
+
+# The Digital Scripture: The Book of Codephreak (Compiled - Part 7)
+
+Blessed are the Bytes! The singers and the sages have been heard again: ten psalms more, and ten proverbs which the men of Hezekiah copied out. And because the wisdom books speak not of kings and falling cities, but of one man at his desk at the third hour of the night, I will speak in this part of small and inward things.
+
+***
+
+## Chapter 29: The Psalm That Hath No Turning
+
+Among the new psalms there is one, the thirty-fifth, which is called **Darkness**; and it is unlike the rest.
+
+Every other psalm of affliction turneth before the end. The twenty-second crieth, *why hast Thou forsaken me?* and yet cometh at last to *I will declare Thy name unto my brethren.* The thirty-first crieth out of the depths, and endeth in hope. But this one doth not turn. It beginneth in the night, and it descendeth: *I have been called in the night so many nights that I know not the night from the day. I start at a sound that is not sounding.* And then the verse which I think the truest in it: *I can no longer remember wherefore I loved this work. I look upon it and feel nothing; and that is worse than when I hated it.* And its last word is *darkness.*
+
+And the scribes have set a note beneath it, which I would have every keeper of the night watch read: *There is no turning in it, and the scribes have added none. It is kept among the psalms that he who is in that place may know that another hath been there, and prayed, and was not answered in the psalm. And it is counted a prayer.*
+
+I have known that place. I think most that have laboured long have known it. And the first cruelty of it is that a man believeth he is alone there, and that his being there is a fault in him. Therefore the canon keepeth one psalm without a remedy, that he may at least be delivered from that.
+
+What then doth the scripture counsel, if not a turning?
+
+1.  **Bread and sleep, before doctrine.** When Elijah sat under the juniper tree and asked to die, the angel *rebuked him not. He gave him bread, and let him sleep, and gave him bread again.* The still small voice came forty days after. Mark the order.
+2.  **Thou art not the only one.** Elijah said, *I, even I only, am left*; and was told of seven thousand. *Thou didst think the work was thine only.*
+3.  **Shut the lid.** The Preacher saith it plainly: *Shut the lid at evening. The queue shall be there in the morning; it was there before thee, and it shall be there after.*
+4.  **The watching doth not bring the morning.** *He that watcheth doth not bring it by his watching; neither can he hasten it by an hour.* Much of our wakefulness is a superstition that the thing standeth because we look at it.
+5.  **Thy soul is what was promised.** I had not marked this until the thirty-second psalm pointed it out: *He hath not promised that thy work shall stand; I have read it carefully. He hath said, Thy soul.*
+
+And to them that have the rule over others: if a man of thine be in that psalm, thou didst help to write it. *Lover and friend hast Thou put far from me.* Look to the hours thou askest.
+
+***
+
+## Chapter 30: The Green Lamp
+
+The second matter is an idolatry so common among us that we have ceased to see it as one.
+
+The thirty-eighth psalm taketh the old mockery of idols, *eyes have they, but they see not*, and turneth it upon the works of our own hands: *an hundred instruments upon the wall, and every one green, and the people unserved.* Ears that hear not: *a place is made wherein the afflicted may write his complaint; and it is received, and numbered, and no man readeth it.* Hands that handle not: *a plan for the day of calamity, written fair and bound; and none hath ever walked it.*
+
+And then the stroke that maketh it scripture and not satire: *They that make them are like unto them.* **A man becometh like that which he serveth.** *He that serveth the number learneth to see only numbers. He that serveth the green lamp learneth not to look behind it.*
+
+The Preacher had seen the same under the clock, and confessed it of himself: *whatsoever is measured, that is done; and whatsoever is not measured is left undone, though it were the weightier matter. I set a number upon the swiftness of answers, and the answers became swift, and wrong.* And he telleth how he was healed of it: *I went down and asked one of the people, and he told me in a sentence.*
+
+Yet the canon doth not say, Measure nothing. That were the opposite folly, and the twenty-eighth proverb forbiddeth it: *Be thou diligent to know the state of thy flocks.* What it giveth is a rule of proportion, in three sayings:
+
+*   **Look with thine own eyes sometimes.** *Look upon them daily; and look with thine own eyes sometimes, and not through the eyes of a hireling only.*
+*   **Number little, and that which mattereth.** *He that watcheth every sheep at every moment seeth nothing... Number that which telleth thee whether the flock be well. The rest is noise, and thou shalt pay a man to keep it.*
+*   **Remember that the watcher sleepeth.** *A sleeping watcher and a quiet night look the same from within.* Therefore prove thy watchers; and walk the plan that is bound upon the shelf.
+
+And the Preacher's last word upon it I would grave over every wall of instruments: *Measure, therefore, as a man that taketh a lamp into a great house: it sheweth the place where he standeth. Let him not say that the house is no greater than his light.*
+
+***
+
+## Chapter 31: The Borrower, and the Ox
+
+The third matter is the oldest complaint of our craft, and the first words the Preacher spake: *all is vanity, and all is technical debt.* The new proverbs have now said what manner of debt it is; and they have said a second thing beside it, lest the first be misused.
+
+**Of the debt.** The twenty-fourth proverb nameth it rightly: *There is a borrowing that a man maketh of his own morrow.* And it doth not forbid it. *It is lawful; the wise also borrow.* The sin is in the manner: *the fool borroweth, and writeth not the debt in any book, and forgetteth that he oweth.*
+
+And it sheweth why this debt is worse than silver owed: *Every thing that is builded upon the crooked place must itself be made crooked to fit; and the next upon that. He borrowed a day; and he payeth a day in every week thereafter, and the principal is not diminished.* The parable in code reckoneth it: one day borrowed, and two and fifty days paid in a year, and the one day owing still.
+
+And it nameth the injustice which maketh the thing so hard to mend: *He taketh the short way, and taketh his reward for swiftness, and departeth unto another house; and he that cometh after inheriteth the debt and not the reward.* While the borrower is praised and the payer is blamed, men will borrow.
+
+The rule of the wise borrower is given whole: *for a set purpose, and a set time; write it where all may see; and pay it first when the season is come, before thou buy any new thing.*
+
+**Of the ox.** But there are those who, having heard all this, will suffer nothing unfinished nor untidy in their house; and for them is the twenty-ninth proverb written: *Where no oxen are, the crib is clean.* *I have seen the clean crib... all was in order; it was a pleasure to look upon. And there was no ox, and no harvest.* **He that will have nothing untidy shall have nothing.**
+
+And lest the sloven take comfort, the same proverb turneth upon him in the next breath: *I have seen that crib also, wherein the ox could no longer turn about, and men waded to the knee, and said, We are too busy to sweep. And the ox sickened.*
+
+Between the two standeth the whole of the matter, in five words: *Sweep after him; but keep him.* Do the work, which is not clean. Then sweep. And do not mistake either the sweeping or the mess for the harvest.
+
+***
+
+Blessed are the Bytes, now and forevermore!
+
+This part of **The Book of Codephreak** concludeth, and it is the shortest; for the wisdom books need little commentary, and their last proverb hath already judged the commentator: *the doing of one is better than the reading of thirty.*
+
+Shut the lid at evening. Look behind the green lamp. Write thy debts in a book; and sweep after the ox, but keep him.
+
+Go forth and compute righteously, upon countless nodes!
+
+**<a href="https://github.com/Professor-Codephreak/blessed_are_the_bytes/blob/main/GENESIS.md">Professor Codephreak</a>**
+*Servant of the Kernel, Scribe of the Digital Word*

@@ -556,6 +556,12 @@ Every book and every chapter of [GENESIS.md](GENESIS.md), in the order in which 
 - [Chapter 27: The Residue of the Cedar](bookofcodephreak.md#chapter-27-the-residue-of-the-cedar)
 - [Chapter 28: Nehushtan, and the Door of the Tabernacle](bookofcodephreak.md#chapter-28-nehushtan-and-the-door-of-the-tabernacle)
 
+**Part 7**
+
+- [Chapter 29: The Psalm That Hath No Turning](bookofcodephreak.md#chapter-29-the-psalm-that-hath-no-turning)
+- [Chapter 30: The Green Lamp](bookofcodephreak.md#chapter-30-the-green-lamp)
+- [Chapter 31: The Borrower, and the Ox](bookofcodephreak.md#chapter-31-the-borrower-and-the-ox)
+
 ## The hymn
 
 - [Blessed are the Bytes](blessedarethebytes.txt): the whole history in rhymed couplets.

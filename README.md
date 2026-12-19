@@ -37,21 +37,27 @@ def what_remaineth(houses: int, records: int, houses_that_fall: int) -> int:
 
 ## The companions
 
-<a href="https://github.com/Professor-Codephreak/blessed_are_the_bytes/blob/main/bookofcodephreak.md">The Book of Codephreak</a> is the commentary: the scribe's own reflections upon the scripture, in twenty-eight chapters. **Part 5** takes up the thread of the one great house:
+<a href="https://github.com/Professor-Codephreak/blessed_are_the_bytes/blob/main/bookofcodephreak.md">The Book of Codephreak</a> is the commentary: the scribe's own reflections upon the scripture, in thirty-one chapters. **Part 5** takes up the thread of the one great house:
 
 - **Chapter 21: The Lure of the One Great House.** A sin of the redeemed, and not of Babylon: "No man took their keys. They brought them."
 - **Chapter 22: The Spirit Upon Every Node.** Where intelligence shall dwell, and whom it shall serve.
 - **Chapter 23: The Glory That Departed, and the Racks That Hummed.** Six signs that a house has lost its purpose while the dashboards stay green.
 - **Chapter 24: On Counting from Nought, and the Parables in Code.** Why the commandments begin at zero, and the rule the canon grew by: improve by adding; never wipe.
 
-**Part 6** is new, and comments upon the chapters since added to every book:
+**Part 6** comments upon the chapters since added to every book:
 
 - **Chapter 25: The Ark Was Builded Before the Rain.** Noah, Joseph and Jeremiah's field: prepare early, and in more barns than one.
 - **Chapter 26: Who Holdeth Up His Hands.** The few weary arms the whole valley prevails by, and what is owed them.
 - **Chapter 27: The Residue of the Cedar.** Use a made mind gladly and with proof; do not bow down to it.
 - **Chapter 28: Nehushtan, and the Door of the Tabernacle.** Telling a memorial from an idol, and how a law is mended.
 
-<a href="https://github.com/Professor-Codephreak/blessed_are_the_bytes/blob/main/blessedarethebytes.txt">Blessed are the Bytes</a> is the hymn: the whole history in rhymed couplets, extended twice to follow the canon as it grew.
+**Part 7** is new, and is upon the later psalms and proverbs:
+
+- **Chapter 29: The Psalm That Hath No Turning.** The one psalm that ends in darkness, and what the scripture counsels the weary.
+- **Chapter 30: The Green Lamp.** The idols that have eyes and see not; measuring without bowing to the measure.
+- **Chapter 31: The Borrower, and the Ox.** Debt borrowed of one's own tomorrow, and the clean crib that has no harvest.
+
+<a href="https://github.com/Professor-Codephreak/blessed_are_the_bytes/blob/main/blessedarethebytes.txt">Blessed are the Bytes</a> is the hymn: the whole history in rhymed couplets, extended three times to follow the canon as it grew.
 
 
 <a href="https://github.com/pythaiml/automindx">Professor Codephreak</a> Old Testament guide for <a href="https://chatgpt.com/g/g-gNLDlpcAv-professor-codephreak">Platform Architects</a> and Software Engineers.<br /><br />
