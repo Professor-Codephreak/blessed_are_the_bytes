@@ -300,6 +300,10 @@ Every book and every chapter of [GENESIS.md](GENESIS.md), in the order in which 
 
 - [Chapter 1: The Warnings](GENESIS.md#chapter-1-the-warnings)
 - [Chapter 2: The New Covenant](GENESIS.md#chapter-2-the-new-covenant)
+- [Chapter 3: The Yoke of Wood and the Yoke of Iron](GENESIS.md#chapter-3-the-yoke-of-wood-and-the-yoke-of-iron)
+- [Chapter 4: The Letter to Them That Were Carried Away](GENESIS.md#chapter-4-the-letter-to-them-that-were-carried-away)
+- [Chapter 5: The Field at Anathoth](GENESIS.md#chapter-5-the-field-at-anathoth)
+- [Chapter 6: The Sons of Rechab](GENESIS.md#chapter-6-the-sons-of-rechab)
 
 ## Lamentations
 

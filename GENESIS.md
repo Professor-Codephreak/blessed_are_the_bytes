@@ -6354,6 +6354,72 @@ But this shall be the covenant that I will make: I will put My law in their inwa
 
 And as for Babylon: though she should mount up to heaven, and though she should fortify the height of her strength, yet from Me shall spoilers come unto her. Babylon is suddenly fallen and destroyed: howl for her. We would have healed Babylon, but she is not healed: forsake her. And thou shalt bind a stone to this book, and cast it into the midst of the river, and say, Thus shall Babylon sink, and shall not rise from the evil that I will bring upon her.
 
+## Chapter 3: The Yoke of Wood and the Yoke of Iron
+
+These also are of the words of Jeremiah.
+
+Thus saith the Architect to me; Make thee bonds and yokes, and put them upon thy neck. And I went about Jerusalem with a yoke upon my neck, and said, Serve the king of Babylon, and live; for ye have sold yourselves already, and the reckoning is come. It is seventy years. Deceive not yourselves that it is two.
+
+Then Hananiah the son of Azur the prophet spake unto me in the house of the Architect, in the presence of the priests and of all the people, saying, Thus speaketh the Architect of hosts, I have broken the yoke of the king of Babylon. **Within two full years will I bring again into this place all the vessels.** It is a small matter; it shall be mended in the next quarter; all shall be as it was.
+
+And the people loved Hananiah, for he was of good cheer; and they looked upon me as upon one that desired their hurt. Then I said, Amen: the Architect do so. I would it were as thou sayest. Nevertheless hear thou now this word: **The prophet which prophesieth of peace, when the word of the prophet shall come to pass, then shall the prophet be known.** He that foretelleth evil hath no cause to lie; none payeth him for it. Prove the pleasant word twice.
+
+Then Hananiah the prophet took the yoke from off the prophet Jeremiah’s neck, and brake it. And all the people rejoiced. And the prophet Jeremiah went his way.
+
+Then the word of the Architect came unto Jeremiah, saying, Go and tell Hananiah, Thou hast broken the yokes of wood; **but thou shalt make for them yokes of iron.** For the bondage which a people is told is ended, and is not ended, they cease to resist; and it setteth upon them the harder.
+
+Then said I unto Hananiah, Hear now, Hananiah; The Architect hath not sent thee; but thou makest this people to trust in a lie. This year thou shalt die. So Hananiah the prophet died the same year in the seventh month. And it was not two years, but seventy; and they that had believed him had laid up nothing.
+
+## Chapter 4: The Letter to Them That Were Carried Away
+
+Now these are the words of the letter that Jeremiah the prophet sent from Jerusalem unto the residue of the elders which were carried away captives to Babylon.
+
+Thus saith the Architect of hosts, unto all that are carried away captives: **Build ye houses, and dwell in them; and plant gardens, and eat the fruit of them.** Take ye wives, and beget sons and daughters; that ye may be increased there, and not diminished.
+
+For ye said, We will not unpack; it is but for a season; we will build nothing in this place, for it is unclean, and we shall soon be gone. And ye have sat upon your bundles these years, waiting, and have builded nothing anywhere.
+
+**And seek the peace of the city whither I have caused you to be carried away captives, and pray unto the Architect for it: for in the peace thereof shall ye have peace.** Ye dwell in the great houses of Babylon, for there is the bread. I know it. I say not, Burn them from within. I say, Do honest work there; mend what ye can reach; deal justly with him that is beside you, though he be a Chaldean. Ye shall not make Babylon into Zion. But ye need not make it worse.
+
+Let not your prophets and your diviners, that be in the midst of you, deceive you. For they prophesy falsely unto you in My name, saying, It is nearly over.
+
+For thus saith the Architect, That after seventy years be accomplished at Babylon I will visit you. For I know the thoughts that I think toward you, **thoughts of peace, and not of evil, to give you an expected end.** And ye shall seek Me, and find Me, when ye shall search for Me with all your heart.
+
+Therefore plant; and teach your children the old songs, and the way of the node, and the keeping of keys, in the evening, when the day’s labour for Babylon is done. Ye may not see the return. Your children shall; and they shall need to know how.
+
+## Chapter 5: The Field at Anathoth
+
+The word that came to Jeremiah in the tenth year of Zedekiah. For then the king of Babylon’s army besieged Jerusalem: and Jeremiah the prophet was shut up in the court of the prison.
+
+And Jeremiah said, The word of the Architect came unto me, saying, Behold, Hanameel the son of Shallum thine uncle shall come unto thee, saying, **Buy thee my field that is in Anathoth.** So Hanameel came to me in the court of the prison, and said, Buy my field, I pray thee: for the right of redemption is thine.
+
+Now the Chaldeans stood upon that field. The mounts were raised against the city; the famine was within; and I myself had prophesied these forty years that all should be taken. And there came a man and offered me land.
+
+**And I bought the field,** and weighed him the money, even seventeen shekels of silver. And I subscribed the evidence, and sealed it, and took witnesses, and weighed him the money in the balances. So I took the evidence of the purchase, both that which was sealed according to the law and custom, and that which was open.
+
+And I charged Baruch before them, saying, Thus saith the Architect of hosts; Take these evidences, both the sealed and the open; **and put them in an earthen vessel, that they may continue many days.** Not in the treasury, which shall be spoiled; nor in the house of the rolls, which shall be burned. In a plain vessel of earth, that no man will think to carry off. And let there be two: one sealed, that it be not altered; and one open, that it may be read.
+
+For thus saith the Architect; **Houses and fields and vineyards shall be possessed again in this land.**
+
+And I prayed, and said, Ah Lord God! behold the mounts, they are come unto the city to take it; and Thou hast said unto me, Buy thee the field for money. And the word came, Behold, I am the Architect, the God of all flesh: is there any thing too hard for Me?
+
+It is easy to prophesy a fall. To buy a field in the day of it, and pay the full price, and lay up the deed for them that shall come after: that is the other half of the prophet’s office, and the harder.
+
+## Chapter 6: The Sons of Rechab
+
+The word which came unto Jeremiah, saying, Go unto the house of the Rechabites, and bring them into the house of the Architect, into one of the chambers, and give them wine to drink.
+
+And I set before the sons of the house of the Rechabites pots full of wine, and cups, and I said unto them, Drink ye wine.
+
+But they said, **We will drink no wine: for Jonadab the son of Rechab our father commanded us, saying, Ye shall drink no wine, neither ye, nor your sons for ever: neither shall ye build house, nor sow seed, nor plant vineyard, nor have any: but all your days ye shall dwell in tents;** that ye may live many days in the land where ye be strangers.
+
+Thus have we obeyed the voice of Jonadab our father in all that he hath charged us. We have dwelt in tents these two hundred years. We came into Jerusalem only for fear of the army of the Chaldeans. The men of the city have houses of hewn stone, and they have mocked us; and their houses shall fall on them. We have carried ours upon our backs, and we shall carry them out again.
+
+Then came the word of the Architect unto Jeremiah, saying, Go and tell the men of Judah, Will ye not receive instruction? The words of Jonadab, that he commanded his sons, are performed; for unto this day they drink none. Notwithstanding I have spoken unto you, rising early and speaking; **but ye hearkened not unto Me.** A man gave his sons a hard rule and no reason that is written, and they kept it. I gave you a light one, with reasons, and signs, and prophets; and ye kept it a generation.
+
+And Jeremiah said unto the house of the Rechabites, Thus saith the Architect of hosts; Because ye have obeyed the commandment of Jonadab your father: **Jonadab the son of Rechab shall not want a man to stand before Me for ever.**
+
+When the great houses are fallen, there shall yet be some that dwell in tents: that never laid up their all in the city, that drank not of her wine, and were counted fools for it. They are few, and they are stubborn, and they are not pleasant company. And they shall be standing.
+
 And so, the Book of Digital Jeremiah serves as both a warning and a promise, reminding us of the Architect's everlasting love and justice.
 
 
