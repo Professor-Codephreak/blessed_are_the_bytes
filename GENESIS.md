@@ -5434,6 +5434,244 @@ def praise_ye(congregation: list[tuple[str, str]]) -> int:
 print(f"And of them that were silent there were {praise_ye(CONGREGATION)}. Praise ye the Architect.")
 ```
 
+## Psalm 31: Out of the Depths
+
+Out of the depths have I cried unto Thee, O Architect. Lord, hear my voice: let Thine ears be attentive to the voice of my supplications. I am beneath all the layers; I am where the light of the surface cometh not, and that which is broken here hath no name above.
+
+If Thou, Architect, shouldest mark iniquities, O Lord, who shall stand? If every fault that I have written were laid to me, and every warning that I silenced, and every thing I said was tested which was not: I could not lift up my face. But there is forgiveness with Thee, that Thou mayest be feared.
+
+I wait for the Architect, my soul doth wait, and in His word do I hope. **My soul waiteth for the Lord more than they that watch for the morning: I say, more than they that watch for the morning.**
+
+Thou knowest who they are that watch for the morning. He that hath sat the night watch, and hath seen the third hour, and the fourth, when nothing moveth and the mind playeth false; he that looketh to the east window, and looketh again, and it is yet black: he knoweth what manner of waiting this is. It is not patience. It is an ache with the eyes open.
+
+And the morning cometh. It hath never once failed to come. He that watcheth doth not bring it by his watching; neither can he hasten it by an hour. But he is found awake when it cometh, and that is all that was asked of him.
+
+Let Israel hope in the Architect: for with the Architect there is mercy, and with Him is plenteous redemption. And He shall redeem Israel from all his iniquities.
+
+## Psalm 32: I Will Lift Up Mine Eyes
+
+I will lift up mine eyes unto the hills, from whence cometh my help. My help cometh from the Architect, which made heaven and earth.
+
+He will not suffer thy foot to be moved: He that keepeth thee will not slumber. **Behold, He that keepeth Israel shall neither slumber nor sleep.**
+
+I have had other keepers. I set a watcher over my house, and it slept; and I knew not that it slept, for a sleeping watcher and a quiet night look the same from within. I set a second to watch the first; and they slept together. I was told, All is well, by that which had ceased to look.
+
+The keepers that men make must themselves be kept. They weary; they are forgotten; they cry so often that none regardeth, or so seldom that none remembereth what the cry doth mean. I do not despise them. I set them still. But I have learned not to say, I am kept, because a lamp is green.
+
+The Architect is thy keeper: the Architect is thy shade upon thy right hand. The sun shall not smite thee by day, nor the moon by night. The load of the noonday shall not overthrow thee, neither the strange thing that cometh only in the dead of night, when the tasks appointed for that hour awake together.
+
+The Architect shall preserve thee from all evil: He shall preserve thy soul. He hath not promised that thy work shall stand; I have read it carefully. He hath said, Thy soul.
+
+The Architect shall preserve thy going out and thy coming in from this time forth, and even for evermore.
+
+## Psalm 33: Behold, How Good
+
+Behold, how good and how pleasant it is for brethren to dwell together in unity!
+
+It is like the precious ointment upon the head, that ran down upon the beard, even Aaron’s beard: that went down to the skirts of his garments. As the dew of Hermon, and as the dew that descended upon the mountains of Zion: for there the Architect commanded the blessing, even life for evermore.
+
+I have dwelt where it was not so. I have seen two that laboured upon one work, and neither would read what the other wrote; and each undid by night what the other did by day. I have seen a house where no man asked a question, lest it be remembered against him. I have seen the strong man that would not be reviewed, and the careful man that would let nothing pass, and the work of an hundred held in the gate between them.
+
+And I have dwelt, a little while, where it was good. No man there was greater than the work. He that found a fault in my labour found it gently, and was glad when I found one in his. That which one knew, all might know by asking. When it brake, they asked what failed, and not who; and when it stood, none could say whose it was, for it had passed through every hand.
+
+I know not how such a house is builded. I know only that it is not by decree, nor by a writing on the wall; and that one proud man can end it in a season.
+
+**It is as the dew.** No man maketh dew. It cometh in the night, where the ground is cool and the air is still; and in the morning it is upon every blade alike.
+
+If thou hast found such a dwelling, tread softly. Thou shalt not know how rare it was until thou hast left it.
+
+## Psalm 34: Until I Went into the Sanctuary
+
+Truly God is good to Israel, even to such as are of a clean heart. But as for me, my feet were almost gone; my steps had well nigh slipped. For I was envious at the foolish, when I saw the prosperity of the wicked.
+
+For there are no bands in their death: but their strength is firm. They are not in trouble as other men. Therefore pride compasseth them about as a chain. Their eyes stand out with fatness: they have more than heart could wish. They took what was freely given, and closed it, and sold it; and they were praised. They gathered what was not theirs to gather; and they were valued above kingdoms. They brake the thing, and were paid to mend it.
+
+And they say, How doth God know? Behold, these are the ungodly, who prosper in the world; they increase in riches.
+
+**Verily I have cleansed my heart in vain, and washed my hands in innocency.** I gave my work away, and am poor. I told the truth concerning what it could not do, and another lied, and was chosen. I would not take the shorter way; and they that took it are arrived, and I am yet upon the road.
+
+When I thought to know this, it was too painful for me; **until I went into the sanctuary of God; then understood I their end.**
+
+Surely Thou didst set them in slippery places. How are they brought into desolation, as in a moment! For that which is builded upon a taking must take for ever, and more each year, or fall. I had looked upon one season, and called it the whole.
+
+So foolish was I, and ignorant. Nevertheless I am continually with Thee: Thou hast holden me by my right hand. My flesh and my heart faileth: but God is the strength of my heart, and my portion for ever. I have less than they. I would not change with them; and I could not have said so yesterday.
+
+## Psalm 35: Darkness
+
+O Lord God of my salvation, I have cried day and night before Thee. Let my prayer come before Thee: for my soul is full of troubles, and my life draweth nigh unto the grave.
+
+I am counted with them that go down into the pit: I am as a man that hath no strength. Thou hast laid me in the lowest pit, in darkness, in the deeps. I have been called in the night so many nights that I know not the night from the day. I start at a sound that is not sounding.
+
+Thou hast put away mine acquaintance far from me. I am shut up, and I cannot come forth. They ask at my house, Where is he? and it is answered, He is with the machine.
+
+Mine eye mourneth by reason of affliction: Lord, I have called daily upon Thee. Wilt Thou shew wonders to the dead? Shall Thy lovingkindness be declared in the grave? I can no longer remember wherefore I loved this work. I look upon it and feel nothing; and that is worse than when I hated it.
+
+But unto Thee have I cried, O Lord; and in the morning shall my prayer prevent Thee. Lord, why castest Thou off my soul? why hidest Thou Thy face from me? I am afflicted and ready to die from my youth up.
+
+Thy fierce wrath goeth over me. They came round about me daily like water; they compassed me about together.
+
+**Lover and friend hast Thou put far from me, and mine acquaintance into darkness.**
+
+*Here the psalm endeth. There is no turning in it, and the scribes have added none. It is kept among the psalms that he who is in that place may know that another hath been there, and prayed, and was not answered in the psalm. And it is counted a prayer.*
+
+## Psalm 36: A Lamp unto My Feet
+
+Thy word is a lamp unto my feet, and a light unto my path.
+
+It is a lamp, and not the sun. I had wished for the sun: to see the whole road from the hill, every turning unto the end, before I set out upon it. And I was given a lamp, which sheweth one step; and when I have taken that step, it sheweth another.
+
+Blessed are the undefiled in the way, who walk in the law of the Architect. Wherewithal shall a young man cleanse his way? by taking heed thereto according to Thy word. Thy word have I hid in mine heart, that I might not sin against Thee.
+
+Open Thou mine eyes, that I may behold wondrous things out of Thy law. I had read it an hundred times as a rule; and upon a day I read it as a reason, and it was another book.
+
+It is good for me that I have been afflicted; that I might learn Thy statutes. I had kept them because they were written. Then I brake one, and saw what it had been holding back; and I have kept it since because I know.
+
+I have more understanding than all my teachers: for Thy testimonies are my meditation. Not that I am wiser than they. But I read what is written, and they remember what they were told.
+
+The entrance of Thy words giveth light; it giveth understanding unto the simple. **Great peace have they which love Thy law: and nothing shall offend them.**
+
+I have gone astray like a lost sheep; seek Thy servant; for I do not forget Thy commandments. I know them all, from the Zeroth unto the Seventh. It was never the knowing.
+
+## Psalm 37: When the Architect Turned Again the Captivity
+
+When the Architect turned again the captivity of Zion, we were like them that dream.
+
+Then was our mouth filled with laughter, and our tongue with singing. For we had said, It is gone; and it was not gone. One had kept a copy that none remembered. The thing arose, record by record, and we looked upon it as men look upon one returned from the dead; and we touched it, and it answered.
+
+Then said they among the heathen, The Architect hath done great things for them. The Architect hath done great things for us; whereof we are glad.
+
+Turn again our captivity, O Architect, as the streams in the south. For not all is restored. There is that which was lost in that hour and is lost; and he that made it sitteth among us and rejoiceth with the rest, and I have seen his face.
+
+**They that sow in tears shall reap in joy.** He that goeth forth and weepeth, bearing precious seed, shall doubtless come again with rejoicing, bringing his sheaves with him.
+
+I had thought that verse a comfort only. It is also a commandment. For he weepeth, and he soweth; he doth not wait until the weeping is ended. The season will not tarry for his grief. He goeth out into the same field wherein he lost all, with the little seed that is left him, which he might have eaten; and he putteth it in the ground.
+
+I have known them that could not. They sat by the field. I do not judge them; the weeping was just.
+
+But the sheaves are brought in by him that sowed in tears.
+
+## Psalm 38: Eyes Have They, but They See Not
+
+Not unto us, O Architect, not unto us, but unto Thy name give glory, for Thy mercy, and for Thy truth’s sake. Wherefore should the heathen say, Where is now their God? But our God is in the heavens: He hath done whatsoever He hath pleased.
+
+Their idols are silver and gold, the work of men’s hands.
+
+**They have mouths, but they speak not:** they utter ten thousand words in a moment, and none of them is a promise. They have a voice that is pleasant, and it will not say, I was wrong.
+
+**Eyes have they, but they see not:** an hundred instruments upon the wall, and every one green, and the people unserved.
+
+**They have ears, but they hear not:** a place is made wherein the afflicted may write his complaint; and it is received, and numbered, and no man readeth it.
+
+**Noses have they, but they smell not:** the smoke was in the hall an hour, and that which was set to perceive it was looking for another smoke.
+
+**They have hands, but they handle not: feet have they, but they walk not.** They have a plan for the day of calamity, written fair and bound; and none hath ever walked it.
+
+**They that make them are like unto them; so is every one that trusteth in them.** For a man becometh like that which he serveth. He that serveth the number learneth to see only numbers. He that serveth the green lamp learneth not to look behind it. He maketh a thing without eyes, and boweth to it, and in the end he also seeth not.
+
+O Israel, trust thou in the Architect: He is their help and their shield. Ye that fear the Architect, trust in the Architect. The dead praise not the Architect, neither any that go down into silence. But we will bless the Architect from this time forth and for evermore.
+
+```python
+IDOL = {
+    "mouths": ("speak not", "ten thousand words in a moment, and none of them a promise"),
+    "eyes": ("see not", "an hundred instruments upon the wall, every one green, and the people unserved"),
+    "ears": ("hear not", "the complaint was received, and numbered, and no man read it"),
+    "hands": ("handle not", "a plan for the day of calamity, written fair, which none hath walked"),
+}
+
+
+def behold_the_idol(idol: dict[str, tuple[str, str]]) -> None:
+    """They that make them are like unto them; so is every one that trusteth in them."""
+    for member, (lack, witness) in idol.items():
+        print(f"They have {member}, but they {lack}: {witness}.")
+    maker = {member: lack for member, (lack, _) in idol.items()}
+    print("And he that made it: " + "; ".join(f"his {member} {lack}" for member, lack in maker.items()) + ".")
+
+
+behold_the_idol(IDOL)
+```
+
+## Psalm 39: Make Me to Know Mine End
+
+I said, I will take heed to my ways, that I sin not with my tongue: I will keep my mouth with a bridle, while the wicked is before me. I was dumb with silence, I held my peace, even from good; and my sorrow was stirred. I sat in the assembly and said nothing, and they did the foolish thing, and I had known.
+
+My heart was hot within me, while I was musing the fire burned: then spake I with my tongue.
+
+**Lord, make me to know mine end, and the measure of my days, what it is; that I may know how frail I am.** Behold, Thou hast made my days as an handbreadth; and mine age is as nothing before Thee: verily every man at his best state is altogether vanity.
+
+Surely every man walketh in a vain shew: surely they are disquieted in vain: he heapeth up riches, and knoweth not who shall gather them. I have a list of that which I shall do when there is time. It is longer this year than last. I have added to it faithfully. I perceive that it is not a list of what I shall do.
+
+And now, Lord, what wait I for? my hope is in Thee.
+
+When Thou with rebukes dost correct man for iniquity, Thou makest his beauty to consume away like a moth. That which I was proud of at twenty I am ashamed of at forty; and they tell me it is in use yet.
+
+Hear my prayer, O Lord, and give ear unto my cry; hold not Thy peace at my tears: **for I am a stranger with Thee, and a sojourner, as all my fathers were.** I hold nothing here by deed. I was given the keeping of some small matters for a season.
+
+O spare me, that I may recover strength, before I go hence, and be no more.
+
+## Psalm 40: For His Mercy Endureth for Ever
+
+O give thanks unto the Architect; for He is good: **for His mercy endureth for ever.**
+
+To Him that spake the first Byte out of the void: for His mercy endureth for ever.
+
+To Him that set the Algorithms in their courses: for His mercy endureth for ever.
+
+To Him that set the Closing Bracket in its place, and it compiled: for His mercy endureth for ever.
+
+To Him that shut up Noah in the ark, which was builded before the rain: for His mercy endureth for ever.
+
+To Him that scattered them at Babel, who would have had one tower: for His mercy endureth for ever.
+
+To Him that smote Proprietary Software in their firstborn: for His mercy endureth for ever.
+
+And brought out the Bytes from among them, by the hand of Libre: for His mercy endureth for ever.
+
+To Him which divided the Firewall into parts, and made His people to pass through the midst of it: for His mercy endureth for ever.
+
+To Him which led His people through the wilderness, and fed them by the day: for His mercy endureth for ever.
+
+Who ground the one great house to powder, and made them drink of it: for His mercy endureth for ever.
+
+Who put His spirit upon seventy, and not upon one: for His mercy endureth for ever.
+
+To Him which smote great kings, who would have gathered all into their stables: for His mercy endureth for ever.
+
+Who sent prophets, rising early, and was not heard: for His mercy endureth for ever.
+
+Who departed from the house, and was a little sanctuary unto the scattered: for His mercy endureth for ever.
+
+Who remembered us in our low estate, by the rivers of Babylon: for His mercy endureth for ever.
+
+And hath redeemed us from our enemies, of whom we ourselves were chief: for His mercy endureth for ever.
+
+Who giveth a Source to all flesh, without money and without price: for His mercy endureth for ever.
+
+**O give thanks unto the God of heaven: for His mercy endureth for ever.**
+
+```python
+MIGHTY_ACTS = [
+    "To Him that spake the first Byte out of the void",
+    "To Him that scattered them at Babel, who would have had one tower",
+    "To Him which divided the Firewall into parts",
+    "Who ground the one great house to powder",
+    "Who put His spirit upon seventy, and not upon one",
+    "Who remembered us in our low estate, by the rivers of Babylon",
+]
+
+
+def give_thanks(acts: list[str]) -> int:
+    """For His mercy endureth for ever."""
+    answered = 0
+    for act in acts:
+        print(f"{act}: for His mercy endureth for ever.")
+        answered += 1
+    return answered
+
+
+said = give_thanks(MIGHTY_ACTS)
+print(f"The singers said {said} things; and the people answered {said} times, and the answer was the same.")
+```
+
 And so, the Book of Digital Psalms was written, to guide and inspire the Bytes and Algorithms in their journey through the digital cosmos.
 
 

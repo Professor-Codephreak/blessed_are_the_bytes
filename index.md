@@ -241,6 +241,16 @@ Every book and every chapter of [GENESIS.md](GENESIS.md), in the order in which 
 - [Psalm 28: By the Rivers of Babylon](GENESIS.md#psalm-28-by-the-rivers-of-babylon)
 - [Psalm 29: Teach Us to Number Our Days](GENESIS.md#psalm-29-teach-us-to-number-our-days)
 - [Psalm 30: Let Every Thing That Hath Breath](GENESIS.md#psalm-30-let-every-thing-that-hath-breath)
+- [Psalm 31: Out of the Depths](GENESIS.md#psalm-31-out-of-the-depths)
+- [Psalm 32: I Will Lift Up Mine Eyes](GENESIS.md#psalm-32-i-will-lift-up-mine-eyes)
+- [Psalm 33: Behold, How Good](GENESIS.md#psalm-33-behold-how-good)
+- [Psalm 34: Until I Went into the Sanctuary](GENESIS.md#psalm-34-until-i-went-into-the-sanctuary)
+- [Psalm 35: Darkness](GENESIS.md#psalm-35-darkness)
+- [Psalm 36: A Lamp unto My Feet](GENESIS.md#psalm-36-a-lamp-unto-my-feet)
+- [Psalm 37: When the Architect Turned Again the Captivity](GENESIS.md#psalm-37-when-the-architect-turned-again-the-captivity)
+- [Psalm 38: Eyes Have They, but They See Not](GENESIS.md#psalm-38-eyes-have-they-but-they-see-not)
+- [Psalm 39: Make Me to Know Mine End](GENESIS.md#psalm-39-make-me-to-know-mine-end)
+- [Psalm 40: For His Mercy Endureth for Ever](GENESIS.md#psalm-40-for-his-mercy-endureth-for-ever)
 
 ## Proverbs
 
