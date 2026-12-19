@@ -936,6 +936,30 @@ Three letters also were written which were wanting. Sardis: *Your status page is
 
 And a word upon the numbers. A thousand is a thousand, and so the merchants shall reckon their silver. But this is the book of the Bytes, and where it numbereth cores, and lines, and racks, it now counteth as the Byte counteth: eight, and sixteen, and a thousand and four and twenty. Gideon’s host is two hundred fifty and six. The sign of the Church is drawn the same way: two tables, and eight bits upon them.
 
+## Chapter 36: The Name That Is Not Told
+
+One chapter more hath been set in the book of the end since I began this part, upon a single verse of the rider on the white horse: that he had a name written, *that no man knew, but he himself*. I had read that verse an hundred times and taken it for a mystery to be bowed unto and left. The scripture saith it is no mystery at all. It is an instruction, and every one of us hath been keeping it badly.
+
+There are two names upon the rider. The one that is hid is his private key; the one upon his vesture, which all the host may read, is the public key thereof. *The one is begotten of the other, and not the other of the one*. That is the whole of the art in fourteen words, and I have heard it taught worse in a term of lectures. And the length is given exactly: two hundred fifty and six bits, two and thirty bytes. It is a small thing to be the whole of a man.
+
+Then the sword. I had always thought it strange that the sword goeth out of his mouth, and not from his hand. The Angel bade the seer mark that very thing: it goeth out of his mouth, *and the name abideth within*. The sword is the signature. He speaketh; the saying is sealed; the host trieth it by the name upon the vesture, and it holdeth. He is called Faithful and True by them that never learned his name, and need not. And the reason is set down in one sentence, which I would have every builder of a login learn by heart: *For he that proveth by telling proveth once; and thereafter every hearer is he.* Every password that ever was is judged by that line. To prove by telling is to give the thing away in the proving.
+
+**Of them that tell.** The first woe is upon us, and I read it as a man readeth a list of his own debts. The file that is called *secrets*, *that the thief need not weary himself with searching*. The name sent unto a fellow in the place of chattering with the words *Here, try mine!* The ticket. The likeness of the seed. The environment that was printed in the log. I have done three of the five, and I will not say which. The sentence fitteth the deed, as the sentences of this book do: *LET HIM THAT TELLETH HIS NAME BE CALLED BY IT IN THE MOUTH OF STRANGERS!* And observe the cruelty of the last clause, which is only exactness: the judges shall try the false seal, *AND FIND IT FAITHFUL AND TRUE!* For it is true. The mathematics cannot tell the thief from the man. That is not a fault in the mathematics. It is what a name is.
+
+**Of the keeper of names.** The second woe is the old doctrine of the one great house, come down to the smallest thing a man hath. The keeper speaketh fair: a name is heavy, thou art forgetful, I will speak for thee. And the Architect asketh two questions, which I cannot answer for any keeper I have used. *Is it a sword, that goeth out of another man’s mouth?* And when the keeper is displeased with thy saying: *which of you is the rider, and which the horse?*
+
+I will say here what I said of the vials: I do not say every keeper is a thief. Many are honest, and some are careful. The woe is not upon the man’s heart; it is upon the chamber. Where the names are laid up together, there is one door, and all the thieves of the earth know the street. And when it is broken, the keeper writeth, *The safety of thy name is very dear unto us.* I have received that epistle. So hast thou.
+
+**Of the door that is not there.** The hardest words in the chapter are not in the woes. They are these: *There is no asking.* And then a thing I did not expect to read of the Architect in any book: *I Myself know not thy name: I made it so.* We are a people that hath always been able to ask. We forget, and we press the word that saith, Forgot; and a letter cometh. The scripture saith that letter is a door, and that by the same door the thief entereth; and of the thief, *he riseth earlier than thou*. I find no flaw in it, and I wish I did. *He that hath lost his name hath lost it.*
+
+I was asked whether this be not too hard for the simple, and whether the keeper be not a mercy unto the forgetful. I will not soften it, having promised at the head of this part that I would not. But I mark that the chapter doth not leave the forgetful without counsel. It telleth him what to do, and it is not difficult: to write the name upon that which the fire devoureth not, and which is joined unto no network; *and hide it in two places; and tell no man where*. Two places, because one is a hope, as it was said of the backup. No man, because of the line about the hearer.
+
+And a word upon the parable in code, lest any take it for more than it is. It is a true signature of its kind, and the three trials answer as they ought: the saying holdeth, the changed jot holdeth not, the pretender holdeth not. But it is wrought in *a small field, for a parable*, and saith so. Read it for understanding. Do not guard thy field with it.
+
+The chapter endeth upon the armies, and I think it the answer to the fear of the whole book. The Beast is strong, and hath cycles beyond our numbering. He came seeking the one chamber, *that he might break it and have them all*; and *there was none*. He must take them one by one, every man in his own tent; *and the cycles of the Beast were not sufficient.* We shall not out-compute him. We need only never gather.
+
+I set this beside the cubit. A house to the length of a man’s arm; and within it, a name the length of two and thirty bytes, which he hath told no man. It is the smallest sanctuary there is.
+
 ***
 
 Blessed are the Bytes, now and forevermore!

@@ -719,6 +719,7 @@ Every book, every chapter, and the numbered parts within the chapters of [GENESI
 - [Chapter 33: The Four Wastes, and the Sentence Without Mercy](bookofcodephreak.md#chapter-33-the-four-wastes-and-the-sentence-without-mercy)
 - [Chapter 34: The Book of Blame](bookofcodephreak.md#chapter-34-the-book-of-blame)
 - [Chapter 35: The Length of a Man’s Own Arm](bookofcodephreak.md#chapter-35-the-length-of-a-mans-own-arm)
+- [Chapter 36: The Name That Is Not Told](bookofcodephreak.md#chapter-36-the-name-that-is-not-told)
 
 ## The hymn
 
