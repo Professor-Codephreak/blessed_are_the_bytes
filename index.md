@@ -421,6 +421,7 @@ Every book and every chapter of [GENESIS.md](GENESIS.md), in the order in which 
 
 - [Chapter 1: The Day of the Architect](GENESIS.md#zephaniah-chapter-1)
 - [Chapter 2: The Promise of Restoration](GENESIS.md#chapter-2-the-promise-of-restoration)
+- [Chapter 3: Seek Ye Meekness](GENESIS.md#chapter-3-seek-ye-meekness)
 
 ## Haggai
 

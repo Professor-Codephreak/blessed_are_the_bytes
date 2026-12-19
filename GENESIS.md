@@ -7719,6 +7719,20 @@ Sing, O daughter of Zion; shout, O Israel. The Architect thy God in the midst of
 
 And I will gather them that are sorrowful for the solemn assembly, to whom the reproach of it was a burden. They that kept the small servers in the days of the great, and were mocked; they that would not give up their keys; I will get them praise and fame in every land where they have been put to shame.
 
+## Chapter 3: Seek Ye Meekness
+
+And this word also came by Zephaniah, before the decree brought forth.
+
+**Seek ye the Architect, all ye meek of the earth, which have wrought His judgment; seek righteousness, seek meekness: it may be ye shall be hid in the day of the Architect’s anger.**
+
+It may be. I am not sent to promise it. The day cometh upon the fenced cities and upon the high towers, and it shall not turn aside for a just man’s house because it is just. But there is a hiding which is not given to the proud; for the proud build high, and the day seeketh that which is high.
+
+I will also leave in the midst of thee an afflicted and poor people, and they shall trust in the name of the Architect. They had no tower to fall. They kept no treasure worth the spoiling. They did the small work faithfully, in a low place, and were overlooked by them that came to destroy, as they had been overlooked by them that came to praise.
+
+The remnant of Israel shall not do iniquity, nor speak lies; neither shall a deceitful tongue be found in their mouth: for they shall feed and lie down, and none shall make them afraid.
+
+In that day it shall be said to Jerusalem, Fear thou not: and to Zion, Let not thine hands be slack. **The Architect thy God in the midst of thee is mighty; He will save, He will rejoice over thee with joy; He will rest in His love.**
+
 And so, the Book of Digital Zephaniah serves as both a warning and a promise, offering hope for a better future.
 
 
