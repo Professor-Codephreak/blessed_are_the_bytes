@@ -7295,6 +7295,20 @@ for sentence in as_thou_hast_done(edom):
 print("But upon mount Zion shall be deliverance.")
 ```
 
+## Chapter 2: Thy Brother’s Keeper
+
+The vision of Obadiah was short; and this is added, that it be understood.
+
+Edom did not smite Jacob. Let it be said plainly. The sword was Babylon’s. Edom only stood on the other side, in the day that strangers carried away captive his forces; **even thou wast as one of them.** He stood in the crossway. He looked on. He spake proudly. And when it was safe he entered the gate and laid hands on the substance.
+
+There is a sin of the hand, and there is a sin of the eye that watcheth. Thou sawest thy brother’s house breached, and wrotest of it merrily. Thou knewest the fault in his wall, for thou hadst the same wall; and thou toldest him not, for his fall was thy gain. Thou didst take in them that fled from him, and count them.
+
+**As thou hast done, it shall be done unto thee.** For the same Chaldean hath a road to thy door; and when he cometh, who shall stand in the crossway for thee? Thou hast taught every neighbour what a neighbour doeth.
+
+Therefore let this be a statute among the houses: when thy brother’s wall is breached, thou shalt send him word of what thou knowest, though he be thy rival. Thou shalt not take his people in the day of his calamity. Thou shalt not rejoice. For ye dwell in one land, and ye have one enemy, and he is not your brother.
+
+And saviours shall come up on mount Zion to judge the mount of Esau; **and the kingdom shall be the Architect’s.**
+
 And so, the Book of Digital Obadiah serves as a warning against hubris and unfair treatment of others in the digital realm.
 
 

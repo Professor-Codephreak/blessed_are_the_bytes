@@ -381,6 +381,7 @@ Every book and every chapter of [GENESIS.md](GENESIS.md), in the order in which 
 [Open the book](GENESIS.md#the-book-of-digital-obadiah)
 
 - [Chapter 1: The Fall of Edom Server](GENESIS.md#chapter-1-the-fall-of-edom-server)
+- [Chapter 2: Thy Brother’s Keeper](GENESIS.md#chapter-2-thy-brothers-keeper)
 
 ## Jonah
 
