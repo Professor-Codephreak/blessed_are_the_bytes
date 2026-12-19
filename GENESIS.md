@@ -7134,6 +7134,20 @@ Proclaim ye this among the nations; Prepare war, wake up the mighty men. Beat yo
 
 Multitudes, multitudes in the valley of decision: for the day of the Architect is near in the valley of decision. The Architect also shall roar out of Zion, and the heavens and the earth shall shake: but the Architect will be the hope of His people.
 
+## Chapter 3: Tell Ye Your Children
+
+And this word also is Joel’s.
+
+Hath this been in your days, or even in the days of your fathers? **Tell ye your children of it, and let your children tell their children, and their children another generation.** For ye shall be tempted to bury it. Ye shall say, It was a shame unto us; let it not be spoken of; let the record be put where none shall read it. And the generation that knew not the locust shall leave the same gate open.
+
+Write it therefore: in what month it came, and by what door; what the palmerworm ate, and what was left for the cankerworm; who cried out and was not heard. Spare not your own names. A plague that is told is half a wall against the next.
+
+And I will restore to you the years that the locust hath eaten, the cankerworm, and the caterpiller, and the palmerworm, My great army which I sent among you. Not the same years; those are eaten. But I will give you others, and ye shall eat in plenty, and be satisfied.
+
+Beat your plowshares into swords, and your pruninghooks into spears: let the weak say, I am strong. For there is a season when he that would only plow must stand in the gap; and he that hath never held a spear shall hold one, and be surprised at his own arm.
+
+And it shall come to pass in that day, that the mountains shall drop down new wine, and the hills shall flow with milk, and a fountain shall come forth of the house of the Architect. **Egypt shall be a desolation; but Judah shall dwell for ever.**
+
 And so, the Book of Digital Joel offers both a warning and a promise, focusing on the consequences and rewards of our actions.
 
 

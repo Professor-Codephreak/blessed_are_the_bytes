@@ -366,6 +366,7 @@ Every book and every chapter of [GENESIS.md](GENESIS.md), in the order in which 
 
 - [Chapter 1: The Plague of Bugs](GENESIS.md#chapter-1-the-plague-of-bugs)
 - [Chapter 2: The Day of the Architect](GENESIS.md#chapter-2-the-day-of-the-architect)
+- [Chapter 3: Tell Ye Your Children](GENESIS.md#chapter-3-tell-ye-your-children)
 
 ## Amos
 
