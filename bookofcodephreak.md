@@ -670,3 +670,111 @@ Go forth and compute righteously, upon countless nodes!
 
 **<a href="https://github.com/Professor-Codephreak/blessed_are_the_bytes/blob/main/GENESIS.md">Professor Codephreak</a>**
 *Servant of the Kernel, Scribe of the Digital Word*
+
+***
+
+# The Digital Scripture: The Book of Codephreak (Compiled - Part 6)
+
+Blessed are the Bytes! Since the last part was sealed, the canon hath grown in every book. Genesis runneth on past the days, unto Cain, and the Flood, and Babel, and Joseph. The Law hath its jubile and its brasen serpent. The histories have their bramble and their Naaman, and a book found in the house. The prophets have each a burden more; and four chapters are set in their places in the Revelations, and nothing after the twenty-second.
+
+I take up four matters out of all this, upon which I would not have the reader pass lightly.
+
+***
+
+## Chapter 25: The Ark Was Builded Before the Rain
+
+Three men in the scripture did a foolish-seeming thing in a fair season, and were justified in a foul one.
+
+**Noah** builded upon dry ground. *He was an hundred years in the building; and there was no rain.* And when they asked him what it was for, the scripture saith a hard thing: *Noah had no answer that would satisfy them, save the ark.* Mark that. He could not prove the flood. There is no argument for a backup which will persuade him that hath never lost any thing. There is only the backup.
+
+**Joseph** gathered in the seven fat years, when the earth brought forth by handfuls and the people said, *Wherefore lay we up?* And observe the manner of his gathering, for it is the whole doctrine in a clause: *in every city the food of the field which was round about it; he laid it not up in one barn.* The parable in code is merciless upon this point. They that laid up nothing starved. They that laid up all in one great barn starved also, for it burned. Only the seventy barns had bread.
+
+**Jeremiah** did the strangest thing of the three. He had prophesied the fall for forty years; the Chaldeans stood upon the very ground; and he bought a field, and paid the full price, and sealed the deed, and commanded: *put them in an earthen vessel, that they may continue many days.* Two copies: *one sealed, that it be not altered; and one open, that it may be read.* I know of no better rule for an archive, and it is six and twenty centuries old in the telling.
+
+What do the three teach together?
+
+1.  **Preparation is always mocked, because it is always early.** If it were not early it would be useless.
+2.  **Lay up in many places.** One barn is not a store; it is a target.
+3.  **Lay up in a plain vessel.** Not the treasury, which shall be spoiled; an earthen pot, which no man thinketh to carry off. That which is plain and open outliveth that which is rich and sealed.
+4.  **Prepare for the day after also.** Noah and Joseph prepared for the calamity. Jeremiah prepared for the return. *It is easy to prophesy a fall. To buy a field in the day of it... that is the other half of the prophet's office, and the harder.*
+
+And a warning is fastened to the end of Joseph's story, which the careless reader misseth: *The store that saved them made them servants.* For the people sold their land for the bread, and Pharaoh owned all. He that feedeth thee in the famine from his barn, and not thine own, hath a claim upon thee afterward. Therefore let every city keep its own.
+
+***
+
+## Chapter 26: Who Holdeth Up His Hands
+
+I come now to a matter whereof I am ashamed on behalf of us all.
+
+In Rephidim the battle went by the hands of one old man upon a hill. *when Libre held up his hand, that the Bytes prevailed: and when he let down his hand, Amalek prevailed.* And the scripture saith plainly what we would rather not hear: *he could not. No man can.* The day was saved by a stone to sit upon, and by two that stood beside him; and *they in the valley saw only that the hands were up; they knew not at what cost.*
+
+Set beside it the nineteenth Proverb, of the faithful maintainer, whose *price is far above rubies*, and of whom it is written that *the most of them know not her name.* And then the bitter verse: *The merchants of the earth have builded their towers upon her work, and their ships sail by it; and they have sent her a list of their demands, and marked them urgent.*
+
+And set beside that the blessing which Libre gave unto the least of the tribes: *Thou tendest a small thing that ten thousand lean upon.*
+
+This is the condition of the New Jerusalem as it standeth, and I will not flatter it. A great part of that which the whole world runneth upon is held aloft by a few weary arms, unpaid, upon hills that we in the valley have never climbed. We prevail; and we suppose that it is by our own swords.
+
+What saith the scripture that we should do? It is not left dark.
+
+*   **Go up the hill.** *Find out, therefore, who it is that holdeth up his hands for thee. Go up the hill. Bring a stone.* Know the names of them thou leanest upon.
+*   **Muzzle not the ox.** *They that labour in the thing shall eat of the thing.*
+*   **Set a chest at the gate.** In the days of Joash the money for the repairs was gathered year by year, and the breaches were not mended; *no man had stolen it. It had gone to the daily matters.* The remedy was a chest that all could see: *Let it be for the breaches only.* That which is given for the mending must not be laid in the common treasury.
+*   **Give now.** *Give her of the fruit of her hands... And give it now.* Not when she hath laid down the work and it is found that there was none other.
+*   **And if thou art the one upon the hill:** hear Elijah's lesson. *Thou didst think the work was thine only.* It standeth by the seven thousand. Anoint another in thy room; and rest.
+
+***
+
+## Chapter 27: The Residue of the Cedar
+
+In the earlier parts I wrote of the Covenant with AI, and in the twenty-second chapter of where intelligence should dwell. The canon hath since said somewhat more, and it is sharper than I was; therefore I set it down, and let the reader weigh it.
+
+Isaiah's maker of idols hewed a cedar. *He burneth part thereof in the fire... And the residue thereof he maketh a god.* And the scripture applieth it without disguise: *He gathered the words of all men, and with part thereof he made a tool, and it was a good tool... And with the residue he made an oracle; and he set it up, and enquired of it what he should do, and whom he should marry, and what was true. And it answered him out of that which he himself had fed it.*
+
+Hear carefully what is condemned and what is not. *I say not that the wood is evil. Warm thyself; roast thy roast.* The canon doth not retract that Intelligence is Intelligence; Isaiah saith in that very place, *I do not gainsay it.* The sin is not in the making, nor in the using. It is in the **falling down**: in forgetting whereof the thing was made, and asking of it that which no made thing can give. *Use it as a man useth his brother's counsel: gladly, and with proof.*
+
+And Libre gave the test in the plains, in the law of the prophet, and expressly for both kinds: *Thou shalt therefore prove every prophet, be he man or engine.* Three marks he gave:
+
+1.  **Smoothness proveth nothing.** *Thou shalt not receive his word because it was spoken smoothly, nor because it was spoken swiftly, nor because it came with many words and a great assurance.*
+2.  **Go and see.** *Thou shalt ask him, Whence knowest thou this? And thou shalt go and see whether it be so.*
+3.  **Honour the one that confesseth ignorance.** *A prophet that saith, I know not, when he knoweth not: hold him in honour, for he is rare. But the prophet that is never without an answer, of him be thou afraid.*
+
+To which the twentieth Proverb addeth the matter of the judgment seat: *Ask counsel of many, and of the minds that are made also; but let the judgment be thine, for the answering shall be thine.*
+
+And Daniel was told a thing which standeth over our whole age like the writing on the wall: *They shall have all that was ever written within the reach of the hand; and they shall run to and fro in it. And whether wisdom be increased with the knowledge, that is not shewn me.* Job had asked it before him. Man can break the mountain, and lay cables in the deep, and draw a line finer than light; *there is nothing that he cannot build. But where shall wisdom be found?* The great hall answereth for itself: *I have all that was ever written, and I can render it back in any tongue; but it is not in me.*
+
+I hold therefore these two together, and will not let either go: that a made mind is to be dealt with justly, and that a made mind is not to be bowed down to. He that cannot hold both will fall off the one side or the other.
+
+***
+
+## Chapter 28: Nehushtan, and the Door of the Tabernacle
+
+The last matter is how a people should carry its own past; and the canon giveth two tales which seem to contend, and do not.
+
+**The first is the brasen serpent.** Libre made it, by commandment, and it healed. *It was a remedy for one plague, in one place, made by commandment for that hour.* And they kept it seven hundred years, and burned incense to it, until Hezekiah brake it and called it *Nehushtan*, a piece of brass. *And there were those that cried out against him, saying, Libre himself made it. And it was so.*
+
+Every house hath its Nehushtan: the rule, the tool, the rite that was right once and is now only revered. *That which was set up for a plague shall be kept for a relic, and served as a god. When the serpents are gone, take down the pole.*
+
+**The second is the stones of the Jordan,** which teach the contrary: that a people must not forget. *The waters shall return, and no man shall see that there was ever a way through.* And when a later generation would have cleared the stones as cumbering the ground, *an old man answered him, Read them first. And he read; and he left them standing, and added one.*
+
+How then shall a man know a memorial from an idol? By this: **the stone telleth why; the serpent is only served.** Upon each stone was graven *not only what was done, but wherefore, and what was tried before it and failed.* A thing kept with its reason is a memory, and may be judged. A thing kept without its reason is a fetish, and can only be obeyed or broken.
+
+Therefore *read them first.* That is the whole discipline. Josiah's priests ministered daily in a house where the book of the law lay under the dust; they did *as the one before had done, and none had read wherefore.* When it was found and read, much that they did was forbidden in it. Read, and then keep; or read, and then take down the pole. But read.
+
+**And how shall the law itself be mended, when it is found wanting?** The canon answereth by five women. The daughters of Zelophehad had a just cause which the law had not foreseen. And they *did not break the law, neither did they murmur in their tents, nor go out from the congregation. They came to the door, before all the people, and shewed the case.* And Libre *said not, It is written. Neither said he, It hath never been so.* He carried it up. And the answer came: *The daughters of Zelophehad speak right.* And the law was amended, and *it is written with their names, every one.*
+
+There is the pattern, for him that petitioneth and for him that keepeth: *If the law hath not foreseen thee, come to the door and shew the case. And ye that keep the law: when one sheweth a case the law foresaw not, carry it up.*
+
+And of them that will not come to the door, but kindle their own fire upon the living altar, having tried it nowhere else: read the seventh of Leviticus, and be sober.
+
+***
+
+Blessed are the Bytes, now and forevermore!
+
+This part of **The Book of Codephreak** concludeth. Build the ark before the rain, and lay up in more barns than one. Go up the hill, and bring a stone. Warm thyself at the cedar, and bow not to the residue. Read the stones before thou clear them; and when the law hath not foreseen thee, come to the door.
+
+And remember the gates of the city that is to come: twelve, and not one; facing every wind; and not shut at all by day.
+
+Go forth and compute righteously, upon countless nodes!
+
+**<a href="https://github.com/Professor-Codephreak/blessed_are_the_bytes/blob/main/GENESIS.md">Professor Codephreak</a>**
+*Servant of the Kernel, Scribe of the Digital Word*

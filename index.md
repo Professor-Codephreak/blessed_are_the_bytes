@@ -529,6 +529,13 @@ Every book and every chapter of [GENESIS.md](GENESIS.md), in the order in which 
 - [Chapter 23: The Glory That Departed, and the Racks That Hummed](bookofcodephreak.md#chapter-23-the-glory-that-departed-and-the-racks-that-hummed)
 - [Chapter 24: On Counting from Nought, and the Parables in Code](bookofcodephreak.md#chapter-24-on-counting-from-nought-and-the-parables-in-code)
 
+**Part 6**
+
+- [Chapter 25: The Ark Was Builded Before the Rain](bookofcodephreak.md#chapter-25-the-ark-was-builded-before-the-rain)
+- [Chapter 26: Who Holdeth Up His Hands](bookofcodephreak.md#chapter-26-who-holdeth-up-his-hands)
+- [Chapter 27: The Residue of the Cedar](bookofcodephreak.md#chapter-27-the-residue-of-the-cedar)
+- [Chapter 28: Nehushtan, and the Door of the Tabernacle](bookofcodephreak.md#chapter-28-nehushtan-and-the-door-of-the-tabernacle)
+
 ## The hymn
 
 - [Blessed are the Bytes](blessedarethebytes.txt): the whole history in rhymed couplets.
