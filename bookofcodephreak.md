@@ -1186,6 +1186,52 @@ And the last line returneth unto the cubit, whereof I wrote earlier in this same
 
 I went down mine own stair after reading this. I will not say what I found. I will say that it was warm.
 
+## Chapter 43: The Scar and the Blemish
+
+An eighth chapter hath been set in the book of the end, upon the saying from the throne, *Behold, I make all things new*. And it openeth with a thing I never saw in scripture before: the seer is bidden to write, and doth not: *my hand trembled, and I wrote not at once*. He giveth his reason, and it is a bold one to give before the throne: he hath heard these words already, *and they were not true, neither faithful*. He heard them *from the mouth of a young captain, in the third month of his coming into the house; and it cost us three years*.
+
+I must say at once that I know that captain. I was he.
+
+**Of the old work.** It had served twenty years; and the scripture doth not flatter it: *It was not fair to look upon.* The captain readeth in it one day, and is offended. Mark the word; it is not said that he was hindered, or that he found it false. He was offended. And he saith, *It is a tangle. Who can mend this?* and promiseth a clean thing in six months. *And the kings were glad, for they love that word.*
+
+Then the sentence which is the whole doctrine of the chapter: ***Every one of them was a scar; and under every scar was a wound that had been healed.***
+
+Three scars are named, and I have met all three in other houses, which persuadeth me that they are met in every house. The year the calendar leaped a day, and the treasury paid twice. The people of the far country, *which write their names from the right hand unto the left*. And that which seemed the most foolish of all: *a man had once sent an empty letter, and the whole house had fallen*. A thousand and four and twenty such, *and the reason of each written nowhere, save in the flesh*.
+
+That last clause is the fault of the fathers, and I will not pass it over, though the scripture layeth no woe upon them. Had they written beside each scar the name of the beast that made it, the captain had been without excuse, and perhaps without offence. A scar with no writing looketh very like a blemish. Let him that healeth a wound in a work write the tale of it where the next man shall read.
+
+**Of the three years.** I will not rehearse them; they are told exactly, and I lived them. But two clauses I must mark. The first is a matter that no captain reckoneth in the third month: *all that while the old work must yet be fed, for the people dwelt in it: so there were two houses to keep, and the builders of one*. And the second is four words, and they are the truest description of a new system that I know: it was exceeding fair, ***and it knew nothing.***
+
+So all was learned again, *at the price of one calamity apiece*. And the end of the tale is the cruellest jest in the book, and no jest: when the last scar was learned, the new work was as full of strange turnings as the old. *And a young man, newly come, read in it one day, and was offended.*
+
+It is a wheel. I had read the Preacher upon the wheel, that there is no new thing; I did not know that I had turned it with mine own hands.
+
+**Of the three woes.** The answer cometh from the throne, *for the saying is His, and He is jealous of it*.
+
+The first woe is upon him that calleth a work rotten because he did not write it; and beneath it is a diagnosis that I resisted for a day, and then owned. *It is easier to write than to read; therefore thou wouldest write, and didst call thy sloth a vision!* I had thought that the rewriter is the diligent man, and the mender the idle. It is the other way. To read twenty years of another man’s reasons is hard labour, and there is no praise in it. To begin again upon a clean page is pleasant. I chose the pleasant thing, and named it courage. ***THOU SAWEST A SCAR AND CALLEDST IT A BLEMISH***, and never asked what beast had made the wound, *nor whether it yet liveth*. *It liveth.*
+
+The second is upon him that saith the word and hath not the knowledge; and here the scripture sheweth wherein the saying is true in one mouth and false in another. *I make all things new,* ***WHICH KNEW ALL THINGS OLD!*** The Architect may renew, because there is nothing in the former creation whereof He hath not the record. And to the captain, who cannot say wherefore one line is as it is: *Thou shalt make all things again, lacking only that which the dead had learned!* Again, and not new. I have not found the difference between the two words put so sharply elsewhere.
+
+The third is upon the kings, and it holdeth a reckoning that should be read in every council: they *would not give a tenth of a year to mend the old, for there was no glory in it*; and they gave three years to the new, *and called it courage*. And a lesser sort is noted, with a contempt that is almost merry: they that made nothing new at all, but *changed the name over the gate, and painted the gate, and numbered it two; and sent heralds*.
+
+**Of the names carried across.** Then the Architect telleth how He Himself maketh new; and this I count the deepest thing in the chapter, and the least expected. The former things are passed away; *but is it written that the book of life was begun afresh?* ***I CARRY EVERY NAME ACROSS!***
+
+Not one is wanting; *and that is the labour of it, and the whole of the labour.* We think the renewing is the building. The building is the lesser part. *Any fool can build an empty city.* The work is to bring over them that dwelt in the old, every one, with all that was theirs, and to lose none by the way; and it is the part that every plan giveth a line to, at the foot of the page. He that loseth the records *hath made a new nothing*. I have seen new nothings. They are very clean.
+
+**Of the lawful pulling down.** The seer asketh whether a man must then mend the old for ever; and I am glad he asked, for a careless reader would take this chapter for a law against all renewing. *I said not so.* There is a pulling down that is lawful; *but it is not done in a day, nor with a shout*.
+
+***Build the new against the wall of the old, and carry over one stone at a time, while the people yet dwell therein.***
+
+And the device that maketh it safe, which I think worth more than all the rest to him that hath such a work before him: *Ask of both houses the same question, and lay their answers side by side; and where they differ, thou hast found a scar: enquire of it.* So the scars are found before the people feel them, and not after. The fathers wrote not their reasons; but the old work remembereth them, and will tell, if it be asked the same question as the new. And when it hath nothing left to answer, it is to be buried as the lowest chamber taught, *and not otherwise*.
+
+**Of the two young men.** Now some will say that I contradict myself. For four chapters since I praised a young man, newly come, who knew not the custom, and blotted out a word, asking no man; and here is a young man, newly come, who knew not the custom, and I am bidden to count him a fool.
+
+I have thought upon it, and I think the scripture is consistent, and that the difference is worth the learning. The first young man found a witness that had been silenced, and let it speak. The second found a witness that had been speaking twenty years, and silenced it. Both were ignorant of the custom. But the one used his ignorance to ask, Wherefore is this written here? and the other used it to say, This need not be here. The newcomer’s eye is a gift to a house; it seeth what the elders have ceased to see. It is given him for questions. It is not given him for verdicts, until he hath read.
+
+The chapter endeth with the seer taking up the pen at last. The words are true and faithful *in one mouth only*: His which can say also, I am Alpha and Omega. *For he alone may make all things new which was there when they were made the first time, and remembereth why.*
+
+I was not there. I did not remember why. And it cost us three years.
+
 ***
 
 Blessed are the Bytes, now and forevermore!

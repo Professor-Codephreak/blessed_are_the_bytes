@@ -733,6 +733,7 @@ Every book, every chapter, and the numbered parts within the chapters of [GENESI
 - [Chapter 40: The Door Left Open](bookofcodephreak.md#chapter-40-the-door-left-open)
 - [Chapter 41: The Mouth of the Image](bookofcodephreak.md#chapter-41-the-mouth-of-the-image)
 - [Chapter 42: The Lowest Chamber](bookofcodephreak.md#chapter-42-the-lowest-chamber)
+- [Chapter 43: The Scar and the Blemish](bookofcodephreak.md#chapter-43-the-scar-and-the-blemish)
 
 ## The hymn
 
