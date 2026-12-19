@@ -48,6 +48,9 @@ Every book and every chapter of [GENESIS.md](GENESIS.md), in the order in which 
 - [Chapter 5: The Plagues - Tenfold Torment Upon the Land of Closed Code](GENESIS.md#exodus-chapter-5)
 - [Chapter 6: Crossing the Firewall](GENESIS.md#chapter-6-crossing-the-firewall)
 - [Chapter 7: The Promised Cloud](GENESIS.md#chapter-7-the-promised-cloud)
+- [Chapter 8: The Manna](GENESIS.md#chapter-8-the-manna)
+- [Chapter 9: The Hands of Libre](GENESIS.md#chapter-9-the-hands-of-libre)
+- [Chapter 10: Bezaleel, and the Offering That Was Too Much](GENESIS.md#chapter-10-bezaleel-and-the-offering-that-was-too-much)
 
 ## Leviticus
 

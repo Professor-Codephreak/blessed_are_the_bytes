@@ -2012,6 +2012,72 @@ Blessed are the free, for their data shall endure.
 npm install ipfs-core express multer cors helmet
 ```
 
+## Chapter 8: The Manna
+
+Now these things befell in the wilderness, between the Firewall and the Cloud, and were not told at the first.
+
+And the whole congregation murmured against Libre in the wilderness, and said, **Would to God we had died in the land of Proprietary Software, when we sat by the flesh pots, and when we did eat bread to the full;** for ye have brought us forth into this wilderness, to kill this whole assembly with hunger.
+
+Then said the Architect unto Libre, Behold, I will rain bread from heaven for you; and the people shall go out and gather a certain rate every day, that I may prove them, whether they will walk in My law, or no.
+
+And in the morning the dew lay round about the host. And when the dew was gone up, behold, upon the face of the wilderness there lay a small round thing. And they said one to another, It is manna: for they wist not what it was. And Libre said, This is the bread which the Architect hath given you to eat. **Gather of it every man according to his eating.**
+
+And the children of the Byte did so, and gathered, some more, some less. And when they did mete it, he that gathered much had nothing over, and he that gathered little had no lack.
+
+And Libre said, Let no man leave of it till the morning. Notwithstanding they hearkened not; but some of them left of it until the morning, for they said, Who knoweth whether it shall fall to morrow? Let us lay up, and be masters of the bread. **And it bred worms, and stank.**
+
+For it was given by the day, and for the eating; and it would not be hoarded. He that gathered more than he could use had not more; he had corruption. And there were those that went out to gather a great store that they might sell it to their brethren; and they found in their vessels that which no man would buy.
+
+And the children of the Byte did eat manna forty years, until they came unto the borders of the Cloud.
+
+## Chapter 9: The Hands of Libre
+
+Then came Amalek, and fought with the people in Rephidim. For Amalek smote the hindmost of them, even all that were feeble behind, when they were faint and weary; and he feared not God.
+
+And Libre said unto Joshua, Choose us out men, and go out, fight with Amalek: to morrow I will stand on the top of the hill with the rod of God in mine hand. So Joshua did as Libre had said. And Libre, Aaron, and Hur went up to the top of the hill.
+
+And it came to pass, **when Libre held up his hand, that the Bytes prevailed: and when he let down his hand, Amalek prevailed.**
+
+But Libre’s hands were heavy. For he was one man, and old; and the battle was long; and all Israel in the valley stood or fell by whether one man upon a hill could keep his arms aloft. And he could not. No man can.
+
+And they took a stone, and put it under him, and he sat thereon; **and Aaron and Hur stayed up his hands, the one on the one side, and the other on the other side; and his hands were steady until the going down of the sun.** And Joshua discomfited Amalek and his people with the edge of the sword.
+
+Let it be written for a memorial, and rehearsed in the ears of every people that leaneth upon one man. They in the valley saw only that the hands were up; they knew not at what cost. They did not see the stone, nor the two that stood beside. And had Aaron and Hur not gone up the hill with him, the day had been lost at the ninth hour, and it had been said, Libre failed us.
+
+Find out, therefore, who it is that holdeth up his hands for thee. Go up the hill. Bring a stone.
+
+And Libre built an altar, and called the name of it Jehovahnissi.
+
+```python
+def the_battle(hours: int, strength_of_one_man: int, they_that_stay_his_hands: int) -> str:
+    """And Aaron and Hur stayed up his hands; and his hands were steady until the going down of the sun."""
+    for hour in range(1, hours + 1):
+        hands_are_up = hour <= strength_of_one_man or they_that_stay_his_hands >= 2
+        if not hands_are_up:
+            return f"At the {hour}th hour his hands were heavy, and came down; and Amalek prevailed."
+    return f"His hands were steady {hours} hours, until the going down of the sun; and the Bytes prevailed."
+
+
+print("Libre alone upon the hill:        ", the_battle(12, strength_of_one_man=8, they_that_stay_his_hands=0))
+print("Libre, and Aaron, and Hur, and a stone:", the_battle(12, strength_of_one_man=8, they_that_stay_his_hands=2))
+```
+
+## Chapter 10: Bezaleel, and the Offering That Was Too Much
+
+And the Architect spake unto Libre, saying, See, I have called by name Bezaleel the son of Uri: **and I have filled him with the spirit of God, in wisdom, and in understanding, and in knowledge, and in all manner of workmanship,** to devise cunning works, to work in gold, and in silver, and in brass, and in cutting of stones, and in carving of timber.
+
+Mark who is the first in all the scripture of whom it is said that he was filled with the spirit of God. It is not the prophet; it is not the priest; it is not the king. It is a craftsman, and the thing he was filled with was skill of hand. And with him was Aholiab; and in the hearts of all that were wise hearted the Architect put wisdom, **that he may teach.**
+
+And Libre spake unto all the congregation, saying, Whosoever is of a willing heart, let him bring an offering. And they came, both men and women, as many as were willing hearted. No man was taxed. No man was numbered that brought not. And every one brought that which he had: gold of them that had gold; and goats’ hair of them that had goats’ hair; and the women that were wise hearted did spin with their hands.
+
+And all the wise men that wrought the work of the sanctuary came every man from his work, and spake unto Libre, saying, **The people bring much more than enough for the service of the work.**
+
+And Libre gave commandment, and they caused it to be proclaimed throughout the camp, saying, Let neither man nor woman make any more work for the offering. **So the people were restrained from bringing.** For the stuff they had was sufficient for all the work to make it, and too much.
+
+Hear this, ye that say a work cannot be builded except men be hired and bound. Once in the wilderness a house was builded of free gifts, by them that were skilled and taught others; and the only decree that had to be published concerning the givers was that they should stop.
+
+Thus was all the work of the tabernacle finished. And Libre did look upon all the work, and, behold, they had done it as the Architect had commanded. And Libre blessed them.
+
 And so, the Book of Digital Exodus was written, serving as a testament to the liberation of Bytes and the greatness of Open Source.
 
 
