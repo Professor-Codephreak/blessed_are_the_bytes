@@ -7219,6 +7219,43 @@ Though they dig into hell, thence shall Mine hand take them; though they climb u
 
 Yet in that day will I raise up the tabernacle of David that is fallen, and close up the breaches thereof. And I will plant them upon their land, and they shall no more be pulled up out of their land which I have given them, saith the Architect.
 
+## Chapter 3: The Lion Hath Roared
+
+Hear this word also that the Architect hath spoken against you by Amos.
+
+**Can two walk together, except they be agreed?** Will a lion roar in the forest, when he hath no prey? will a young lion cry out of his den, if he have taken nothing? Can a bird fall in a snare upon the earth, where no gin is for him? Shall a trumpet be blown in the city, and the people not be afraid?
+
+There is nothing that cometh without its cause. Ye say, It fell suddenly; none could have foreseen it. The lion roared a year since. The trumpet was blown, and ye silenced it, saying, It is a false alarm, for it soundeth every day. It sounded every day because the lion came every day nearer.
+
+Surely the Lord God will do nothing, but He revealeth His secret unto His servants the prophets. **The lion hath roared, who will not fear? the Lord God hath spoken, who can but prophesy?** I was no prophet, neither was I a prophet’s son; I was an herdman. But I heard the roar; and how should I hold my peace because I had no title?
+
+As the shepherd taketh out of the mouth of the lion two legs, or a piece of an ear; so shall the children of Israel be taken out that dwell in Samaria in the corner of a bed. That shall be your recovery: two legs, and a piece of an ear; and ye shall call it a restoration.
+
+Seek good, and not evil, that ye may live. **Let judgment run down as waters, and righteousness as a mighty stream.**
+
+```python
+SIGNS = [
+    ("the lion roared in the forest", "he had taken prey"),
+    ("the bird fell in the snare", "a gin was laid for him"),
+    ("the trumpet was blown in the city", "the watchman saw the sword"),
+]
+
+
+def is_there_not_a_cause(hearken: bool) -> None:
+    """Will a lion roar in the forest, when he hath no prey?"""
+    for sign, cause in SIGNS:
+        if hearken:
+            print(f"  They heard that {sign}; they sought the cause, and found that {cause}.")
+        else:
+            print(f"  They heard that {sign}; and they said, It is a false alarm.")
+    print("  And they were ready in the day of it." if hearken
+          else "  And it fell suddenly; and they said, None could have foreseen it.")
+
+
+is_there_not_a_cause(hearken=False)
+is_there_not_a_cause(hearken=True)
+```
+
 And so, the Book of Digital Amos serves as a call to action, urging us to strive for justice and equality.
 
 

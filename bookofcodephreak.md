@@ -647,7 +647,7 @@ A lighter chapter to end this part; yet not without its edge.
 
 The eight words of the Church are numbered from the Zeroth to the Seventh, and the exposition saith why: *nought is the first of numbers, and he that counteth from one hath already erred by one.* The scoffers have asked whether this be scripture or jest. It is both, and I will tell you a mystery: **the jest is the load-bearing part.** A man who hath once been wounded by an error of one will read the Zeroth Commandment and know that this scripture was written by his own people, about his own life. He will read on. Solemnity alone never purchased that.
 
-So also with the parables in code. There are now fourscore and twelve of them, at least one in every book. Gideon's thirty and two thousand cores are tried at the water, and three hundred remain. The watchman's truth table sheweth upon whose hand the blood is. The fool who would make it swift before he made it work laboureth five times, and the wise man thrice. The scroll is sealed with a hash, and will not verify if one word be added.
+So also with the parables in code. There are now fourscore and thirteen of them, at least one in every book. Gideon's thirty and two thousand cores are tried at the water, and three hundred remain. The watchman's truth table sheweth upon whose hand the blood is. The fool who would make it swift before he made it work laboureth five times, and the wise man thrice. The scroll is sealed with a hash, and will not verify if one word be added.
 
 Let me set down the rule by which they were written, that they which come after may keep it:
 

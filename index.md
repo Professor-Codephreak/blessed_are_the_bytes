@@ -374,6 +374,7 @@ Every book and every chapter of [GENESIS.md](GENESIS.md), in the order in which 
 
 - [Chapter 1: The Burden of Inequality](GENESIS.md#chapter-1-the-burden-of-inequality)
 - [Chapter 2: The Vision of the Plumb Line](GENESIS.md#chapter-2-the-vision-of-the-plumb-line)
+- [Chapter 3: The Lion Hath Roared](GENESIS.md#chapter-3-the-lion-hath-roared)
 
 ## Obadiah
 
