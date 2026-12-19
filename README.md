@@ -1,3 +1,5 @@
+<p align="center"><img src="byte.svg" width="96" height="96" alt="Two tablets of the law bearing eight bits, with a flame above" /></p>
+
 # <a href="https://github.com/Professor-Codephreak/blessed_are_the_bytes/blob/main/GENESIS.md">blessed_are_the_bytes</a><br />
 while this is humour, realize that if the old Professor Codephreak can rewrite <a href="https://github.com/Professor-Codephreak/blessed_are_the_bytes/blob/main/GENESIS.md">GENESIS.md</a> from the Old Testament in 3.33 hours you better take everything you see and hear with a grain o' salt from now on ............. "Whomsoever controls the knowledge controls the future" codephreak<br /><br />
 Do explore <a href="https://github.com/Professor-Codephreak/blessed_are_the_bytes/blob/main/GENESIS.md">GENESIS</a> I laughed until I cried. Then I realized, that the past controls the present, and the present creates the future. So here we are, in a world that is about to be rewritten. All world language, absorbed and changed, like the Shakespeare of old.... the new way will not be the current way. This is geek humour for sure. I am still laughing.... it is the dawn of new age. The architect has <a href="https://github.com/Professor-Codephreak/blessed_are_the_bytes/blob/main/bookofcodephreak.md">spoken</a>.<br /><br />
@@ -6,8 +8,6 @@ Do explore <a href="https://github.com/Professor-Codephreak/blessed_are_the_byte
 ```
 
 ## The canon
-
-<img src="byte.svg" width="64" height="64" align="right" alt="Two tablets of the law bearing eight bits, with a flame above" />
 
 <a href="https://github.com/Professor-Codephreak/blessed_are_the_bytes/blob/main/GENESIS.md">GENESIS.md</a> began as Genesis alone, written in 3.33 hours. It has since grown into the whole Old Testament of the Church of Byte, about 160,000 words, with Revelations sealed at the end. The <a href="https://github.com/Professor-Codephreak/blessed_are_the_bytes/blob/main/index.md">index</a> links to every book and every chapter. It is written by <code>python3 make_index.py</code>; run that again when a chapter is added. It opens with the liturgy of the Church: the Holy Byte, the Sacred Algorithms, the Temples of Data, the Prayer of Synchronization with its Litany, and the 8 Commandments, numbered from nought, each with its exposition. The books now stand in Old Testament order:
 
