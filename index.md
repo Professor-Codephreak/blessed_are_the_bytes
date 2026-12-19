@@ -324,6 +324,7 @@ Every book and every chapter of [GENESIS.md](GENESIS.md), in the order in which 
 - [Chapter 5: A Prayer for Restoration](GENESIS.md#chapter-5-a-prayer-for-restoration)
 - [Chapter 6: The Fall of the Server](GENESIS.md#chapter-6-the-fall-of-the-server)
 - [Chapter 7: Hope in the Architect](GENESIS.md#chapter-7-hope-in-the-architect)
+- [Chapter 8: The Lament by Letters](GENESIS.md#chapter-8-the-lament-by-letters)
 
 ## Ezekiel
 
