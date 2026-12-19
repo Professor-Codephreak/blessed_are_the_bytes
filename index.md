@@ -356,10 +356,10 @@ Every book and every chapter of [GENESIS.md](GENESIS.md), in the order in which 
 - [Chapter 6: The Fall of the Server](GENESIS.md#chapter-6-the-fall-of-the-server)
 - [Chapter 7: Hope in the Architect](GENESIS.md#chapter-7-hope-in-the-architect)
 - [Chapter 8: The Lament by Letters](GENESIS.md#chapter-8-the-lament-by-letters)
-- [Chapter 9: We Have Drunken Our Water for Money](GENESIS.md#chapter-9-we-have-drunken-our-water-for-money)
-- [Chapter 10: Thy Prophets Have Seen Vain Things](GENESIS.md#chapter-10-thy-prophets-have-seen-vain-things)
+- [Chapter 9: The Well That Was Walled](GENESIS.md#chapter-9-the-well-that-was-walled)
+- [Chapter 10: They That Prophesied According to Their Hire](GENESIS.md#chapter-10-they-that-prophesied-according-to-their-hire)
 - [Chapter 11: The Architect Answereth Out of the Fire](GENESIS.md#chapter-11-the-architect-answereth-out-of-the-fire)
-- [Chapter 12: Let Us Search and Try Our Ways](GENESIS.md#chapter-12-let-us-search-and-try-our-ways)
+- [Chapter 12: They Mourned as Men That Build](GENESIS.md#chapter-12-they-mourned-as-men-that-build)
 
 ## Ezekiel
 

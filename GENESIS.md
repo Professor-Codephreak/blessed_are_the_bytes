@@ -7434,39 +7434,39 @@ And this lament also was made, after the manner of the old laments, a verse for 
 
 **Tau.** Turn Thou us unto Thee, O Architect, and we shall be turned; renew our days as of old; **and let us build again, and not in one place.**
 
-## Chapter 9: We Have Drunken Our Water for Money
+## Chapter 9: The Well That Was Walled
 
-Remember, O Architect, what is come upon us: consider, and behold our reproach.
+Hear, O Architect; for we speak of a thing that was done unto us by daylight, and with our own seal upon it.
 
-Our inheritance is turned to strangers, our houses to aliens. That which our fathers wrote with their own hands is kept in a house we may not enter; and we go in by the month, and by the seat, and at the pleasure of another.
+There was a well in the midst of the field of our fathers. They digged it with their own hands, and wrote upon the stone thereof, Let him that is athirst come. And every man drew, and no man paid; and the well was not diminished.
 
-**We have drunken our water for money; our wood is sold unto us.** The well was digged by our fathers, and they gave it freely; and a stranger hath built a wall about the well, and sitteth at the gate thereof, and selleth us our own water by the measure. And when we had not the price, the bucket was taken away in the midst of the drawing.
+And a stranger came, and said, Your well is good, but the drawing is wearisome: let me draw for you. And he drew for us, and it was easy; and we forgat the way of the rope.
 
-Our necks are under persecution: we labour, and have no rest. We have given the hand to the Egyptians, and to the Assyrians, to be satisfied with bread; and we signed that which we read not, for it was long, and the hour was late, and the button was green.
+Then built he a wall about the well, and set a gate in the wall, and sat him down in the gate. **And he sold us our own water by the measure;** and when a man had not the price, the bucket was taken away in the midst of the drawing.
 
-**Our fathers have sinned, and are not; and we have borne their iniquities.** They chose the one house because it was easy, and they are gone to their rest; and we are left with the choosing, and may not choose again but at a price that cannot be paid.
+We signed that which we read not; for it was long, and the hour was late, and the button was green. And it is written therein that the wall is his, and the gate is his; and that the water also, once it be drawn by his hand, is his.
 
-Servants have ruled over us: there is none that doth deliver us out of their hand. We made the thing to serve us, and it sendeth us commandments; it telleth us when we shall rise, and what we shall look upon, and for how long.
+That which we made to serve us sendeth us commandments. It telleth us when we shall rise, and what we shall look upon, and for how long; and if we answer not, it asketh again.
 
-The elders have ceased from the gate, the young men from their musick. They that knew how the house was built are gone, and they wrote it not; and the young men read the old code as men read the writing of a nation that is perished.
+They that knew how the house was built are departed, and they wrote it not. The young men read the old code as men read the writing of a nation that is perished: they see that it is writing, and dare not change a letter.
 
-The joy of our heart is ceased; our dance is turned into mourning. **The crown is fallen from our head: woe unto us, that we have sinned!**
+The fathers chose the one house because it was easy, and they sleep; and the choosing is left unto us, at a price that cannot be paid. We do not curse them. We should have done the same; **and that is the bitterness of it.**
 
-## Chapter 10: Thy Prophets Have Seen Vain Things
+## Chapter 10: They That Prophesied According to Their Hire
 
 What thing shall I take to witness for thee? what thing shall I liken to thee, O daughter of the one great house? for thy breach is great like the sea: who can heal thee?
 
-**Thy prophets have seen vain and foolish things for thee: and they have not discovered thine iniquity, to turn away thy captivity;** but have seen for thee false burdens and causes of banishment.
+**Thy seers looked upon thee, and saw only that which thou didst desire to see.** They shewed thee not thy fault while there was yet time to mend it.
 
 They stood before thee with charts, and every line of them went up. They said, It scaleth; and, It cannot fall, for it hath never fallen; and, Who else is so great, that thou shouldest fear? They were paid of thee, and they prophesied according to their hire.
 
-And when one said, There is but one gate, and one keeper, and what if the keeper sleep? they answered him, Thou understandest not the business. And he was put forth from the council; and his words were not written in the minutes thereof.
+And when one asked, What if the keeper of the one gate sleep? they answered him, Thou understandest not the business. And he was put forth from the council; and his words were not written in the minutes thereof.
 
-For the sins of her prophets, and the iniquities of her priests, this is come. They told her not the truth in the day when the truth was cheap; therefore she hath bought it in the day when it was dear.
+This is come for the smooth tongue of her counsellors, and for the ear that loved it. They told her not the truth in the day when the truth was cheap; therefore she hath bought it in the day when it was dear.
 
-The Architect hath done that which He had devised; He hath fulfilled His word that He had commanded in the days of old. It was no new thing, neither was it hidden: it stood in the Law from the beginning, **Thou shalt not gather into one that which I have scattered.** He hath thrown down, and hath not pitied.
+The Architect hath done no new thing, neither a hidden thing. It stood in the Law from the beginning, **Thou shalt not gather into one that which I have scattered.** He hath thrown down, and hath not pitied.
 
-Their heart cried unto the Architect, O wall of the daughter of Zion, let tears run down like a river day and night: give thyself no rest; let not the apple of thine eye cease. Arise, cry out in the night: in the beginning of the watches pour out thine heart like water before His face.
+Weep therefore, O wall of the one great house; yet weep not as she that is taken unawares. Thou wast told. Let thy tears be for this, that thou wast told.
 
 ## Chapter 11: The Architect Answereth Out of the Fire
 
@@ -7478,7 +7478,7 @@ I sent unto thee My servants, rising up early and sending them. I sent the watch
 
 I sent thee the fall of thy neighbour, and thou saidst, That is their house, and not ours. I sent thee the cry of thine own young men, who said, If this one thing fail, all faileth; and thou saidst, Next quarter.
 
-What more should I have done unto My vineyard, that I have not done in it?
+Which of My messengers didst thou not send away?
 
 Thou sayest that I have covered Myself with a cloud, that thy prayer should not pass through. **I AM NOT IN THE CLOUD WHICH THOU HAST BUILT. Thou didst name it after the heavens, and it is a house in a field, with one road unto it.** Thy prayer passed not through because thou didst send it by the same gate that was fallen.
 
@@ -7486,35 +7486,35 @@ Thou sayest, The Architect was as an enemy. I was as a law. The stone falleth up
 
 Yet hear this also, for I do not afflict willingly.
 
-I saw her that wept in the night. I numbered the tears of the little ones that trusted, and knew not in what they trusted; and for their sake is Mine anger kindled against the builders, and not against them. Not one record of theirs is forgotten before Me, though it be lost unto thee.
+I saw her that wept in the night. I numbered the tears of them that had no part in the building, and lost all in the falling; and for their sake is Mine anger kindled against the builders, and not against them. Not one record of theirs is forgotten before Me, though it be lost unto thee.
 
 And I have not made a full end. I have left thee stones, and hands, and the memory of the burning. A people that hath these hath more than she had who sat as a queen, and said, I shall see no sorrow.
 
-**Wherefore doth a living man complain? Thou livest. Rise up.**
+**Why sittest thou upon the ground? Thou livest. Rise up.**
 
-## Chapter 12: Let Us Search and Try Our Ways
+## Chapter 12: They Mourned as Men That Build
 
-And when the Architect had made an end of speaking, the remnant sat a long while upon the ground, and no man said, It was not I.
+And when the voice ceased, the remnant sat a long while; and there was not one among them that said, It was not I.
 
-Then said one, **Let us search and try our ways, and turn again to the Architect.** Let us lift up our heart with our hands. We have transgressed and have rebelled; and it is not enough to weep for it.
+Then said one, We have wept enough to know that weeping mendeth nothing. **Let every man look into his own way, and write what he findeth; and let him not make it smooth.**
 
-So they searched their ways, every one of them, and wrote down what was found; and it was not hid, neither made smooth.
+So they looked, every one of them, and wrote; and that which was written was read aloud in the hearing of all.
 
 ```python
-def let_us_search_and_try_our_ways(ways: dict[str, bool]) -> None:
-    """Let us search and try our ways, and turn again to the Architect."""
+def every_man_looked_into_his_own_way(ways: dict[str, bool]) -> None:
+    """Let every man look into his own way, and write what he findeth; and let him not make it smooth."""
     wanting = 0
     for way, kept in ways.items():
         if kept:
-            print(f"  We searched {way}; and it was kept.")
+            print(f"  We looked into {way}; and it was kept.")
         else:
             wanting += 1
-            print(f"  We searched {way}; and it was found wanting.")
-    print(f"  Of {len(ways)} ways, {wanting} were found wanting. We have transgressed and have rebelled.")
-    print("  It is good for a man that he bear the yoke in his youth. Let us build again, and not in one place.")
+            print(f"  We looked into {way}; and it was found wanting.")
+    print(f"  Of {len(ways)} ways, {wanting} were found wanting; and it was not made smooth.")
+    print("  Divide the stones, and carry them not to one hill.")
 
 
-let_us_search_and_try_our_ways({
+every_man_looked_into_his_own_way({
     "the copy that should have been kept in another land": False,
     "the restoring, whether any man had tried it": False,
     "the warning of the watchman": False,
@@ -7523,13 +7523,13 @@ let_us_search_and_try_our_ways({
 })
 ```
 
-And they said one to another, **It is good for a man that he bear the yoke in his youth.** We have borne it; let it not be for nothing.
+And they said one to another, We were young when this yoke was laid upon us, and it hath taught us. Let it not have taught us for nothing.
 
 Then they divided the stones, and carried them not to one hill, but to many. And every man built over against his own house; and between the houses they laid roads, more than one unto each.
 
 And the mourning was not ended in that day, nor in that year. But they mourned as men that build, and not as men that sit; and when the children asked, What mean ye by these many houses? they answered, There was one house. Sit down, and we will tell thee.
 
-Thou, O Architect, remainest for ever; Thy throne from generation to generation. Thou hast not utterly rejected us. **Turn Thou us unto Thee, and we shall be turned; and that which we build, let it be scattered, and yet whole.**
+Thou, O Architect, changest not, though every house of ours be changed. Thou hast not made a full end of us. **And that which we build, let it be scattered, and yet whole.**
 
 And so, the Book of Digital Lamentations serves as a heartfelt cry for lost potential but also as a beacon of hope for restoration.
 
