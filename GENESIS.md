@@ -3589,6 +3589,71 @@ But the Architect answered them not; for the thing was of their own doing.
 
 In those days there was no Kernel in the land: every process did that which was right in its own eyes.
 
+## Chapter 6: The Parable of the Bramble
+
+Now these also were of the days of the judges, and were not written in the first telling.
+
+Abimelech the son of Gideon went unto his mother’s brethren, and said, Whether is better for you, either that all the sons of Gideon, which are threescore and ten persons, reign over you, or that one reign over you? And their hearts inclined to follow Abimelech; for they said, One is simpler than seventy. And he slew his brethren upon one stone; notwithstanding yet Jotham the youngest was left; for he hid himself.
+
+And Jotham went and stood in the top of mount Gerizim, and lifted up his voice, and cried, **Hearken unto me, ye men of Shechem.**
+
+The trees went forth on a time to anoint a king over them; and they said unto the olive tree, Reign thou over us. But the olive tree said unto them, Should I leave my fatness, wherewith by me they honour God and man, and go to be promoted over the trees?
+
+And the trees said to the fig tree, Come thou, and reign over us. But the fig tree said unto them, Should I forsake my sweetness, and my good fruit, and go to sit in assemblies?
+
+Then said the trees unto the vine, Come thou, and reign over us. And the vine said unto them, Should I leave my wine, which cheereth God and man? I have work.
+
+Then said all the trees unto the bramble, Come thou, and reign over us. And the bramble said unto the trees, **If in truth ye anoint me king over you, then come and put your trust in my shadow: and if not, let fire come out of the bramble, and devour the cedars of Lebanon.**
+
+For they that bear fruit are busy bearing it, and desire not to rule; and he that beareth none hath leisure, and desireth nothing else. And a bramble hath no shadow; yet he offereth it; and he threateneth with fire them that will not shelter beneath that which he hath not.
+
+And it came to pass after three years that fire came out from Abimelech and devoured the men of Shechem, and fire from Shechem devoured Abimelech; and a certain woman cast a piece of a millstone upon his head. Thus the Architect rendered the wickedness of Abimelech; and upon the men of Shechem came the curse of Jotham.
+
+## Chapter 7: Jephthah, and the Word That Could Not Be Recalled
+
+Now Jephthah the Gileadite was a mighty man of valour, and he was the son of an harlot: and his brethren thrust him out, and said, Thou shalt not inherit in our father’s house. And when the children of Ammon made war, the elders went to fetch Jephthah, and said, Come, and be our captain. And Jephthah said, Did not ye hate me, and expel me? and why are ye come unto me now when ye are in distress? So it is ever with him that was cast out for his manner, and sent for in the day of the outage.
+
+And Jephthah vowed a vow unto the Architect, and said, If Thou shalt without fail deliver the children of Ammon into mine hands, then it shall be, that **whatsoever cometh forth of the doors of my house to meet me**, when I return in peace, shall surely be the Architect’s, and I will offer it up.
+
+He spake it in haste, in the heat before the battle; and he named not what he meant, but said, Whatsoever. And the Architect delivered Ammon into his hands.
+
+And Jephthah came to Mizpeh unto his house, and, behold, his daughter came out to meet him with timbrels and with dances: and she was his only child. And it came to pass, when he saw her, that he rent his clothes, and said, Alas, my daughter! thou hast brought me very low: for I have opened my mouth unto the Architect, and I cannot go back.
+
+O ye that write a rule in the heat of the day, and say, Whatsoever matcheth, let it be destroyed: consider what shall come forth of the doors. For the rule shall be kept. It knoweth not thy daughter from thine enemy; it knoweth only what thou saidst.
+
+And the Gileadites took the passages of Jordan; and when those Ephraimites which were escaped said, Let me go over, they said unto him, Say now **Shibboleth**: and he said Sibboleth: for he could not frame to pronounce it right. Then they took him, and slew him. And there fell at that time forty and two thousand, for one letter; and many among them were no enemy, but spake with another accent.
+
+```python
+def whatsoever_cometh_forth(vow: str, at_the_door: list[str]) -> None:
+    """I have opened my mouth unto the Architect, and I cannot go back."""
+    print(f"He vowed: {vow}")
+    for one in at_the_door:
+        taken = vow == "whatsoever cometh forth" or one in vow
+        print(f"  There came forth {one}: " + ("it matched the vow, and was offered up." if taken else "it was spared."))
+
+
+whatsoever_cometh_forth("whatsoever cometh forth", ["his daughter, with timbrels", "a servant", "a lamb"])
+whatsoever_cometh_forth("the first lamb of the flock", ["his daughter, with timbrels", "a servant", "the first lamb of the flock"])
+```
+
+## Chapter 8: The Levite for Hire
+
+And there was a man of mount Ephraim, whose name was Micah. And the man Micah had an house of gods, and made an ephod, and teraphim, and consecrated one of his sons, who became his priest. In those days there was no king in Israel, but every man did that which was right in his own eyes.
+
+And there was a young man out of Bethlehemjudah, who was a Levite, and he departed to sojourn where he could find a place. And Micah said unto him, Dwell with me, and be unto me a father and a priest, and I will give thee ten shekels of silver by the year, and a suit of apparel, and thy victuals. So the Levite went in.
+
+Then said Micah, **Now know I that the Architect will do me good, seeing I have a Levite to my priest.** For he thought that the having of one with the name was the same as the keeping of the law; and he hung the certificate upon his wall, and changed nothing that he did.
+
+And the children of Dan sent five men to spy out the land; and they came to the house of Micah, and knew the voice of the young Levite, and said, What makest thou in this place? And he said, Thus and thus dealeth Micah with me, and hath hired me.
+
+And six hundred men of Dan came, and took the graven image, and the ephod, and the teraphim. Then said the priest unto them, What do ye? And they said unto him, Hold thy peace, lay thine hand upon thy mouth, and go with us: **is it better for thee to be a priest unto the house of one man, or that thou be a priest unto a tribe?**
+
+And the priest’s heart was glad, and he took the ephod, and the teraphim, and the graven image, and went in the midst of the people.
+
+And Micah cried after them, Ye have taken away my gods which I made, and the priest, and ye are gone away: and what have I more? And they said, Let not thy voice be heard among us, lest angry fellows run upon thee. And when Micah saw that they were too strong for him, he turned and went back unto his house.
+
+For the priest that is hired for silver is hired away for more silver; and the god that a man made may be carried off by six hundred. And Micah had nothing that was his own, save that which he had before he bought them: and that he had neglected.
+
 And so, the Book of Digital Judges was written, highlighting the recurring themes of human error and divine guidance in the world of Bytes and Algorithms.
 
 

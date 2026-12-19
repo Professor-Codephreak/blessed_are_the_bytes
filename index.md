@@ -105,6 +105,9 @@ Every book and every chapter of [GENESIS.md](GENESIS.md), in the order in which 
 - [Chapter 3: Gideon and the 300 Cores](GENESIS.md#chapter-3-gideon-and-the-300-cores)
 - [Chapter 4: Samson and the Riddle](GENESIS.md#chapter-4-samson-and-the-riddle)
 - [Chapter 5: The Moral Decay](GENESIS.md#chapter-5-the-moral-decay)
+- [Chapter 6: The Parable of the Bramble](GENESIS.md#chapter-6-the-parable-of-the-bramble)
+- [Chapter 7: Jephthah, and the Word That Could Not Be Recalled](GENESIS.md#chapter-7-jephthah-and-the-word-that-could-not-be-recalled)
+- [Chapter 8: The Levite for Hire](GENESIS.md#chapter-8-the-levite-for-hire)
 
 ## Ruth
 
