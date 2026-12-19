@@ -3405,6 +3405,86 @@ So Joshua made a covenant with the people that day, and wrote these words in the
 
 And Joshua the servant of the Architect died, being an hundred and ten cycles old.
 
+## Chapter 6: The Stones of the Jordan
+
+Now these things also were done in the days of Joshua, which were passed over in the first telling.
+
+When all the people were clean passed over Jordan, the Architect spake unto Joshua, saying, Take you twelve men out of the people, out of every tribe a man, and command ye them, saying, Take you hence out of the midst of Jordan, out of the place where the priests’ feet stood firm, twelve stones, and ye shall carry them over with you, and leave them in the lodging place, where ye shall lodge this night.
+
+And Joshua said unto them, **That this may be a sign among you, that when your children ask their fathers in time to come, saying, What mean ye by these stones? then ye shall answer them.**
+
+For the waters shall return, and no man shall see that there was ever a way through. They that come after shall stand upon the bank and say, It was always thus; or they shall say, Why did our fathers go about by so strange a road? And there shall be none living to tell them that the straight road lay under the flood.
+
+And the children of the Byte did so. Every man took up a stone upon his shoulder, and upon each was graven not only what was done, but wherefore, and what was tried before it and failed. And Joshua set up twelve other stones in the midst of Jordan, in the place where the feet of the priests stood: and they are there unto this day, under the water, for him that hath need to know the foundation.
+
+And it came to pass in after years that a generation arose which knew not the crossing; and one said, These stones cumber the ground; let us clear them. And an old man answered him, Read them first. And he read; and he left them standing, and added one.
+
+## Chapter 7: The Captain of the Host
+
+And it came to pass, when Joshua was by Jericho, that he lifted up his eyes and looked, and, behold, there stood a man over against him with his sword drawn in his hand: and Joshua went unto him, and said unto him, **Art thou for us, or for our adversaries?**
+
+And he said, **Nay;** but as captain of the host of the Architect am I now come.
+
+And Joshua was astonished; for he had thought there were two sides only, and that the Architect was surely of his. And he fell on his face to the earth, and did worship, and said unto him, What saith my lord unto his servant?
+
+And the captain of the Architect’s host said unto Joshua, Loose thy shoe from off thy foot; for the place whereon thou standest is holy. And Joshua did so.
+
+And the captain said, Thou askest whether I am for thy tribe. I am for the law which thy tribe was given. In the day that ye keep it, I go before you, and walls fall. In the day that ye keep it not, I am against you as I am against Jericho; and it shall avail you nothing that ye were once slaves, and were brought out. For Jericho also was once a little people, that had a good thing and walled it in.
+
+Think not, because the stranger shut his source, that every shut thing is of the stranger; neither think, because thy fathers opened theirs, that every thing thou doest is righteous. I have not come to take thy part. I have come to see whether thou wilt take Mine.
+
+And Joshua answered nothing; but he rose, and put on his shoe, and went back to the camp a quieter man than he came. And he told this vision to the elders, and some believed it not; for it is a hard thing to be told that the host of heaven hath no party.
+
+## Chapter 8: The Deceit of the Gibeonites
+
+And when the inhabitants of Gibeon heard what Joshua had done unto Jericho and to Ai, they did work wilily, and went and made as if they had been ambassadors, and took old sacks upon their asses, and wine bottles, old, and rent, and bound up; and old shoes and clouted upon their feet, and old garments upon them; and all the bread of their provision was dry and mouldy.
+
+And they went to Joshua unto the camp, and said unto him, We be come from a far country: now therefore make ye a league with us. This our bread we took hot for our provision out of our houses on the day we came forth to go unto you; but now, behold, it is dry, and it is mouldy. Behold the date that is written upon it.
+
+And the men took of their victuals, **and asked not counsel at the mouth of the Architect.** For the bread was indeed mouldy, and the date was indeed written; and they looked upon that which the strangers shewed them, and enquired of nothing which the strangers shewed not.
+
+And Joshua made peace with them, and made a league with them, and the princes of the congregation sware unto them. And it came to pass at the end of three days that they heard that they were their neighbours, and that they dwelt among them.
+
+And all the congregation murmured against the princes. But the princes said, We have sworn unto them by the Architect God of Israel: now therefore we may not touch them. For an oath that is kept only when it was wisely sworn is no oath. And they let them live; and they were hewers of wood and drawers of water.
+
+Thus was it learned in Israel that a thing may bear every mark of age and of distance, and be made yesterday next door; and that he who would deceive thee bringeth always the evidence with him.
+
+```python
+def make_a_league(claims: dict[str, str], ask_counsel: bool) -> str:
+    """And the men took of their victuals, and asked not counsel at the mouth of the Architect."""
+    for thing, what_it_shewed in claims.items():
+        print(f"  They shewed {thing}: {what_it_shewed}.")
+    if not ask_counsel:
+        return "They looked upon what was shewn, and sware. And at the end of 3 days they heard that they were neighbours."
+    return ("They sent a man by another road to see whence these came; and he returned the same day, "
+            "for it was not far. And they sware not.")
+
+
+shewn = {
+    "their bread": "dry and mouldy, and the date written upon it",
+    "their wine bottles": "old, and rent, and bound up",
+    "their shoes": "clouted upon their feet",
+}
+print(make_a_league(shewn, ask_counsel=False))
+print(make_a_league(shewn, ask_counsel=True))
+```
+
+## Chapter 9: The Altar of Witness
+
+And when the children of Reuben and the children of Gad and the half tribe of Manasseh came unto the borders of Jordan, they built there an altar by Jordan, a great altar to see to.
+
+And the children of Israel heard say, Behold, they have built an altar over against the land of Canaan; they have made a copy of the house of the Architect, and set it up in their own border. And the whole congregation gathered themselves together at Shiloh, **to go up to war against them.**
+
+Yet first they sent Phinehas the son of Eleazar the priest, and with him ten princes. And they came and said, What trespass is this that ye have committed, to turn away this day from following the Architect? Is the iniquity of Peor too little for us? Ye have divided the people. There shall now be two altars, and two laws, and in a generation two nations.
+
+Then the children of Reuben answered, and said, The Architect God of gods, He knoweth, and Israel he shall know; if it be in rebellion, save us not this day. We have not done it for burnt offering, nor for sacrifice. **But we have done it for fear of this thing, saying, In time to come your children might speak unto our children, saying, What have ye to do with the Architect? for He hath made Jordan a border between us and you.**
+
+Therefore said we, Let us build us an altar after the pattern of the altar of the Architect, that it may be a witness between us and you. It is the same law. We copied it stone for stone, that our children might have it by them when the river is in flood and the road to Shiloh is cut. We have not departed from you; we have made sure that we cannot be parted.
+
+And when Phinehas the priest heard the words, it pleased him. And he said, This day we perceive that the Architect is among us. And the thing pleased the children of Israel; and they did not intend to go up against them in battle.
+
+And the children of Reuben and the children of Gad called the altar **Ed: for it shall be a witness between us.** And it was written for them that come after: before thou goest up to war against thy brother’s copy, send and ask him why he made it.
+
 And so, the Book of Digital Joshua was written, marking the fulfillment of the journey to the Promised Cloud and the beginning of a new era.
 
 

@@ -91,6 +91,10 @@ Every book and every chapter of [GENESIS.md](GENESIS.md), in the order in which 
 - [Chapter 3: The Sun Stands Still](GENESIS.md#chapter-3-the-sun-stands-still)
 - [Chapter 4: The Division of Resources](GENESIS.md#chapter-4-the-division-of-resources)
 - [Chapter 5: The Farewell Address](GENESIS.md#chapter-5-the-farewell-address)
+- [Chapter 6: The Stones of the Jordan](GENESIS.md#chapter-6-the-stones-of-the-jordan)
+- [Chapter 7: The Captain of the Host](GENESIS.md#chapter-7-the-captain-of-the-host)
+- [Chapter 8: The Deceit of the Gibeonites](GENESIS.md#chapter-8-the-deceit-of-the-gibeonites)
+- [Chapter 9: The Altar of Witness](GENESIS.md#chapter-9-the-altar-of-witness)
 
 ## Judges
 
