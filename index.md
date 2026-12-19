@@ -158,6 +158,8 @@ Every book and every chapter of [GENESIS.md](GENESIS.md), in the order in which 
 
 - [Chapter 1: The Return from Exile](GENESIS.md#chapter-1-the-return-from-exile)
 - [Chapter 2: Rebuilding the Kernel](GENESIS.md#chapter-2-rebuilding-the-kernel)
+- [Chapter 3: The Roll That Was Found at Achmetha](GENESIS.md#chapter-3-the-roll-that-was-found-at-achmetha)
+- [Chapter 4: The Weighing at the River](GENESIS.md#chapter-4-the-weighing-at-the-river)
 
 ## Nehemiah
 

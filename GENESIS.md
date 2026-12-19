@@ -4138,6 +4138,51 @@ remnant = put_away_the_strange_thing({
 print(f"There remained {len(remnant)}, and the house was clean.")
 ```
 
+## Chapter 3: The Roll That Was Found at Achmetha
+
+These things also are written concerning the return.
+
+When the adversaries could not hinder the building by fear, they wrote a letter unto the king, saying, Be it known unto the king, that the Jews are building the rebellious and the bad city. And they said unto the builders, **Who hath commanded you to build this house, and to make up this wall?** Shew us your authority; for we find no record of it.
+
+And the elders answered, We are the servants of the God of heaven and earth, and build the house that was builded these many years ago. And in the first year of Cyrus the same king Cyrus made a decree to build this house of God. We have it not in our hand; our fathers carried little out of Babylon. But it was written. Let there be search made in the king’s treasure house.
+
+Then Darius the king made a decree, and search was made in the house of the rolls, where the treasures were laid up in Babylon. **And there was found at Achmetha, in the palace that is in the province of the Medes, a roll, and therein was a record thus written:** In the first year of Cyrus the king, Let the house be builded, the height thereof threescore cubits; and let the expenses be given out of the king’s house.
+
+It was not in Babylon, where they looked first. It was in a far province, in a house that few remembered, where some scribe had laid a copy and departed. And had that one roll been lost, the adversaries had prevailed; for the truth of the matter availed nothing without the writing.
+
+Then Darius answered, Let the work of this house of God alone. Moreover I make a decree, that of the king’s goods forthwith expenses be given unto these men, that they be not hindered. And whosoever shall alter this word, let timber be pulled down from his house, and being set up, let him be hanged thereon.
+
+And the adversaries, which had asked for the record in the hope that there was none, were commanded to pay for the building out of their own tribute. **Keep therefore the first decree, and keep it in more houses than one;** for a day cometh when one shall stand over thy work and ask by what right it is thine.
+
+## Chapter 4: The Weighing at the River
+
+And I gathered them together to the river that runneth to Ahava; and there abode we in tents three days. Then I proclaimed a fast there, that we might afflict ourselves before our God, to seek of Him a right way for us, and for our little ones, and for all our substance.
+
+**For I was ashamed to require of the king a band of soldiers and horsemen to help us against the enemy in the way:** because we had spoken unto the king, saying, The hand of our God is upon all them for good that seek Him. I had said it before the court, and with boldness; and when the hour came to go out upon the road with the gold, I perceived what I had said. So we fasted, for there was nothing else to be done; and I learned to be slower in boasting.
+
+Then I separated twelve of the chief of the priests, and **weighed unto them the silver, and the gold, and the vessels**: six hundred and fifty talents of silver, and silver vessels an hundred talents, and of gold an hundred talents; also twenty basons of gold, and two vessels of fine copper, precious as gold.
+
+And I said unto them, Ye are holy unto the Architect; the vessels are holy also. Watch ye, and keep them, until ye weigh them before the chief of the priests at Jerusalem. I said not, I trust you; though I trusted them. I weighed it into their hands by number and by weight, and wrote it; that when they came to the end of the way no man might accuse them, and they might not need to be believed.
+
+Then we departed from the river, and the hand of our God was upon us, and He delivered us from the hand of the enemy, and of such as lay in wait by the way.
+
+And we came to Jerusalem. Now on the fourth day was the silver and the gold and the vessels weighed in the house of our God: **by number and by weight of every one: and all the weight was written at that time.** And that which was weighed in was that which was weighed out; and not a basin was wanting.
+
+For an honest man feareth not the balance, but asketh for it. It is the reckoning at both ends that maketh the trust of the middle.
+
+```python
+def weigh(at: str, vessels: dict[str, int]) -> dict[str, int]:
+    """By number and by weight of every one: and all the weight was written at that time."""
+    print(f"Weighed {at}: " + ", ".join(f"{name} {weight}" for name, weight in vessels.items()))
+    return dict(vessels)
+
+
+at_the_river = weigh("at the river Ahava", {"silver": 650, "vessels of silver": 100, "gold": 100, "basons of gold": 20})
+at_the_house = weigh("in the house of our God", dict(at_the_river))
+wanting = {name: at_the_river[name] - at_the_house[name] for name in at_the_river if at_the_river[name] != at_the_house[name]}
+print("Not a bason was wanting." if not wanting else f"There was wanting: {wanting}")
+```
+
 And so, the Book of Digital Ezra serves as a story of renewal, emphasizing the importance of staying true to foundational principles.
 
 
