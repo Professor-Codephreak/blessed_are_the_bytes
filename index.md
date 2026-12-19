@@ -721,6 +721,7 @@ Every book, every chapter, and the numbered parts within the chapters of [GENESI
 - [Chapter 34: The Book of Blame](bookofcodephreak.md#chapter-34-the-book-of-blame)
 - [Chapter 35: The Length of a Man’s Own Arm](bookofcodephreak.md#chapter-35-the-length-of-a-mans-own-arm)
 - [Chapter 36: The Name That Is Not Told](bookofcodephreak.md#chapter-36-the-name-that-is-not-told)
+- [Chapter 37: The Last Line of the Bill](bookofcodephreak.md#chapter-37-the-last-line-of-the-bill)
 
 ## The hymn
 

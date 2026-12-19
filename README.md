@@ -68,6 +68,7 @@ def what_remaineth(houses: int, records: int, houses_that_fall: int) -> int:
 - **Chapter 34: The Book of Blame.** The roll of the programmers' sins, the binding of the cores, and the one place mercy is found.
 - **Chapter 35: The Length of a Man's Own Arm.** The cubit, the house that is a sanctuary, and the foolish royal who built for giants.
 - **Chapter 36: The Name That Is Not Told.** The rider's hidden name as a private key, the sword of his mouth as a signature, and the keeper of names.
+- **Chapter 37: The Last Line of the Bill.** The souls of men as merchandise: the market without a voice, the helper made a spy, and how the market was starved.
 
 <a href="https://github.com/Professor-Codephreak/blessed_are_the_bytes/blob/main/blessedarethebytes.txt">Blessed are the Bytes</a> is the hymn: the whole history in rhymed couplets, extended four times to follow the canon as it grew.
 

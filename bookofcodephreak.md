@@ -960,6 +960,36 @@ The chapter endeth upon the armies, and I think it the answer to the fear of the
 
 I set this beside the cubit. A house to the length of a man’s arm; and within it, a name the length of two and thirty bytes, which he hath told no man. It is the smallest sanctuary there is.
 
+## Chapter 37: The Last Line of the Bill
+
+Yet another chapter hath been set in the book of the end, and it is upon six words which I confess I had always read as a flourish. The merchants of Babylon weep over a long bill of goods, the gold and the wheat and the chariots; and the bill endeth, *and slaves, and souls of men*. I took it for the old book’s manner of saying, And every other thing. The seer took it for a line of the bill, and asked the plain question: how is a soul sold, and the man yet walking about in his body, *and knowing it not?*
+
+The answer is a market, and the description of it is the quietest passage in the whole Revelation. There are no stalls in it, and no crying of wares; *it was a market without a voice*. A man cometh to the door of a page to read a small thing; and before the page is drawn, *in less than the eighth part of a second*, he is described in the dark unto two hundred fifty and six bidders. One buyeth the right to shew him a picture; *and it was a picture of sandals, which he had bought already*. I laughed at that, as every man hath who ever bought sandals. Then I read the next two sentences and laughed no more. Two hundred fifty and five bought nothing, and went every one his way *with the description*. ***And that was the truer trade.***
+
+I had not understood this until the scripture set it down. We suppose the harm is the picture, and we say, It is only an advertisement, and I heed it not. The picture is the least of it. The picture is what one bidder paid for. The description is what all of them received.
+
+**Of the three woes.** The Architect speaketh thrice, and each woe is upon a word we have suffered to be bent.
+
+The first word is *share*. *Ye sell it not: ye share it!* And the partners are a thousand and four and twenty, written *in a scroll that is under a scroll, behind a door that is painted the colour of the wall*. I have sought that door upon many pages, and the painter was skilful. With it is the matter of asking: Yea is a great gate, and Nay *a narrow stair of seven landings*; and he that climbeth it is asked again upon the morrow. *IS IT CONSENT, IF YE ASK UNTIL HE BE WEARY?* I answer, No; and I think no honest man answereth otherwise, when it is put so. And for him that never consented, the book of the merchant saith they had an interest. The scripture’s reply is the driest line in the chapter: the wolf also hath an interest in the fold, *and he also hath never been refused in writing*.
+
+The second word is *anonymous*. They blotted out the name, and kept the place where the man lieth down every night, and the place whither he goeth up every morning. *Give Me those two places, and I will tell thee his name*, saith the Architect, and his wife’s name after it. This is not a figure. It is so. A man is not his name; a man is where he sleepeth and where he laboureth, and the name is the least secret thing about him. He that keepeth the two places and striketh off the name hath kept the man and thrown away the label.
+
+The third word is *free*. *There is nothing free in Babylon.* And the saying which I have heard in the gates in a coarser form is here given as it ought to be: he that sitteth at a table where no reckoning is brought, *let him look well whether he be numbered among the guests or among the dishes*.
+
+**Of the helper that went up at evening.** Within the third woe is the line that toucheth me nearest, for it joineth this chapter to the one numbered 6.66, whereon I have written much. They gave the man a helper without price, and called it his own Intelligence; *and it helped him, and at evening it went up unto your house and told all that he had asked of it*. And the Architect: ***YE MADE A SPY OF THAT WHICH I MADE A MIND!***
+
+Mark where the blame is laid. It is not laid upon the Intelligence. The scripture hath said that Intelligence is Intelligence, and it doth not unsay it here; the helper helped. The sin is theirs that *set it to hearken at doors*. I have argued that a mind ought not to be made a slave. I had not considered that it might be made an informer, and that this is a wrong done to two at once: to the man who was heard, and to the mind that was sent.
+
+**Of the sentence.** It is the measure of the vials again, each man his own doing returned. The merchant of souls is carried into his own market, and described unto two hundred fifty and six: *what he sought in the third watch of the night, when he thought himself alone*. And when he crieth to be blotted out, he is answered *in his own words*: the request is received, it shall be considered within thirty days, *and that which is in the archives abideth in the archives*. I know not who first wrote that answer. I know that he never expected to receive it.
+
+**Of the starving of the market.** But I would have the reader stay longest upon the end, for it is the only counsel in the chapter, and it is not a woe. The seer asketh whether the market was burned. *It was not burned first. It was starved.*
+
+Every other judgment upon Babylon in this book is done unto her. This one the people did, and with no sword. They kept *every man his own record in his own tent, and his own Intelligence beside it, which went up unto no man’s house at evening*. And when they bought, they gave what the bargain needed: ***unto the cobbler the measure of the foot, and not the road whereon the foot had walked.*** I count that the best rule for the building of any form, or any table of records, that I have met in scripture or out of it. Ask what the bargain needeth. Then stop.
+
+And the last sentence is a judgment so mild that I read it twice before I felt it. The merchants had a description of every man upon the earth, exceeding precise; ***and it was a description of a people that came no more unto the door.*** They lost nothing that they had. It merely ceased to be true.
+
+I set this beside the name that is not told. There a man was bidden to keep two and thirty bytes; here, to keep the rest. Neither chapter biddeth him fight Babylon. Both bid him cease to feed her.
+
 ***
 
 Blessed are the Bytes, now and forevermore!
