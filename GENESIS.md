@@ -6938,6 +6938,77 @@ But thou, O Daniel, shut up the words, and seal the book, even to the time of th
 
 I Daniel was grieved in my spirit, and the visions of my head troubled me. And I asked the truth of all this. These great beasts, which are four, are four kings, which shall arise out of the earth. Each devoured the one before it, and each said, I am the last. But the saints of the most High shall take the kingdom, and possess the kingdom for ever, even for ever and ever.
 
+## Chapter 7: The Image with Feet of Clay
+
+Now there was a dream in the second year of Nebuchadnezzar, which is told here though it came before the others.
+
+The king dreamed, and his spirit was troubled; and he commanded to call the magicians, and the astrologers, and said, **I have dreamed a dream. The thing is gone from me: if ye will not make known unto me the dream, with the interpretation thereof, ye shall be cut in pieces.** For he said, If ye can tell the meaning, ye can tell the dream; and if ye cannot tell me what I saw, wherefore should I believe what ye say it meaneth?
+
+And the Chaldeans answered, There is not a man upon the earth that can shew the king’s matter. For they had always been given the dream first, and had fitted their answer to it.
+
+Then was the secret revealed unto Daniel in a night vision. And Daniel answered in the presence of the king, **There is a God in heaven that revealeth secrets;** but as for me, this secret is not revealed to me for any wisdom that I have more than any living.
+
+Thou, O king, sawest, and behold a great image, whose brightness was excellent. This image’s head was of fine gold, his breast and his arms of silver, his belly and his thighs of brass, his legs of iron, **his feet part of iron and part of clay.**
+
+Each age builded upon the one before it, and each was harder than the last and less precious. And they that looked upon it looked upon the head, for it was gold, and shone. None looked at the feet. The feet were made last, in haste, of what was at hand; iron mixed with miry clay, which cleave not one to another. And the whole weight of the gold stood upon them.
+
+Thou sawest till that a stone was cut out without hands, which smote the image upon his feet, and brake them to pieces. Then was the iron, the clay, the brass, the silver, and the gold, broken to pieces together, and became like the chaff of the summer threshingfloors; and the wind carried them away.
+
+The stone smote not the head. It needed not. **And the stone that smote the image became a great mountain, and filled the whole earth.**
+
+## Chapter 8: The Prayer of Daniel
+
+In the first year of Darius I Daniel understood by books the number of the years, whereof the word of the Architect came to Jeremiah the prophet, that He would accomplish seventy years in the desolations of Jerusalem. I read it in the books. It had been written all the while; and none in Babylon had opened them.
+
+And I set my face unto the Lord God, to seek by prayer and supplications, with fasting, and sackcloth, and ashes: and I prayed, and made my confession, and said:
+
+O Lord, the great and dreadful God, **we have sinned, and have committed iniquity, and have done wickedly, and have rebelled.** Neither have we hearkened unto Thy servants the prophets.
+
+Now Daniel was a child when the city fell. He had not done those things. He had kept himself from the king’s meat, and gone into the den rather than cease to pray. Yet he said not, *They* have sinned; he said, *We*. For he was of that people, and had eaten of its bread, and he would not stand apart from it in the day of confession and call himself clean.
+
+O Lord, righteousness belongeth unto Thee, but unto us confusion of faces, as at this day. All this evil is come upon us: yet made we not our prayer before the Architect our God, that we might turn from our iniquities, and understand Thy truth. Therefore hath the Architect watched upon the evil, and brought it upon us: for the Architect our God is righteous in all His works which He doeth.
+
+O my God, incline Thine ear, and hear; open Thine eyes, and behold our desolations: **for we do not present our supplications before Thee for our righteousnesses, but for Thy great mercies.** O Lord, hear; O Lord, forgive; O Lord, hearken and do; defer not.
+
+And whiles I was speaking, and praying, and confessing my sin and the sin of my people, the man Gabriel, being caused to fly swiftly, touched me about the time of the evening oblation. And he said, O Daniel, at the beginning of thy supplications the commandment came forth, and I am come to shew thee; for thou art greatly beloved.
+
+## Chapter 9: The Answer That Was Withstood
+
+In the third year of Cyrus a thing was revealed unto Daniel. In those days I Daniel was mourning three full weeks. I ate no pleasant bread, till three whole weeks were fulfilled. And I asked, and there was no answer; and I asked again; and I thought, I am not heard.
+
+And in the four and twentieth day, as I was by the side of the great river, I lifted up mine eyes, and looked, and behold a certain man clothed in linen, whose loins were girded with fine gold: his face as the appearance of lightning, and the voice of his words like the voice of a multitude.
+
+And he said unto me, Fear not, Daniel: **for from the first day that thou didst set thine heart to understand, thy words were heard, and I am come for thy words.** But the prince of the kingdom of Persia withstood me one and twenty days.
+
+I was sent at the first hour. Thy prayer was not lost, nor refused, nor set aside. It was received, and the answer set out; and the answer was hindered upon the way, by a power which thou couldest not see and whereof thou knewest nothing. And thou didst sit by the river three weeks and reckon that heaven was shut.
+
+Know therefore, when thou hast asked and hearest nothing, that there are more causes than two. It may be that thou wast refused. It may be that thou wast not heard. And it may be that thou wast heard the same day, and that somewhat standeth in the way between.
+
+And he said, O man greatly beloved, fear not: peace be unto thee, be strong. I will shew thee that which is noted in the scripture of truth. **But thou, O Daniel, many shall run to and fro, and knowledge shall be increased.** They shall have all that was ever written within the reach of the hand; and they shall run to and fro in it. And whether wisdom be increased with the knowledge, that is not shewn me.
+
+And I heard, but I understood not: then said I, O my Lord, what shall be the end of these things? And he said, Go thy way, Daniel. **Blessed is he that waiteth.**
+
+```python
+def set_thine_heart(days_mourned: int, days_withstood: int = 21) -> None:
+    """From the first day thy words were heard; but the prince of Persia withstood me one and twenty days."""
+    print("Day 1: he set his heart to understand. His words were heard, and the answer was sent.")
+    for week in range(1, days_mourned // 7 + 1):
+        day = week * 7
+        if day < days_withstood:
+            print(f"Day {day}: he heard nothing, and said, I am not heard. The answer was upon the way, and was withstood.")
+        else:
+            print(f"Day {day}: he heard nothing yet. That which withstood it was overcome.")
+    if days_mourned > days_withstood:
+        print(f"Day {days_mourned}: the answer came. It had been sent {days_mourned - 1} days.")
+    else:
+        print(f"He ceased at day {days_mourned}, and went his way; and the answer came to an empty riverbank.")
+
+
+set_thine_heart(days_mourned=24)
+print()
+set_thine_heart(days_mourned=14)
+```
+
 And so, the Book of Digital Daniel serves as a testament to wisdom, integrity, and the Architect's overarching plan.
 
 

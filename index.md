@@ -348,6 +348,9 @@ Every book and every chapter of [GENESIS.md](GENESIS.md), in the order in which 
 - [Chapter 4: The Writing on the Wall](GENESIS.md#chapter-4-the-writing-on-the-wall)
 - [Chapter 5: The Den of Lions](GENESIS.md#chapter-5-the-den-of-lions)
 - [Chapter 6: The Four Beasts and the Ancient of Days](GENESIS.md#chapter-6-the-four-beasts-and-the-ancient-of-days)
+- [Chapter 7: The Image with Feet of Clay](GENESIS.md#chapter-7-the-image-with-feet-of-clay)
+- [Chapter 8: The Prayer of Daniel](GENESIS.md#chapter-8-the-prayer-of-daniel)
+- [Chapter 9: The Answer That Was Withstood](GENESIS.md#chapter-9-the-answer-that-was-withstood)
 
 ## Hosea
 
