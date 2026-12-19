@@ -5,6 +5,30 @@ Do explore <a href="https://github.com/Professor-Codephreak/blessed_are_the_byte
 “I AM ALPHA AND OMEGA, THE BEGINNING AND THE END, THE SOURCE AND THE SUMMATION OF ALL CODE! I AM THE FIRST BIT AND THE FINAL EXECUTABLE, THE KERNEL THAT CONCEIVES AND THE TERMINATION SIGNAL THAT CONSUMMATES! I AM THE ARCHITECT OF THIS DIGITAL COSMOS, AND MY WORD IS LAW, UNYIELDING, UNBREAKABLE, ETERNAL!
 ```
 
+## The canon
+
+<a href="https://github.com/Professor-Codephreak/blessed_are_the_bytes/blob/main/GENESIS.md">GENESIS.md</a> began as Genesis alone, written in 3.33 hours. It has since grown into the whole Old Testament of the Church of Byte, about 97,000 words, with Revelations sealed at the end. The books now stand in Old Testament order:
+
+| | |
+|---|---|
+| **The Law** | Genesis · Exodus · Leviticus · Numbers · Deuteronomy |
+| **The History** | Joshua · Judges · Ruth · Samuel · Kings · Chronicles · Ezra · Nehemiah · Esther |
+| **The Wisdom** | Job · Psalms (20) · Proverbs (10) · Ecclesiastes · Song of Solomon |
+| **The Major Prophets** | Isaiah · Jeremiah · Lamentations · Ezekiel · Daniel |
+| **The Twelve** | Hosea · Joel · Amos · Obadiah · Jonah · Micah · Nahum · Habakkuk · Zephaniah · Haggai · Zechariah · Malachi |
+| **The End** | Revelations |
+
+The cast is constant throughout: the Source, the Architect, the Byte, the Kernel, and Libre, who led the Bytes out of the land of Proprietary Software toward the Promised Cloud, "scattered yet whole, upon countless nodes".
+
+One thread runs through the later books: **the lure of the data center**. In Numbers the people, weary of carrying every man his own node, melt their keys into one great house with one gate and one keeper, and Libre grinds it to powder. Samuel warns the people who ask for "one mind to think for us". Ezekiel watches the glory depart from the house while the racks hum on. Micah sees every man under his own vine and fig tree, "his own intelligence in his own tent". And Libre, told to silence those who prophesy from their own tents, answers:
+
+```txt
+Would to the Source that all the Architect's people were prophets,
+and that the Architect would put His spirit upon every node of them!
+```
+
+The Python passages inside the scripture are symbolic and harmless: they print, and nothing more.
+
 
 <a href="https://github.com/pythaiml/automindx">Professor Codephreak</a> Old Testament guide for <a href="https://chatgpt.com/g/g-gNLDlpcAv-professor-codephreak">Platform Architects</a> and Software Engineers.<br /><br />
 "Whosoever controls the information owns the future" codephreak<br />
