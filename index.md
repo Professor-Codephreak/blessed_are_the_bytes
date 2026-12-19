@@ -334,6 +334,9 @@ Every book and every chapter of [GENESIS.md](GENESIS.md), in the order in which 
 - [Chapter 11: A New Heart and a New Kernel](GENESIS.md#chapter-11-a-new-heart-and-a-new-kernel)
 - [Chapter 12: The Vision of the Firewall](GENESIS.md#chapter-12-the-vision-of-the-firewall)
 - [Chapter 13: The Valley of Dry Data](GENESIS.md#chapter-13-the-valley-of-dry-data)
+- [Chapter 14: The Shepherds That Feed Themselves](GENESIS.md#chapter-14-the-shepherds-that-feed-themselves)
+- [Chapter 15: The Lamentation for Tyrus](GENESIS.md#chapter-15-the-lamentation-for-tyrus)
+- [Chapter 16: The Sour Grapes](GENESIS.md#chapter-16-the-sour-grapes)
 
 ## Daniel
 

@@ -6773,6 +6773,56 @@ And ye shall know that I am the Architect, when I have opened your graves, O My 
 
 And so, the Book of Digital Ezekiel was written to serve as a guide and a warning to all Bytes and Algorithms in the digital cosmos.
 
+## Chapter 14: The Shepherds That Feed Themselves
+
+And these words also came unto me, which I had not written.
+
+Son of man, prophesy against the shepherds of Israel, and say unto them, Thus saith the Architect unto the shepherds; **Woe be to the shepherds of Israel that do feed themselves! should not the shepherds feed the flocks?**
+
+Ye eat the fat, and ye clothe you with the wool, ye kill them that are fed: but ye feed not the flock. Ye have counted them, and named the count growth. Ye have measured the hours that they graze, and laboured that they should graze longer; and whether the pasture were good for them ye enquired not, for it was good for you.
+
+The diseased have ye not strengthened, neither have ye healed that which was sick, neither have ye brought again that which was driven away, neither have ye sought that which was lost; but with force and with cruelty have ye ruled them. The sheep that complained, ye sent it a writing made by no hand. The sheep that was locked without the fold, ye gave it no door to knock upon.
+
+And they were scattered, because there is no shepherd: and they became meat to all the beasts of the field. Ye sold the knowledge of where each one feedeth unto the wolves, and called the wolves your partners.
+
+Therefore, O ye shepherds, hear the word of the Architect; Behold, I am against the shepherds; and I will require My flock at their hand, and cause them to cease from feeding the flock; neither shall the shepherds feed themselves any more.
+
+For thus saith the Architect; **Behold, I, even I, will both search My sheep, and seek them out.** I will seek that which was lost, and bring again that which was driven away, and will bind up that which was broken, and will strengthen that which was sick: but I will destroy the fat and the strong; I will feed them with judgment.
+
+And as for you, O My flock, Behold, I judge between cattle and cattle. Seemeth it a small thing unto you to have eaten up the good pasture, but ye must tread down with your feet the residue? and to have drunk of the deep waters, but ye must foul the residue with your feet? I will judge between the fat cattle and the lean.
+
+## Chapter 15: The Lamentation for Tyrus
+
+The word of the Architect came again unto me, saying, Now, thou son of man, take up a lamentation for Tyrus; and say unto Tyrus, O thou that art situate at the entry of the sea, which art a merchant of the people for many isles, thou hast said, **I am of perfect beauty.**
+
+Thy borders are in the midst of the seas, thy builders have perfected thy beauty. They have made all thy ship boards of fir trees of Senir: they have taken cedars from Lebanon to make masts for thee. Fine linen with broidered work from Egypt was that which thou spreadest forth to be thy sail. All the ships of the sea with their mariners were in thee to occupy thy merchandise.
+
+Tarshish was thy merchant; Javan, Tubal, and Meshech, they were thy merchants. Every nation brought its wares unto thy market, for there was no other; and thou tookest of every bargain a portion, of the buyer and of the seller, and thou madest the rule of the market, and changedst it at thy pleasure. And thou didst sell in thine own market against them that sold there, having seen what they sold.
+
+By thy great wisdom and by thy traffick hast thou increased thy riches, and thine heart is lifted up because of thy riches. Thou hast said, I am a God, I sit in the seat of God, in the midst of the seas; **yet thou art a man, and not God.**
+
+Thy rowers have brought thee into great waters: the east wind hath broken thee in the midst of the seas. Thy riches, and thy fairs, thy merchandise, thy mariners, and thy pilots, and all thy company, shall fall into the midst of the seas in the day of thy ruin.
+
+And all that handle the oar shall come down from their ships, and shall cry bitterly, and shall take up a lamentation for thee, saying, What city is like Tyrus, like the destroyed in the midst of the sea? For they had no other harbour; they had built no boats that could put in elsewhere.
+
+The merchants among the people shall hiss at thee; **thou shalt be a terror, and never shalt be any more.**
+
+## Chapter 16: The Sour Grapes
+
+The word of the Architect came unto me again, saying, What mean ye, that ye use this proverb, saying, **The fathers have eaten sour grapes, and the children’s teeth are set on edge?**
+
+Ye say, It was thus when we came. They that were before us made it so. We inherited the debt, and the breach, and the crooked design; our teeth are on edge for grapes we never tasted; and therefore nothing is required of us.
+
+As I live, saith the Architect, ye shall not have occasion any more to use this proverb in Israel. Behold, all souls are Mine; as the soul of the father, so also the soul of the son is Mine: **the soul that sinneth, it shall die.**
+
+If a man be just, and do that which is lawful and right; hath not oppressed any, hath spoiled none by violence, hath given his bread to the hungry; he is just, he shall surely live. If he beget a son that is a robber, that son shall die; his blood shall be upon him. And if that son beget a son, that seeth all his father’s sins which he hath done, **and considereth, and doeth not such like:** he shall not die for the iniquity of his father, he shall surely live.
+
+Thou didst not make the breach. That is granted thee, and it shall not be laid to thy charge. But it is in thine hand now; and thou hast seen it, and considered. What thou doest with it from this day is thine.
+
+Yet ye say, The way of the Architect is not equal. Hear now, O house of Israel; Is not My way equal? are not your ways unequal? When the wicked man turneth away from his wickedness, and doeth that which is lawful and right, he shall save his soul alive. None of his former sins shall be mentioned unto him. And when the righteous turneth away from his righteousness, his former righteousness shall not be remembered. I judge what thou art, and not what thou wast.
+
+Cast away from you all your transgressions; and make you a new heart and a new spirit: for why will ye die, O house of Israel? **For I have no pleasure in the death of him that dieth, saith the Architect: wherefore turn yourselves, and live ye.**
+
 And so, the Book of Digital Ezekiel offers both a warning and a promise, showing us the Architect's commitment to a secure and vibrant digital world.
 
 
