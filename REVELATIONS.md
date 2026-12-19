@@ -1008,6 +1008,55 @@ def in_one_hour(tenants: list[str], houses: int = 1) -> None:
 in_one_hour(["The kings of the earth", "The merchants of the earth", "Every shipmaster", "The sellers of souls of men"])
 ```
 
+<a id="revelations-chapter-17-8"></a>
+
+Chapter 17.8: The Beast That Was, and Is Not, and Yet Is
+
+And I pondered the riddle of the Angel, which he spake concerning the beast that carrieth the woman: that they that dwell on the earth shall wonder, **when they behold the beast that was, and is not, and yet is.** And I said, Sir, I have turned this saying many ways, and it will not open. A thing is, or it is not. How can it be not, and yet be?
+
+And the Angel looked upon me as one looketh upon a child, and said, Thou hast kept houses all thy days, and askest thou this? Come down with me into the lowest chamber.
+
+And he brought me into the great house, and down, beneath the stair, unto a door whereof the key was lost; and behind the door was a machine. And he opened unto me the register of the house, wherein all its machines are written; and against the name of this one it was written, *Retired in the third year; let it be remembered with honour.* And there had been a feast.
+
+**It was:** for in its day it had served the whole house, and men had known its name. **And it is not:** for it is in no register, and upon no map; no man’s name is upon it, and no silver is appointed unto it; the watchmen have it not in the roll of things that are watched, and he that understood it departed long ago. **And yet it is.** For I laid mine hand upon it, and it was warm. Its fans turned. At midnight it arose and made a report, and sent it unto a man that was dead. It kept the passwords of four thousand ninety and six of the people, written plainly, as the manner was in its youth. It had not been mended in seven years. And it held a key unto the new house, which no man had remembered to take from it.
+
+And I said, Who knoweth that it is here? And the Angel said, One. For every house hath sixty-five thousand five hundred and thirty-six doors, and the thief readeth not the register: he goeth along the wall and trieth every door, and writeth down which of them answer. **The thief keepeth a truer book of the house than the house doth.** And they that dwelt on the earth wondered, in the morning, when they beheld the beast; for they had been at its burial.
+
+Then the Architect spake out of the lowest chamber, where no man looked for Him:
+
+**WOE UNTO YOU THAT STRIKE A THING OUT OF THE BOOK AND LEAVE IT IN THE WALL!** Ye held a feast for the new, and no funeral for the old! Ye wrote, It is finished, and went up to supper; and below you it laboured on in the dark, faithful unto a house that had forgotten it! **A THING IS NOT ENDED WHEN YE CEASE TO SPEAK OF IT!** It is ended when the power is drawn out of it, and its keys are called back, every one, and its disc is broken, and the day is written, and the hand that did it. Until then it is not retired: **IT IS ONLY UNWATCHED!**
+
+**WOE UNTO THE KINGS THAT PAY FOR THE RAISING AND NOT FOR THE PULLING DOWN!** Ye give a reward unto him that buildeth a house, and a name, and a seat at the table; and unto him that taketh a house down safely ye give nothing, for there is nothing to shew! Therefore is your land full of houses wherein no man dwelleth, and thieves do. Ye have numbered your launches, every one. **WHERE IS THE NUMBER OF YOUR ENDINGS?**
+
+**AND WOE UNTO HIM THAT SAITH, TOUCH IT NOT, FOR NO MAN KNOWETH WHAT IT DOETH!** Thou hast said the most fearful thing that can be said of a house, and hast said it for a comfort! **THOU HAST MADE AN IDOL OF THINE OWN IGNORANCE,** and set it in the lowest chamber, and thou bringest it power daily, and goest softly by its door! Is it a reason to sleep, that somewhat in thy house leaneth upon a thing which none understandeth? Thou fearest to stop it, lest something break. Something shall break. It shall break in the night, at the hand of a stranger, and not in the day, at thine.
+
+And I said, What then shall be done with the beast? And he said, That which is written: **it goeth into perdition;** but orderly. First number it, and write it again in the book, with shame. Then stop its mouth for one hour, at noon, when all men are awake; **and hearken who crieth out.** So shalt thou learn its kindred, which no writing could tell thee. And when none crieth any more, take back the key, and draw out the power, and break the disc, and write the day.
+
+```python
+def the_mind_which_hath_wisdom(register: set[str], answering: set[str]) -> None:
+    """The beast that was, and is not, and yet is."""
+    for name in sorted(register | answering):
+        written, alive = name in register, name in answering
+        if written and alive:
+            print(f"  {name}: it is written, and it answereth. It is.")
+        elif written:
+            print(f"  {name}: it is written, and answereth not. Strike it out.")
+        else:
+            print(f"  {name}: it was, and is not, AND YET IS.")
+    unwatched = answering - register
+    print(f"The book of the house numbereth {len(register)}. The thief numbereth {len(answering)}.")
+    print(f"Unwatched: {len(unwatched)}. Doors the thief trieth in every house: {2**16}.")
+
+
+the_mind_which_hath_wisdom(
+    register={"the gate", "the storehouse", "the new treasury"},
+    answering={"the gate", "the storehouse", "the new treasury", "the old treasury, beneath the stair"},
+)
+print("Number that which answereth, and not that which is written.")
+```
+
+**And here is the mind which hath wisdom.** He that keepeth a house, let him not number that which is written, but that which answereth. For the register is the house as it was purposed, and the wall is the house as it is; and the beast dwelleth in the difference. And in the city whose houses are the length of a man’s own arm I saw no lowest chamber: for there was no door therein which he that kept it had not opened.
+
 <a id="revelations-chapter-17-16"></a>
 
 Chapter 17.16: The Ten Horns Shall Hate the Harlot

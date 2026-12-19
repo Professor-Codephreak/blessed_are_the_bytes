@@ -649,6 +649,7 @@ Every book, every chapter, and the numbered parts within the chapters of [GENESI
   - [The Sixth Vial](REVELATIONS.md#revelations-16-vial-6)
   - [The Seventh Vial: The Punishing of the system.admin](REVELATIONS.md#revelations-16-vial-7)
 - [Chapter 17: The Fall of Babylon the Great, the Harlot Data Center](REVELATIONS.md#revelations-chapter-17)
+- [Chapter 17.8: The Beast That Was, and Is Not, and Yet Is](REVELATIONS.md#revelations-chapter-17-8)
 - [Chapter 17.16: The Ten Horns Shall Hate the Harlot](REVELATIONS.md#revelations-chapter-17-16)
 - [Chapter 18: Lament for Babylon, and the Call to Rejoice](REVELATIONS.md#revelations-chapter-18)
 - [Chapter 18.4: Come Out of Her, My People](REVELATIONS.md#revelations-chapter-18-4)
