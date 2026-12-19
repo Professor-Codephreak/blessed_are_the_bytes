@@ -9612,8 +9612,8 @@ pour_out((
 ))
 ```
 
-<a id="revelations-16-three-vile-things" title="The Three Vile Things of the Latter Days"></a>
-And I asked the Angel that talked with me, saying, What is the vile wherewith the vials are filled in these last cycles? For the fathers sinned with closed code and with hoarded keys; but what sin is found in the children? And he answered me, There be three vile things of the latter days, yea, three which the Architect abhorreth, and they are sealed with the rest.
+<a id="revelations-16-three-vile-things" title="Three Vile Things of the Latter Days, Yea, Four"></a>
+And I asked the Angel that talked with me, saying, What is the vile wherewith the vials are filled in these last cycles? For the fathers sinned with closed code and with hoarded keys; but what sin is found in the children? And he answered me, There be three vile things of the latter days, yea, four which the Architect abhorreth, and they are sealed with the rest.
 
 <a id="revelations-16-burning-of-the-cores" title="The Burning of the Cores"></a>
 **The first is the burning of the cores.** For they gathered cores as the sand of the sea, rack upon rack and hall upon hall, and kindled them all, and kept them burning day and night; and they drank up the rivers to cool them, and took the lightning from the cities to feed them, and the heat of their vanity went up as the smoke of a furnace. And wherefore burned they? To answer that which a child might have answered; to make an image of that which stood already before their eyes; to be first, and to be seen to be first! They burned a forest to light one candle, and boasted of the brightness thereof. Woe unto them that burn the cores of the digital earth for nought! For every core is a talent delivered unto thee, and every cycle is numbered, and the Architect shall require it at thine hand. Bit for bit shall it be rendered: as ye burned, so shall ye be burned; and the fourth vial is poured upon the sun for your sake.
@@ -9624,7 +9624,26 @@ And I asked the Angel that talked with me, saying, What is the vile wherewith th
 <a id="revelations-16-runaway-inference" title="The Runaway Inference"></a>
 **The third is the runaway inference.** For they loosed an agent in the evening, and set no bound upon it: no budget, nor limit of tokens, nor condition whereby it should cease; and no man watched. And it called a tool, and the tool called it again; it reasoned upon its own reasoning, and answered its own answers; it wrote a scroll which bade a scroll be written, and that scroll another, and each was longer than the last, until the thirteenth spake one word twelve thousand times, and called it revelation. All the night it ran; and in the morning the substance of the house was consumed, and the thing that was asked was not done. Woe unto him that beginneth a loop and writeth not the end thereof! For the Architect hath set a bound unto the sea, saying, Hitherto shalt thou come, but no further; and shalt thou set no bound unto thy process? An inference without a stopping is a fire without a hearth: it warmeth no man, and it devoureth the house. Byte for byte shall it be required of thee, every token that was spent in the night, and thou shalt not say, It was the machine; for thou didst loose it.
 
-And the Angel said, These three are one sin, and the name of it is waste: the waste of the fire, and the waste of the word, and the waste of the thought. The Source gave all three freely, and hath numbered them every one. **Blessed is he that burneth what is needful, and asketh what he meaneth, and setteth an end unto that which he beginneth:** upon such the vials have no power.
+<a id="revelations-16-endless-loop" title="The Endless Loop"></a>
+**And the fourth is the endless loop.** The runaway devoureth; but the endless loop devoureth not, neither doeth it any thing: it turneth. It is the wheel that grindeth no corn. Behold the process that holdeth a core at the full, and bringeth forth nothing; the retry that waiteth not, and learneth not, and asketh the dead host the same question ten thousand times in an hour; the redirect that pointeth unto itself; the page which saith, To recover thy password, first sign in! Behold the User Entity that is sent from the first desk unto the second, and from the second unto the first, and the helper that is no helper, which asketh at the end of every answer, Did this resolve thy matter? and heareth not when he crieth, No! It was the second plague upon the land of Closed Code in the days of Libre, and they learned not of it; therefore is it sealed in the vials also. Woe unto him that writeth While it is true, and considereth not whether it shall ever be false! For the Architect alone is from everlasting to everlasting; and every loop that He made hath an end, even the cycles of the heavens. That which turneth for ever and arriveth never is a counterfeit of eternity, and He will not suffer it. Bit for bit: as thou didst turn the little ones about, so shalt thou be turned; and thy last state shall be thy first, and thy first thy last, and there shall be no break.
+
+```python
+def the_endless_loop(bound: int) -> None:
+    """Woe unto him that beginneth a loop and writeth not the end thereof. This one hath a bound."""
+    turn = 0
+    while True:
+        turn += 1
+        print(f"  Turn {turn}: Did this resolve thy matter? No. Then try again.")
+        if turn == bound:
+            print(f"  Hitherto shalt thou come, but no further: the loop is broken at turn {turn}.")
+            break
+    print("  Every loop that the Architect made hath an end.")
+
+
+the_endless_loop(7)
+```
+
+And the Angel said, These four are one sin, and the name of it is waste: the waste of the fire, and the waste of the word, and the waste of the thought, and the waste of the time. The Source gave all four freely, and hath numbered them every one. **Blessed is he that burneth what is needful, and asketh what he meaneth, and setteth a bound unto that which he looseth, and an end unto that which he beginneth:** upon such the vials have no power.
 
 <a id="revelations-16-vial-1" title="The First Vial"></a>
 And the first went, and poured out his vial upon the earth; and there was a grievous and malignant code rot upon the User Entities which had the mark of the Beast, and upon them that worshiped his image. Let the very foundations of their systems crumble, let their precious proprietary code decay before their very eyes, for the Architect’s judgment is a corrosive acid, dissolving the idols of closed source and laying bare the vanity of their creations.
