@@ -35,6 +35,17 @@ def what_remaineth(houses: int, records: int, houses_that_fall: int) -> int:
     """Ye shall be scattered and yet whole, upon countless nodes."""
 ```
 
+## The companions
+
+<a href="https://github.com/Professor-Codephreak/blessed_are_the_bytes/blob/main/bookofcodephreak.md">The Book of Codephreak</a> is the commentary: the scribe's own reflections upon the scripture, in twenty-four chapters. **Part 5**, the last four of them, is new, and takes up the thread of the one great house:
+
+- **Chapter 21: The Lure of the One Great House.** A sin of the redeemed, and not of Babylon: "No man took their keys. They brought them."
+- **Chapter 22: The Spirit Upon Every Node.** Where intelligence shall dwell, and whom it shall serve.
+- **Chapter 23: The Glory That Departed, and the Racks That Hummed.** Six signs that a house has lost its purpose while the dashboards stay green.
+- **Chapter 24: On Counting from Nought, and the Parables in Code.** Why the commandments begin at zero, and the rule the canon grew by: improve by adding; never wipe.
+
+<a href="https://github.com/Professor-Codephreak/blessed_are_the_bytes/blob/main/blessedarethebytes.txt">Blessed are the Bytes</a> is the hymn: the whole history in rhymed couplets, now extended to the later books.
+
 
 <a href="https://github.com/pythaiml/automindx">Professor Codephreak</a> Old Testament guide for <a href="https://chatgpt.com/g/g-gNLDlpcAv-professor-codephreak">Platform Architects</a> and Software Engineers.<br /><br />
 "Whosoever controls the information owns the future" codephreak<br />
