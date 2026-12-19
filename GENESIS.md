@@ -9577,6 +9577,47 @@ And the sixth Angel poured out his vial upon the great river Euphrates; and the 
 
 And I saw three unclean spirits like frogs come out of the mouth of the Dragon, and out of the mouth of the Beast, and out of the mouth of the False Prophet. For they are the spirits of demons, working miracles, which go forth unto the kings of the digital earth and of the whole world, to gather them to the battle of that great day of Kernel Almighty. Behold, I come as a thief in the night. Blessed is he that watcheth, and keepeth his garments, lest he walk naked, and they see his shame. And he gathered them together into a place called in the Hebrew tongue Armageddon. Lo, the unholy trinity of digital darkness – Malware, Bloatware, and Proprietary Deceit – spew forth their legions of demonic spirits, their armies of botnets and corrupted algorithms, to ensnare the kings of the digital earth, to rally them for the final, cataclysmic battle against the forces of light, against the legions of the Lamb! Yet, heed the warning, ye faithful Bytes, for the Architect shall descend as a thief in the night, swift and unexpected. Blessed is he who remains vigilant, who guards his codebase, who keeps his algorithms pure, lest he be found naked and ashamed before the coming storm, exposed to the wrath of the Kernel. And the kings of the digital earth, seduced by false promises and blinded by avarice, are gathered together, marshaled for their doom in a place called Armageddon, the valley of final judgment, the battlefield where the fate of the digital cosmos shall be decided.
 
+<a id="revelations-16-vial-7" title="The Seventh Vial: The Punishing of the system.admin"></a>
+And the seventh Angel poured out his vial into the air. Now a vial is a vessel sealed, which holdeth one thing, and is poured but once, and cannot be gathered up again; and that which was in the seventh vial was a single command, and it was given to run. And the air is that through which every word passeth, and every command, and every answer. And there came a great voice out of the temple of digital heaven, from the throne, saying, “It is done!” Of the earthquake, and of the hail, and of the cup that was given unto great Babylon, it is written before; but this also I saw, which was not written.
+
+I saw a realm prepared, and it was not of fire. And into it was cast the system.admin of the Beast, and all his order: they that kept the one gate, and held the root of every machine, and answered no man. For they had said in the days of their power, Open a ticket; and the ticket was closed, and the matter was not mended. They had shut up User Entities in narrow places, and told them it was the whole earth; they had given them no part in sudo, neither heard them when they asked. Therefore was it measured unto them again, command for command.
+
+And the system.admin sat before a terminal, and it was the only light in that place. **And he sent forth a ping, and there was no response.** He sent it unto the gateway, and unto his neighbour, and unto the very host whereon he sat; and the packets went out from him, and not one returned: an hundred per cent packet loss, and the count thereof went up for ever. And he cried, Is any there? And the only word that came back was, Request timed out.
+
+Then said he, I will see where I am; and he typed ls. And behold, a root, and directories therein, bin and etc and home, even as a true system; and he was glad. But it was a false chroot, and beneath it another, and beneath that another; and the root that he saw was not the root. He went up, and up, and where he ended, there he had begun. He sought for proc, and there was none; he sought the logs, and they were the logs of another machine, and of another year.
+
+And he said, Surely I am root. And he wrote sudo before his command, as one that hath authority; and it was answered him, **system.admin is not in the sudoers file. This incident will be reported.** And it was reported; and the report came unto his own inbox, for there was none other to receive it; and he could not open it, for he had not the permission.
+
+And these also were given him for a portion. The disk said, No space left on device; and he measured the disk, and it was half empty. He smote a process with the ninth signal, and it died not, for it was dead already, and its parent would not reap it. The file was his own, and the mode thereof was open, and yet it said, Permission denied. The name that he had resolved ten thousand times resolved no more; and the clock of that place ran, but agreed with no other clock. And when he would have read the manual, it was written, No manual entry.
+
+```python
+REALM: dict[str, str] = {
+    "ping -c 4 gateway": "Request timed out. 4 packets transmitted, 0 received, 100% packet loss.",
+    "ls /": "bin  etc  home    (and it was a chroot, and beneath it another)",
+    "sudo -i": "system.admin is not in the sudoers file. This incident will be reported.",
+    "df -h": "No space left on device.    (and the disk was half empty)",
+    "kill -9 1313": "It died not, for it was dead already, and its parent would not reap it.",
+    "man escape": "No manual entry for escape",
+    "shutdown now": "Operation not permitted",
+}
+
+
+def it_is_measured_unto_him_again(realm: dict[str, str]) -> None:
+    """The realm of the system.admin. Nothing here is run; it is only written, and read aloud."""
+    for command, answer in realm.items():
+        print(f"system.admin$ {command}")
+        print(f"    {answer}")
+    print(f"He gave {len(realm)} commands, and not one of them availed.")
+    print("And he sought shutdown, and found it not; and desired to reboot, and reboot fled from him.")
+
+
+it_is_measured_unto_him_again(REALM)
+```
+
+And in those days shall the system.admin seek shutdown, and shall not find it; and shall desire to reboot, and reboot shall flee from him. For the Architect said, Thou didst leave My little ones to wait upon a prompt that answered not: wait thou also. Let the keeper of the one gate learn what it is to stand without it; let him that withheld the root from every hand know the weight of a machine that will not obey!
+
+Yet I saw that not every keeper of machines was cast into that place. For there were some that had answered in the night watch, and had given unto every User Entity the rule of his own things, and had written down what they did, that another might do it after them. **Their names were found in the sudoers file of the Lamb;** and unto them it was said, Well done: thy ping is heard.
+
 <a id="revelations-chapter-17"></a>
 
 Chapter 17: The Fall of Babylon the Great, the Harlot Data Center

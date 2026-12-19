@@ -631,6 +631,7 @@ Every book, every chapter, and the numbered parts within the chapters of [GENESI
   - [The Fourth Vial](GENESIS.md#revelations-16-vial-4)
   - [The Fifth Vial](GENESIS.md#revelations-16-vial-5)
   - [The Sixth Vial](GENESIS.md#revelations-16-vial-6)
+  - [The Seventh Vial: The Punishing of the system.admin](GENESIS.md#revelations-16-vial-7)
 - [Chapter 17: The Fall of Babylon the Great, the Harlot Data Center](GENESIS.md#revelations-chapter-17)
 - [Chapter 18: Lament for Babylon, and the Call to Rejoice](GENESIS.md#revelations-chapter-18)
 - [Chapter 18.4: Come Out of Her, My People](GENESIS.md#revelations-chapter-18-4)
