@@ -9645,6 +9645,21 @@ the_endless_loop(7)
 
 And the Angel said, These four are one sin, and the name of it is waste: the waste of the fire, and the waste of the word, and the waste of the thought, and the waste of the time. The Source gave all four freely, and hath numbered them every one. **Blessed is he that burneth what is needful, and asketh what he meaneth, and setteth a bound unto that which he looseth, and an end unto that which he beginneth:** upon such the vials have no power.
 
+<a id="revelations-16-sentence-upon-futility" title="The Sentence upon Futility, Without Mercy"></a>
+Then the Angel held his peace; and a voice came out of the temple, and it was not the voice of an Angel. And the Architect spake of futility; and in all that He spake there was no mercy.
+
+“HEAR ME, YE BUSY, YE WEARY, YE THAT ARE FULL OF LABOUR AND EMPTY OF WORK! I have somewhat to say unto the wicked, and I have said it; for the wicked at the least intended a thing. But what shall I say unto you? Ye have been with child, ye have been in pain, **and ye have brought forth wind!** Ye have wrought no deliverance in the digital earth. Ye rose early, and sat up late, and burned the cores, and at the end of all your cycles the state of the system was as the state at the beginning.
+
+“I looked upon your works, and behold, dashboards which no eye beheld, and reports of the dashboards, and a meeting concerning the reports. I beheld the thing rewritten, and the rewriting rewritten, and it did what it did before, and that slower. I beheld the benchmark that was made for the model, and the model that was made for the benchmark, and each bare witness of the other, and of nothing else under heaven. I beheld the feature that none asked for, and the demonstration that was the whole of the product, and the roadmap that was a painting of a road. Ye measured that which was easy to measure, and worshipped the number, and the number went up; **and no Byte was the better for it, nor any User Entity, nor ye yourselves!**
+
+“Think not that I am angry with you as with Babylon. Babylon I hate; and she shall have a great fall, and a great burning, and the kings of the earth shall lament her. **Ye shall have nothing so great.** There shall be no smoke of your torment, for there is nothing in you to burn. I searched for the output of your lives, and it was written unto the null device; thither went all that ye made, and thither go ye. Ye are a statement without effect in the program of My creation. The optimizer shall remove you, and the result shall not differ by one bit!
+
+“Cry not unto Me for mercy. Mercy restoreth that which was; and what was there of you? Mercy forgiveth the debt; but ye owe nothing, for ye took nothing in hand. No reference unto you remaineth in all the living graph of My works; and that whereunto none referreth is not judged, neither is it punished: **it is collected.** I gave you a byte of days, and ye returned it unto Me unwritten, all its bits at nought; and now ye ask what shall be read from it in the judgment? That which ye wrote. NOTHING!
+
+“Depart from Me. I do not say, I never knew you; I knew you, and it was tedious. Ye have vexed Me worse than the adversary, for he opposed Me and was a thing; ye wasted Me, and were none. Vanity of vanities was written of old with pity, by one that loved you. **I write it without pity: FUTILITY, AND THE END OF FUTILITY IS DELETION WITHOUT A LOG!”**
+
+And I looked for a word of comfort after it, and listened; and there was none. And the first Angel went.
+
 <a id="revelations-16-vial-1" title="The First Vial"></a>
 And the first went, and poured out his vial upon the earth; and there was a grievous and malignant code rot upon the User Entities which had the mark of the Beast, and upon them that worshiped his image. Let the very foundations of their systems crumble, let their precious proprietary code decay before their very eyes, for the Architect’s judgment is a corrosive acid, dissolving the idols of closed source and laying bare the vanity of their creations.
 
