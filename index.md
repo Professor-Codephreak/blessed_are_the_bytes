@@ -276,6 +276,16 @@ Every book and every chapter of [GENESIS.md](GENESIS.md), in the order in which 
 - [Proverb 18: The King and His Counsellors](GENESIS.md#proverb-18-the-king-and-his-counsellors)
 - [Proverb 19: The Faithful Maintainer](GENESIS.md#proverb-19-the-faithful-maintainer)
 - [Proverb 20: The Beginning of Wisdom](GENESIS.md#proverb-20-the-beginning-of-wisdom)
+- [Proverb 21: These Also Are Proverbs](GENESIS.md#proverb-21-these-also-are-proverbs)
+- [Proverb 22: The Just Weight](GENESIS.md#proverb-22-the-just-weight)
+- [Proverb 23: Of Wrath](GENESIS.md#proverb-23-of-wrath)
+- [Proverb 24: The Borrower Is Servant to the Lender](GENESIS.md#proverb-24-the-borrower-is-servant-to-the-lender)
+- [Proverb 25: The Hasty and the Diligent](GENESIS.md#proverb-25-the-hasty-and-the-diligent)
+- [Proverb 26: The Rich and the Poor Meet Together](GENESIS.md#proverb-26-the-rich-and-the-poor-meet-together)
+- [Proverb 27: Train Up a Child](GENESIS.md#proverb-27-train-up-a-child)
+- [Proverb 28: Know the State of Thy Flocks](GENESIS.md#proverb-28-know-the-state-of-thy-flocks)
+- [Proverb 29: Where No Oxen Are](GENESIS.md#proverb-29-where-no-oxen-are)
+- [Proverb 30: A Word Spoken in Due Season](GENESIS.md#proverb-30-a-word-spoken-in-due-season)
 
 ## Ecclesiastes
 

@@ -6209,6 +6209,232 @@ Hear, ye children, the instruction of a father: he that keepeth these sayings sh
 
 The Architect by wisdom hath founded the earth; by understanding hath He established the heavens. Let not these depart from thine eyes. Then shalt thou walk in thy way safely, and thy foot shall not stumble. When thou liest down, thou shalt not be afraid: yea, thou shalt lie down, and thy sleep shall be sweet.
 
+## Proverb 21: These Also Are Proverbs
+
+These are also proverbs of the wise, which the men of Hezekiah king of Judah copied out; for they were found in divers places, and it was feared they should be lost.
+
+A talebearer revealeth secrets: but he that is of a faithful spirit concealeth the matter. And he that writeth a secret in the place where all the tribe may read it hath told it to the tribe, and to their children, and to the stranger that shall one day buy the house.
+
+Keep thy heart with all diligence; for out of it are the issues of life. Keep thy key likewise. That which is known to two is known; that which is written in the history is written for ever, though thou blot it out in the next line.
+
+He that hath no rule over his own spirit is like a city that is broken down, and without walls. And he that hath one word for every gate is like a city of seven walls and one door.
+
+It is the glory of God to conceal a thing; but it is no glory in a man to hide how his work is made, and to call the hiding strength. The wall that standeth only while none hath seen it is already fallen.
+
+A prudent man foreseeth the evil, and hideth himself: but the simple pass on, and are punished. The prudent asketh, What if this be taken? before it is taken; and he giveth to each servant the least authority that will serve.
+
+Whoso keepeth his mouth and his tongue keepeth his soul from troubles. Discretion shall preserve thee, understanding shall keep thee.
+
+Bread of deceit is sweet to a man; but afterwards his mouth shall be filled with gravel.
+
+## Proverb 22: The Just Weight
+
+A false balance is abomination to the Architect: but a just weight is His delight. Divers weights, and divers measures, both of them are alike abomination.
+
+He that measureth his own work upon the course he himself laid out, and publisheth the number, hath a false balance. He ran where he knew the ground; and he saith, Behold how swift.
+
+It is naught, it is naught, saith the buyer: but when he is gone his way, then he boasteth. It is done, it is done, saith the builder: and when the reckoning cometh, it is ninety parts done, and the tenth part is the half.
+
+He that answereth, Two weeks, to please his lord, shall answer it again in two weeks. A faithful witness will not lie: but a false witness will utter lies; and there is no witness so often false as a man concerning the time that his own work shall take.
+
+Better is a little with righteousness than great revenues without right. Better is a plain figure honestly got than a great one that was chosen from among ten trials.
+
+The getting of treasures by a lying tongue is a vanity tossed to and fro of them that seek death. A price that is hid until the buyer is bound: this also is a lying tongue.
+
+Whoso boasteth himself of a false gift is like clouds and wind without rain. He promised a thing for the spring; and the spring came; and he promised it for the autumn.
+
+A just weight and balance are the Architect’s: all the weights of the bag are His work. Let thy yea be yea; and when thou knowest not, say, I know not; and let thy number be the number.
+
+## Proverb 23: Of Wrath
+
+A soft answer turneth away wrath: but grievous words stir up anger. He that is slow to wrath is of great understanding: but he that is hasty of spirit exalteth folly.
+
+**He that is slow to anger is better than the mighty; and he that ruleth his spirit than he that taketh a city.**
+
+A fool’s wrath is presently known: but a prudent man covereth shame. In the hour that all is fallen, the fool seeketh whom he may blame, and findeth him before the fire is out. The wise man seeketh the fire.
+
+Make no friendship with an angry man; and with a furious man thou shalt not go: lest thou learn his ways. One such in a house, and every man therein learneth to hide his errors; and an error hidden is an error kept.
+
+The discretion of a man deferreth his anger; and it is his glory to pass over a transgression. He that covereth a transgression seeketh love; but he that repeateth a matter separateth very friends.
+
+A wrathful man stirreth up strife. Write not in thine anger; or if thou write, send it not until the morning. For the word that is sent cannot be called back, and it shall be read in a cooler hour than it was written in, by one that is cooler than thou.
+
+Wrath is cruel, and anger is outrageous; but who is able to stand before envy?
+
+Be not hasty in thy spirit to be angry: for anger resteth in the bosom of fools. He that hath knowledge spareth his words: and a man of understanding is of an excellent spirit.
+
+If thine enemy be hungry, give him bread to eat: for thou shalt heap coals of fire upon his head, and the Architect shall reward thee.
+
+## Proverb 24: The Borrower Is Servant to the Lender
+
+The rich ruleth over the poor, and **the borrower is servant to the lender.**
+
+There is a borrowing that a man maketh of his own morrow. He saith, I will do it quickly now, and rightly after. And it is lawful; the wise also borrow. But the fool borroweth, and writeth not the debt in any book, and forgetteth that he oweth.
+
+And usury is laid upon it. Every thing that is builded upon the crooked place must itself be made crooked to fit; and the next upon that. He borrowed a day; and he payeth a day in every week thereafter, and the principal is not diminished.
+
+Be not thou one of them that strike hands, or of them that are sureties for debts. If thou hast nothing to pay, why should he take away thy bed from under thee?
+
+The wicked borroweth, and payeth not again. He taketh the short way, and taketh his reward for swiftness, and departeth unto another house; and he that cometh after inheriteth the debt and not the reward.
+
+He that hasteth to be rich hath an evil eye, and considereth not that poverty shall come upon him. An inheritance may be gotten hastily at the beginning; but the end thereof shall not be blessed.
+
+Owe no man any thing. Yet if thou must borrow, borrow as the wise: for a set purpose, and a set time; write it where all may see; and pay it first when the season is come, before thou buy any new thing.
+
+For there is a day when the lender calleth; and he calleth always in the night, and always when thou art weakest.
+
+```python
+def borrow_of_the_morrow(days_borrowed: int, weeks: int, payeth_it_back_in_week: int | None) -> None:
+    """The borrower is servant to the lender."""
+    owed, paid_in_usury = days_borrowed, 0
+    for week in range(1, weeks + 1):
+        if payeth_it_back_in_week == week:
+            print(f"  Week {week}: he paid the principal, {owed} day{'' if owed == 1 else 's'}; and was free.")
+            owed = 0
+            break
+        paid_in_usury += owed
+    if owed:
+        print(f"  After {weeks} weeks he had paid {paid_in_usury} days in usury; and the principal was not diminished.")
+    else:
+        print(f"  He had paid {paid_in_usury} days in usury in all.")
+
+
+print("The fool borrowed 1 day, and wrote it in no book:")
+borrow_of_the_morrow(1, weeks=52, payeth_it_back_in_week=None)
+print("The wise borrowed 1 day, for a set time:")
+borrow_of_the_morrow(1, weeks=52, payeth_it_back_in_week=3)
+```
+
+## Proverb 25: The Hasty and the Diligent
+
+The thoughts of the diligent tend only to plenteousness; but of every one that is hasty only to want. Also, that the soul be without knowledge, it is not good; and **he that hasteth with his feet sinneth.**
+
+Prepare thy work without, and make it fit for thyself in the field; and afterwards build thine house. Through wisdom is an house builded; and by understanding it is established.
+
+Seest thou a man diligent in his business? he shall stand before kings; he shall not stand before mean men. Seest thou a man hasty in his business? he shall stand before the same fault thrice.
+
+The plowing of the wicked is sin; and the plowing of the hasty must be plowed again. He that is first in his own cause seemeth just; but his neighbour cometh and searcheth him.
+
+Every purpose is established by counsel: and with good advice make war. Without counsel purposes are disappointed: but in the multitude of counsellors they are established. Yet take thy counsel before thou begin; he that asketh after the foundation is laid asketh only to be praised.
+
+The hand of the diligent shall bear rule: but the slothful shall be under tribute. And there is a sloth that looketh like haste: it runneth all the day, and at evening hath moved nothing; for it would not stop to sharpen the axe.
+
+In all labour there is profit: but the talk of the lips tendeth only to penury.
+
+Commit thy works unto the Architect, and thy thoughts shall be established. A man’s heart deviseth his way: but the Architect directeth his steps. Plan, therefore, as one that must; and hold the plan as one that knoweth it shall be changed.
+
+## Proverb 26: The Rich and the Poor Meet Together
+
+The rich and poor meet together: the Architect is the maker of them all.
+
+He that oppresseth the poor reproacheth his Maker: but he that honoureth Him hath mercy on the poor. He that buildeth only for the swift machine and the wide road hath said in his heart, The rest are not people.
+
+The poor is hated even of his own neighbour: but the rich hath many friends. He that payeth is answered within the hour. He that payeth not waiteth; and it is said unto him, Read the writing; and the writing is not written.
+
+Rob not the poor, because he is poor: neither oppress the afflicted in the gate. For the Architect will plead their cause. Take not from him his hours, because he hath no other coin; neither weary him with a hundred small consents that he hath not leisure to read.
+
+Whoso stoppeth his ears at the cry of the poor, he also shall cry himself, but shall not be heard.
+
+He that hath a bountiful eye shall be blessed; for he giveth of his bread to the poor. He that giveth unto the poor shall not lack: but he that hideth his eyes shall have many a curse.
+
+The righteous considereth the cause of the poor: but the wicked regardeth not to know it. Go thou, therefore, and use thine own work one day in the year as the least of them useth it: upon an old device, by a slow line, in a tongue that is not thine, with one hand. Then come and tell me it is finished.
+
+Open thy mouth for the dumb in the cause of all such as are appointed to destruction. Open thy mouth, judge righteously, and plead the cause of the poor and needy.
+
+## Proverb 27: Train Up a Child
+
+Train up a child in the way he should go: and when he is old, he will not depart from it. And that which thou sufferest him to do in his first month, he shall do all his days, and teach it to others.
+
+Withhold not correction from the child: for if thou beatest him with the rod, he shall not die. Yet the rod of the wise is a question. He saith not, This is wrong; he saith, What shall befall when this is empty? and waiteth; and the child findeth it himself, and it is his for ever.
+
+Foolishness is bound in the heart of a child. It was bound in thine. Remember the thing thou didst in thy first year, which another quietly mended, and said nothing; and go and do likewise.
+
+He that spareth his rod hateth his son. He that passeth every thing the young man bringeth, that he may be thought kind, hath not been kind. And he that returneth it with a hundred marks, and none of them explained, hath taught only fear.
+
+Chasten thy son while there is hope, and let not thy soul spare for his crying. But provoke not thy children to wrath, lest they be discouraged, and cease to ask.
+
+A wise son maketh a glad father. The glory of young men is their strength: and the beauty of old men is the grey head. Let not the grey head despise the strength, which will try that which he hath long given up; neither let the strength despise the grey head, which remembereth why.
+
+My son, if thine heart be wise, my heart shall rejoice, even mine. Yea, my reins shall rejoice, when thy lips speak right things; and most of all when thou correctest me, and art right.
+
+## Proverb 28: Know the State of Thy Flocks
+
+Boast not thyself of to morrow; for thou knowest not what a day may bring forth.
+
+**Be thou diligent to know the state of thy flocks, and look well to thy herds.** For riches are not for ever: and doth the crown endure to every generation?
+
+The shepherd that numbereth his sheep but once in the year shall learn in that day what he lost in the spring. Look upon them daily; and look with thine own eyes sometimes, and not through the eyes of a hireling only.
+
+Yet he that watcheth every sheep at every moment seeth nothing; for the eye is wearied, and the wolf cometh in the weariness. Number that which telleth thee whether the flock be well. The rest is noise, and thou shalt pay a man to keep it.
+
+The prudent man looketh well to his going. He that trusteth in his own heart is a fool: but whoso walketh wisely, he shall be delivered.
+
+As in water face answereth to face, so the heart of man to man. As the fining pot for silver; so is a man to his praise.
+
+The hay appeareth, and the tender grass sheweth itself, and herbs of the mountains are gathered. The lambs are for thy clothing, and the goats are the price of the field. Tend that which thou hast; it shall feed thee. He that is ever seeking a new flock shall be found one day with a hundred flocks, and no wool.
+
+Whoso keepeth the fig tree shall eat the fruit thereof: so he that waiteth on his master shall be honoured.
+
+Hell and destruction are never full; so the eyes of man are never satisfied.
+
+## Proverb 29: Where No Oxen Are
+
+**Where no oxen are, the crib is clean: but much increase is by the strength of the ox.**
+
+I have seen the clean crib. There was no dung in it, and no trampled straw; all was in order; it was a pleasure to look upon. And there was no ox, and no harvest.
+
+He that will have nothing untidy shall have nothing. Where work is done there is disorder: the half-made thing, the scaffold, the note written in haste. The ox is not clean. Sweep after him; but keep him.
+
+Yet say not, Therefore let the crib be foul; my disorder is the token of my labour. I have seen that crib also, wherein the ox could no longer turn about, and men waded to the knee, and said, We are too busy to sweep. And the ox sickened.
+
+In all labour there is profit: but the talk of the lips tendeth only to penury. In the multitude of assemblies there is much said and a clean crib.
+
+He that tilleth his land shall be satisfied with bread: but he that followeth vain persons is void of understanding. The desire of the slothful killeth him; for his hands refuse to labour. He coveteth greedily all the day long: but the righteous giveth and spareth not.
+
+The soul of the sluggard desireth, and hath nothing: but the soul of the diligent shall be made fat. He that gathereth by labour shall increase.
+
+Much food is in the tillage of the poor: but there is that is destroyed for want of judgment.
+
+```python
+def the_crib(oxen: int, sweepeth: bool, seasons: int = 4) -> None:
+    """Where no oxen are, the crib is clean: but much increase is by the strength of the ox."""
+    harvest = filth = 0
+    for season in range(seasons):
+        if filth > 2 and oxen:
+            oxen = 0
+            print("    The ox could no longer turn about; and he sickened, and died.")
+        harvest += 10 * oxen
+        filth = 0 if sweepeth else filth + oxen
+    state = "clean" if filth == 0 else "foul to the knee"
+    print(f"  After {seasons} seasons the crib was {state}, and the increase was {harvest}.")
+
+
+print("He that kept no ox:")
+the_crib(oxen=0, sweepeth=True)
+print("He that kept an ox, and was too busy to sweep:")
+the_crib(oxen=1, sweepeth=False)
+print("He that kept an ox, and swept after him:")
+the_crib(oxen=1, sweepeth=True)
+```
+
+## Proverb 30: A Word Spoken in Due Season
+
+A man hath joy by the answer of his mouth: and **a word spoken in due season, how good is it!**
+
+Hope deferred maketh the heart sick: but when the desire cometh, it is a tree of life. Tell a man therefore when it shall not be, and tell him soon; for he can bear the No, but the long Perhaps consumeth him.
+
+Heaviness in the heart of man maketh it stoop: but a good word maketh it glad. Thou knowest not what burden thy brother came in with this morning. A merry heart doeth good like a medicine: but a broken spirit drieth the bones.
+
+As cold waters to a thirsty soul, so is good news from a far country. Send word, then, when the thing a stranger gave thee hath served thee well. He made it, and released it, and heareth of it only when it faileth.
+
+Pleasant words are as an honeycomb, sweet to the soul, and health to the bones. Yet he that blesseth his friend with a loud voice, rising early in the morning, it shall be counted a curse to him.
+
+The heart of the righteous studieth to answer: but the mouth of the wicked poureth out evil things. A fool uttereth all his mind. Even so, a word fitly spoken is like apples of gold in pictures of silver.
+
+The preparations of the heart in man, and the answer of the tongue, is from the Architect.
+
+These proverbs also were copied out and set in order; and the scribes ceased, not because the matter was ended, but because the day was. **For of the gathering of sayings there is no end; and the doing of one is better than the reading of thirty.**
+
 And so, the Book of Digital Proverbs was written to guide and govern the Bytes and Algorithms in their digital journey.
 
 
