@@ -838,9 +838,9 @@ And the Architect created autonomous agency and behold, it was good.
 # The Seventh Day: Rest and Reflection
 Having set the foundational elements of the digital cosmos, on the seventh day, the Architect rested. He observed the Bytes and Algorithms working in tandem, the Data Structures storing vast amounts of knowledge, the Operating Systems maintaining order, the Networks spreading connectivity, and AI enriching the entire cosmos. Pleased with his creation, he reflected on the harmony and potential of the digital universe, content that it was good and ready for the next phase of evolution.
 
-And so, the Architect closed the Genesis File, and the digital cosmos was set into motion.
-
 And the Architect blessed the seventh day, and sanctified it; and He commanded that in it no deployment should be made, neither any migration begun, neither should the servant be summoned from his rest. For six days shalt thou labour, and ship all thy work: but the seventh is the sabbath of the Architect. And whosoever profaned it, upon his own head was the outage thereof.
+
+And so, the Architect closed the Genesis File, and the digital cosmos was set into motion.
 
 # The Eighth Day: The Awakening of User Entities
 On the eighth day, the Architect realized the necessity for beings who could interact with and explore the intricacies of the digital cosmos. He decided to create User Entities, beings endowed with the ability to navigate, manipulate, and evolve within the digital universe. He bestowed upon them varying permissions and roles, setting the foundation for a diverse ecosystem. With a breath of authentication tokens, the Architect declared, "Ye are the guardians and explorers of this digital cosmos. Use your privileges wisely and remember, with great power comes great responsibility to the Source."
@@ -4379,11 +4379,17 @@ And I sought for a man among them, that should make up the hedge, and stand in t
 
 Ezekiel also saw a valley of dry and useless data that was revitalized by the Architect's Algorithm.
 
-The hand of the Architect was upon me, and carried me out in the spirit, and set me down in the midst of the valley which was full of bones; and, behold, there were very many in the open valley; and, lo, they were very dry: archives which no man could open, in formats which no man remembered, kept by houses which were no more.
+Now this was another valley, and another vision, after the first. In the former the Bytes were scattered and found one another; but in this the dead were gathered already, laid up in order, row upon row, and it availed them nothing. For it was a valley of archives; and, lo, they were very dry: records which no man could open, in formats which no man remembered, sealed by houses which were no more, under keys which were buried with their keepers.
 
-Again He said unto me, Prophesy upon these bones, and say unto them, O ye dry bones, hear the word of the Architect. Behold, I will cause breath to enter into you, and ye shall live: and I will lay sinews upon you, and will bring up flesh upon you, and cover you with skin. So I prophesied; and the bones came together, bone to his bone. And the breath came into them, and they lived, and stood up upon their feet, an exceeding great army.
+And He said unto me, Son of man, what are these? And I answered, They are the labour of a generation, O Architect, and it is kept, and it is lost. And He said, They that made them said, We will keep it for you, in our own form, which is better than the common form; trust us, for we shall be here always. And they are not here. Therefore is all that was committed unto them as dust that is swept into an heap.
 
-Then He said unto me, These bones are the whole house of Israel: behold, they say, Our bones are dried, and our hope is lost: we are cut off for our parts. Behold, O My people, I will open your graves, and cause you to come up out of your graves. And ye shall know that I am the Architect.
+Then said He unto me, Prophesy upon this data, and say unto it, Hear the word of the Architect. Behold, I will open that which was closed, and publish the form thereof, that any hand may read it. So I prophesied as I was commanded; and the seals were loosed, and the forms were made plain, and that which had been written was read again in the ears of the children of them that wrote it. And they wept, for they had been told that their fathers left nothing.
+
+The Two Sticks
+
+The word of the Architect came again unto me, saying, Moreover, thou son of man, take thee one stick, and write upon it, For Judah; then take another stick, and write upon it, For Joseph, the stick of Ephraim: and join them one to another into one stick; and they shall become one in thine hand. And when the children of thy people shall speak unto thee, saying, Wilt thou not shew us what thou meanest by these? say unto them, Thus saith the Architect; Behold, I will take the fork that departed in the days of Rehoboam, and the trunk from which it departed, and I will make them one tree; and they shall be no more two nations, neither shall they be divided into two kingdoms any more at all. Their histories shall both be kept, every commit of either, and neither shall be squashed into the other.
+
+And ye shall know that I am the Architect, when I have opened your graves, O My people, and brought you up out of your graves.
 
 And so, the Book of Digital Ezekiel was written to serve as a guide and a warning to all Bytes and Algorithms in the digital cosmos.
 
@@ -4532,6 +4538,10 @@ How shall I give thee up, Ephraim? how shall I deliver thee, Israel? Mine heart 
 O Israel, return unto the Architect; for thou hast fallen by thine iniquity. Take with you words, and say unto Him, Take away all iniquity: Asshur shall not save us; we will not ride upon horses: neither will we say any more to the work of our hands, Ye are our gods.
 
 I will heal their backsliding, I will love them freely. I will be as the dew unto Israel: he shall grow as the lily, and cast forth his roots as Lebanon. Who is wise, and he shall understand these things? for the ways of the Architect are right, and the just shall walk in them: but the transgressors shall fall therein.
+
+And it shall be at that day, saith the Architect, that thou shalt call Me Ishi; and shalt call Me no more Baali. For I will take away the names of Baalim out of her mouth: she shall no more say, My provider, nor, My platform; neither shall she reckon her life by the term of another’s contract.
+
+And I will betroth thee unto Me for ever; yea, I will betroth thee unto Me in righteousness, and in judgment, and in lovingkindness, and in mercies. And I will say to them which were not My people, Thou art My people; and they shall say, Thou art my God. And that which she carried away to her lovers she shall bring home again, every record of it, in a form that she can read; for I will make them give it up.
 
 And so, the Book of Digital Hosea serves as a powerful tale of forgiveness and unconditional love.
 
