@@ -4364,6 +4364,31 @@ I called upon Thy name, O Architect, out of the low dungeon. Thou hast heard my 
 
 For the Architect will not cast off for ever. To crush under His feet all the prisoners of the earth, to turn aside the right of a man before the face of the most High, to subvert a man in his cause, the Architect approveth not. Out of the mouth of the most High proceedeth not evil and good? Let us lift up our heart with our hands unto God in the heavens.
 
+```python
+AFFLICTIONS = [
+    "He hath hedged me about, that I cannot get out",
+    "He hath made my chain heavy",
+    "He shutteth out my prayer",
+    "He hath filled me with bitterness",
+    "He hath broken my teeth with gravel stones",
+]
+
+
+def new_every_morning(nights: int = 5) -> None:
+    """It is of the Architect's mercies that we are not consumed."""
+    burden = 0
+    for night in range(1, nights + 1):
+        burden += night
+        print(f"Night {night}: {AFFLICTIONS[night - 1]}. The burden is {burden}.")
+        mercies = burden  # His compassions fail not; they are measured to the day
+        burden -= mercies
+        print(f"Morning {night}: His mercies are new, {mercies} for {mercies}. The burden is {burden}.")
+    print("This I recall to my mind, therefore have I hope. Great is Thy faithfulness.")
+
+
+new_every_morning()
+```
+
 
 
 ## Chapter 4: The Dimming of the Bright LEDs
