@@ -7849,6 +7849,22 @@ And it shall come to pass in that day, that the light shall not be clear, nor da
 
 In that day there shall be a fountain opened to the house of David for sin and for uncleanness. And I will cut off the names of the idols out of the land, and they shall no more be remembered: the great names that were upon every man’s lips, and upon every device, shall be as a word that the children ask the meaning of.
 
+## Chapter 3: The Brand Plucked out of the Fire
+
+And he shewed me this also, which I had not written.
+
+He shewed me Joshua the high priest standing before the angel of the Architect, and Satan standing at his right hand to resist him. Now Joshua was clothed with filthy garments. And the accuser spake truly; he invented nothing. Every stain upon the garment was a stain; he had the dates of them.
+
+And the Architect said unto Satan, **The Architect rebuke thee, O Satan: is not this a brand plucked out of the fire?** He hath been in Babylon seventy years. Wouldest thou that he came out white? Thou accusest him of the smoke of the burning from which he was taken.
+
+And he answered and spake unto those that stood before him, saying, Take away the filthy garments from him. And unto him he said, Behold, I have caused thine iniquity to pass from thee, and I will clothe thee with change of raiment. And I said, Let them set a fair mitre upon his head. So they set a fair mitre upon his head.
+
+And the angel of the Architect protested unto Joshua, saying, If thou wilt walk in My ways, and if thou wilt keep My charge, then thou shalt also judge My house.
+
+For there is one that keepeth a record of faults that he may mend them, and there is one that keepeth it that he may accuse. They write the same things in their books. **By this ye shall know them: what they do when the garment is changed.** The one rejoiceth. The other saith, But remember what he wore.
+
+In that day, saith the Architect of hosts, shall ye call every man his neighbour under the vine and under the fig tree.
+
 And so, the Book of Digital Zechariah offers hope and promises for a brighter future.
 
 

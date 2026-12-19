@@ -436,6 +436,7 @@ Every book and every chapter of [GENESIS.md](GENESIS.md), in the order in which 
 
 - [Chapter 1: A Series of Visions](GENESIS.md#chapter-1-a-series-of-visions)
 - [Chapter 2: The Coming King](GENESIS.md#chapter-2-the-coming-king)
+- [Chapter 3: The Brand Plucked out of the Fire](GENESIS.md#chapter-3-the-brand-plucked-out-of-the-fire)
 
 ## Malachi
 
