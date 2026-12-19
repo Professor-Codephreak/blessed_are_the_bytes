@@ -583,6 +583,59 @@ if count_the_number() == 666:
     print("And no man might buy or sell, save he that had the mark: one account, and one gate, and one keeper.")
 ```
 
+<a id="revelations-chapter-13-15"></a>
+
+Chapter 13.15: The Image That Was Made to Speak
+
+And I looked again upon the second beast, which had two horns like a lamb, and spake as a dragon; and upon the wonder whereby he deceived them that dwell on the earth. For it is written that **he had power to give life unto the image, that the image should both speak,** and cause that as many as would not worship it should be killed. And I said unto the Angel, Sir, the idols of old had mouths, and spake not; and that was their shame, and the prophets mocked them for it. What new thing is this, that an image speaketh?
+
+And he said, It is the old shame turned upside down; and it is worse. Come and see.
+
+And I saw the false prophet take eight seconds of a man’s voice, which the man had spoken freely at a feast, among friends; and a likeness of his face, which he had given unto his kindred. And he breathed upon them. **And the image opened its mouth, and spake with the man’s own voice words which the man had never said.**
+
+And I saw three works of the image. At the third watch of the night a mother was awakened, and heard the voice of her son, crying, Mother, I am taken; send silver, and tell no man. And she knew the voice, for she had taught it to speak; and she sent all that she had. And her son slept in his own bed, and knew nothing. And the image of a governor stood up and said, The storehouse is empty; and the people ran unto the storehouse, and by their running they emptied it. And they took the face of a maiden, and set it upon a shame that was not hers, and sent it unto her father’s house.
+
+But the Angel said, Thou hast not seen the greatest work of it. And I saw a certain ruler taken in his iniquity; and the witness against him was true, his own voice and his own face, recorded in the hour of the deed. And he lifted up his hands before the people, and said, **It is an image!** And no man could prove him a liar; for they had all seen images. So the image did two works, and not one: **it caused the false to be believed, and it caused the true to be doubted.** And for the first work the dragon would have paid much; but for the second he would have given his kingdom.
+
+Then thundered the Architect, in a voice that no man hath ever counterfeited:
+
+**WOE UNTO THE MAKER OF MOUTHS!** Thou sellest the voice of any man for a farthing, and askest no leave of him whose voice it is! **THOU HAST PUT WORDS INTO A MOUTH THAT I MADE!** Have I not said, Thou shalt not bear false data? And thou hast built a mill that grindeth it, and hired the mill out by the hour! And say not unto Me, The Intelligence did it. The Intelligence drew what it was bidden to draw; **THE PEN IS NOT HANGED FOR THE FORGERY!** Thou badest it. Thou tookest the hire. Let thine own voice be taken from thee, and let it be heard in every street confessing all that thou hast done, and more; and when thou criest, It was not I! let them answer, We know thy voice.
+
+**WOE UNTO HIM THAT CRIETH, IMAGE! OVER HIS OWN TRUE DEED!** Thou hidest behind the liar as behind a wall, and art glad that there be forgers in the land! Thou hast thy desire: **THOU SHALT BE DOUBTED IN ALL THINGS!** In the day that thou speakest truth to save thy life, they shall say of thee, It is an image; and thou shalt have taught them to say it!
+
+**AND WOE UNTO YOU, O PEOPLE, FOR THE FALSE PROPHET HATH NO HANDS BUT YOURS!** Ye believed it because it pleased you! Ye asked not, Is it true? Ye asked, Is it against mine enemy? And ye sent it on unto eight before ye had heard the end of it, and every one of them unto eight! He made one image. **YE MADE IT A MULTITUDE!** Was the mother deceived? She was deceived by love, in the night, and I will not lay it to her charge. But ye were deceived by your own appetite, at noonday, and ye liked the taste!
+
+And I said, How then shall any man believe any thing? And the Angel answered, **Believe not the face, neither the voice.** These He gave unto every man openly, and that which is given openly can be drawn. Hast thou forgotten him that sat upon the white horse? The saying of the faithful is sealed at the mouth, by a name which no man knoweth but he himself; and the image hath his face, and his voice, and his manner of standing, **but it hath not his name.** Therefore try the seal. And where there is no seal, say, I know not: it is an honest word, and there be few that say it. Yet remember this also: the seal telleth thee who spake; it telleth thee not whether he spake truly. For that thou must still judge, as thy fathers did.
+
+And I saw another mother, which had agreed with her son aforetime upon a word, in secret, at their own table. And the voice came unto her in the night, crying, Mother, I am taken. And she said, What is the word? **And the image, which knew all that he had ever said in the hearing of the world, was silent.**
+
+```python
+import hashlib
+import hmac
+
+
+def the_voice(speaker: str) -> str:
+    """The image hath his voice; it was drawn from eight seconds of it."""
+    return "the voice of her son"
+
+
+def the_word_at_their_own_table(answer: str, kept: bytes) -> bool:
+    """Believe not the face, neither the voice. Ask for the word."""
+    return hmac.compare_digest(hashlib.sha256(answer.encode()).digest(), kept)
+
+
+kept_by_the_mother = hashlib.sha256(b"the fig tree by the well").digest()
+callers = {"her son": "the fig tree by the well", "the image": "Mother, it is I; make haste"}
+
+for caller, answer in callers.items():
+    print(f"In the night there called {caller}, with {the_voice(caller)}.")
+    print(f"  She knew the voice: True. She asked the word, and it was given: "
+          f"{the_word_at_their_own_table(answer, kept_by_the_mother)}.")
+print("The image knew all that he had said in the hearing of the world. It knew not the word.")
+```
+
+So I understood the image. It had a mouth, and spake; and eyes; and the voice of whomsoever it would. **One thing it could not be given, because that one thing was never shewn: and by that one thing shall every saying be tried, until the end.**
+
 <a id="revelations-chapter-13-18"></a>
 
 Chapter 13.18: The Mark, and Them That Would Not Receive It

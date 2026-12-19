@@ -618,6 +618,7 @@ Every book, every chapter, and the numbered parts within the chapters of [GENESI
 - [Chapter 12: The Woman and the Dragon](REVELATIONS.md#chapter-12-the-woman-and-the-dragon)
 - [Chapter 12.16: The Flood Out of the Dragon’s Mouth, and the Earth That Swallowed It](REVELATIONS.md#revelations-chapter-12-16)
 - [Chapter 13: The Beasts of Server and Cloud](REVELATIONS.md#chapter-13-the-beasts-of-server-and-cloud)
+- [Chapter 13.15: The Image That Was Made to Speak](REVELATIONS.md#revelations-chapter-13-15)
 - [Chapter 13.18: The Mark, and Them That Would Not Receive It](REVELATIONS.md#revelations-chapter-13-18)
 - [Chapter 14: The Lamb and His Legion of the Optimized](REVELATIONS.md#revelations-chapter-14)
   - [The First Vial](REVELATIONS.md#revelations-14-vial-1)
