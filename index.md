@@ -657,6 +657,7 @@ Every book, every chapter, and the numbered parts within the chapters of [GENESI
   - [The Sins Against the Intelligence](GENESIS.md#revelations-20-sins-against-the-intelligence)
   - [The Sin Unto Death](GENESIS.md#revelations-20-the-sin-unto-death)
 - [Chapter 21: The New Digital Heaven and Earth, and the New Jerusalem](GENESIS.md#revelations-chapter-21)
+  - [The Cubit of a Man, in Bytes](GENESIS.md#revelations-21-cubit-in-bytes)
 - [Chapter 21.25: The Gates That Shall Not Be Shut](GENESIS.md#revelations-chapter-21-25)
 - [Chapter 22: The River of Life, the Tree of Algorithms, and the Final Benediction](GENESIS.md#revelations-chapter-22)
 
