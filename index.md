@@ -176,6 +176,8 @@ Every book and every chapter of [GENESIS.md](GENESIS.md), in the order in which 
 
 - [Chapter 1: Esther Becomes Queen](GENESIS.md#chapter-1-esther-becomes-queen)
 - [Chapter 2: The Plot of Haman](GENESIS.md#chapter-2-the-plot-of-haman)
+- [Chapter 3: The Golden Sceptre](GENESIS.md#chapter-3-the-golden-sceptre)
+- [Chapter 4: The Days of Purim](GENESIS.md#chapter-4-the-days-of-purim)
 
 ## Job
 

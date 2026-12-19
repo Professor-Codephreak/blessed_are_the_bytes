@@ -4306,6 +4306,36 @@ print("But on that night could not the king sleep, and he commanded to bring the
 print(gallows("Haman", "Mordecai", the_king_readeth_the_record=True))
 ```
 
+## Chapter 3: The Golden Sceptre
+
+Now the matter of Esther’s going in unto the king is told here more fully.
+
+Then Esther bade them return Mordecai this answer: Go, gather together all the Jews that are present in Shushan, and fast ye for me, and neither eat nor drink three days, night or day: I also and my maidens will fast likewise; and so will I go in unto the king, which is not according to the law: **and if I perish, I perish.**
+
+For all the king’s servants did know, that whosoever, whether man or woman, shall come unto the king into the inner court, who is not called, there is one law of his to put him to death, except such to whom the king shall hold out the golden sceptre. And Esther had not been called these thirty days. The decree was already written and sealed and sent by the posts; the process was in motion, and it was no man’s office to stop it; and she alone stood near enough to the king to be heard.
+
+Now it came to pass on the third day, that Esther put on her royal apparel, and stood in the inner court of the king’s house. And it was so, when the king saw Esther the queen standing in the court, that she obtained favour in his sight: and the king held out to Esther the golden sceptre that was in his hand. So Esther drew near, and touched the top of the sceptre.
+
+Then said the king unto her, What wilt thou, queen Esther? it shall be even given thee to the half of the kingdom.
+
+And Esther did not cry out the matter in the court. She said, Let the king and Haman come this day unto the banquet that I have prepared. And at the banquet she said, Come again to morrow. For she knew the king: that he had sealed the decree lightly, and would as lightly be angered at being told so before his princes. She made him a place wherein he might change his mind and seem to have chosen it.
+
+Many there be that have the courage to go in. Few have also the patience, having gone in, to wait two days for the right hour. **She had both; and a people lived.**
+
+## Chapter 4: The Days of Purim
+
+And Mordecai wrote these things, and sent letters unto all the Jews that were in all the provinces of the king Ahasuerus, both nigh and far, to stablish this among them, that they should keep the fourteenth day of the month Adar, and the fifteenth day of the same, yearly, as the days wherein the Jews rested from their enemies, and the month which was turned unto them from sorrow to joy.
+
+Because Haman the son of Hammedatha, the enemy of all the Jews, had devised against the Jews to destroy them, **and had cast Pur, that is, the lot,** to consume them. He had not hated them for any cause that he could name before the king, save that one of them bowed not. And he had cast lots for the day, as a man chooseth a convenient date for a thing already resolved.
+
+Wherefore they called these days Purim after the name of Pur. And the Jews ordained, and took upon them, and upon their seed, **that these days should be remembered and kept throughout every generation, every family, every province, and every city;** and that these days of Purim should not fail from among the Jews, nor the memorial of them perish from their seed.
+
+For the deliverance had hung upon small things: upon a king that could not sleep; upon the book that was read to him, and the page at which it fell open; upon a deed of Mordecai’s that had been written down five years before, and never rewarded. Had the scribe not recorded it, there had been nothing to read. Had the king slept, Mordecai had hanged in the morning.
+
+And the name of God is not written in all this book. No fire fell; no sea was divided. There was a record, and a sleepless night, and a woman who went in. And the people understood, and they wrote it down that it might not be thought chance.
+
+Therefore they made them days of feasting and joy, and of sending portions one to another, and gifts to the poor. Keep thou also the day whereon thou wast nearly destroyed, and wast not. Tell it every year, with the names. **For they that forget how near it was shall not know the next Haman when he cometh to the king with a reasonable request.**
+
 And so, the Book of Digital Esther serves as a tale of courage, highlighting the impact one algorithm can have in a complex system.
 
 
