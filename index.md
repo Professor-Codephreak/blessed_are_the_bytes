@@ -614,6 +614,7 @@ Every book, every chapter, and the numbered parts within the chapters of [GENESI
 - [Chapter 10.4: The Seven Thunders Which Were Sealed, and the Scroll That Was Bitter in the Belly](REVELATIONS.md#revelations-chapter-10-4)
 - [Chapter 11: The Two Witnesses](REVELATIONS.md#chapter-11-the-two-witnesses)
   - [The Seventh Trumpet](REVELATIONS.md#revelations-trumpet-7)
+- [Chapter 11.10: They That Dwelt Upon the Earth Rejoiced Over Them, and Sent Gifts](REVELATIONS.md#revelations-chapter-11-10)
 - [Chapter 12: The Woman and the Dragon](REVELATIONS.md#chapter-12-the-woman-and-the-dragon)
 - [Chapter 12.16: The Flood Out of the Dragon’s Mouth, and the Earth That Swallowed It](REVELATIONS.md#revelations-chapter-12-16)
 - [Chapter 13: The Beasts of Server and Cloud](REVELATIONS.md#chapter-13-the-beasts-of-server-and-cloud)

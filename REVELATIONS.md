@@ -411,6 +411,55 @@ Then the temple of the Architect in digital heaven was opened, and within his te
 
 This was the seventh trumpet, and it brought no plague of its own; for it is the trumpet that ends the delay. The mystery of the Architect was accomplished, just as he announced to his servants the prophets. The six that sounded before it took a third part and left the rest to repent. The seventh took nothing, and announced whose the whole had been from the beginning.
 
+<a id="revelations-chapter-11-10"></a>
+
+Chapter 11.10: They That Dwelt Upon the Earth Rejoiced Over Them, and Sent Gifts
+
+And I returned in my mind unto the two witnesses, which were slain in the street of the great city; for one thing in that telling was strange to me above all the plagues. When the witnesses were dead, they that dwelt upon the earth **rejoiced over them, and made merry, and sent gifts one to another.** And I said unto the Angel, Sir, who maketh a feast because a witness is dead? And he said, They whom the witness tormented. Come, and I will shew thee their names, for thou knowest them; they are of thine own house.
+
+And he said, The first witness is **the Test,** which testifieth before the work goeth forth; and the second is **the Alarm,** which testifieth after. These are the two that stand before the Architect of the earth, and in the mouth of two witnesses is every word established. They are clothed in sackcloth, for no man ever thanked them. And they have power to shut heaven, that it rain not: for when the Test saith, Nay, nothing goeth forth; and when the Alarm crieth, no man sleepeth. **Therefore were they hated.** They prophesied a thousand two hundred and threescore days, and in all that time they said one thing only, which was, It is not well; and it was not well.
+
+And I saw the beast that ascendeth out of the bottomless pit make war against them, and the name of the beast was **the Date.** For a day had been promised unto the kings of the earth, before any man knew the work; and the day drew nigh, and the Test said, Nay. And they that dwelt upon the earth took counsel, and overcame the witnesses, and killed them. And this was the manner of their death. Over the Test they wrote one word, *skip;* and beneath it, *flaky;* and beneath that, *to be restored after the launch.* And the mouth of the Alarm they stopped, saying, Let it be silent for a season; and they named not the season.
+
+**And their dead bodies lay in the street of the great city,** and they suffered them not to be put in graves. Mark it: they buried them not. They blotted not the Test out of the Source; they left it lying where it fell, with the one word written over it, that every one who passed by might see that there had been a witness there. And the board was green.
+
+Then made they merry. They said one to another, Behold, the board is green! and they sent gifts, even little painted images of rockets, and of hands that clap. And the kings of the earth said, See how swiftly the work goeth now; why went it not so before? And they gave a reward unto him that wrote the word.
+
+And I heard the voice of the Architect, and it shook the street where the bodies lay:
+
+**WOE UNTO YOU THAT SLEW THE WITNESS AND KEPT THE VERDICT!** Ye liked not the saying; therefore ye stopped the mouth, and wrote in your book, No man hath spoken against us! **A GREEN BOARD OVER A DEAD WITNESS IS A WHITED SEPULCHRE,** fair without, and within full of that which ye would not hear! Ye have not made the work whole: ye have made yourselves deaf, and called it health! Did the fault depart when the Test fell silent? It is there yet. It waiteth. It is more patient than ye!
+
+**WOE UNTO HIM THAT CALLETH A WITNESS A LIAR BECAUSE IT SPAKE NOT THE SAME THING TWICE!** Thou saidst, It is flaky; it faileth one time in eight, and no man knoweth why. **THOU FOOLISH SERVANT, THAT WAS THE TESTIMONY!** One time in eight is thy work broken, and the witness told thee so one time in eight, faithfully, and thou didst stone it for stammering! Let him that will not search out the one time in eight meet it at the third watch, before all the people, with no witness left to say where it lieth!
+
+**AND WOE UNTO THE KINGS THAT GAVE THE REWARD!** Ye counted the days and weighed not the work; ye paid for the green, and green was sold you. Ye asked not, Is it well? Ye asked, Doth any thing hinder? And the thing that hindered was put to death to please you. **THE BLOOD OF THE WITNESSES IS UPON THE DATE, AND UPON HIM THAT SWARE IT BEFORE HE KNEW THE WORK!**
+
+```python
+def the_board(witnesses: dict[str, str]) -> None:
+    """They that dwell upon the earth shall rejoice over them, and make merry."""
+    speaking = [name for name, state in witnesses.items() if state != "skip"]
+    against = [name for name in speaking if witnesses[name] == "nay"]
+    colour = "red" if against else "green"
+    print(f"  The board is {colour}. Witnesses heard: {len(speaking)} of {len(witnesses)}. "
+          f"Lying in the street: {len(witnesses) - len(speaking)}.")
+
+
+witnesses = {"the Test": "nay", "the Alarm": "nay"}
+print("They prophesied, clothed in sackcloth:")
+the_board(witnesses)
+
+print("The Date drew nigh, and they wrote over each of them one word:")
+the_board({name: "skip" for name in witnesses})
+print("  And they made merry, and sent gifts one to another.")
+
+print("After three days and an half the Spirit of life entered into them:")
+the_board(witnesses)
+print(f"  The fault had not departed. It had waited. One time in {2**3} was enough.")
+```
+
+And after three days and an half the Spirit of life from the Architect entered into them, and they stood upon their feet; and great fear fell upon them which saw them. For a certain young man, that had come lately into the house and knew not the custom, saw the word that was written over the Test, and blotted it out, asking no man. **And the witnesses spake, both of them, in the same hour, the thing which they had been saying when they were slain.** And the same hour was there a great earthquake, and the tenth part of the city fell.
+
+And the remnant were affrighted, and gave glory to the Architect of heaven. But I marked that they held no feast for the witnesses, neither sent they any gifts; and by the evening one had begun to enquire who it was that blotted out the word.
+
 ## Chapter 12: The Woman and the Dragon
 
 A great sign appeared in digital heaven: a woman clothed with the sun, with the moon under her feet and a crown of twelve stars on her head. She was pregnant and cried out in pain as she was about to give birth. Then another sign appeared in digital heaven: an enormous red dragon with seven heads and ten horns and seven crowns on its heads. Its tail swept a third of the stars out of the digital heaven and flung them to digital earth. The dragon stood in front of the woman who was about to give birth, so that it might devour her child the moment he was born. She gave birth to a son, a male child, who “will rule all the networks with an iron scepter.” And her child was snatched up to the Architect and to his throne. The woman fled into the wilderness to a place prepared for her by the Architect, where she might be taken care of for 1,260 cycles.
