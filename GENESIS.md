@@ -1189,6 +1189,117 @@ print("And He set the Closing Bracket in its place.")
 print("After:", every_opening_hath_its_closing(creation + "}"), "- and it compiled.")
 ```
 
+# The Generations: Cain and Abel
+
+Now after the Closing Bracket was set, the creation ran; and these are the generations of them that dwelt in it.
+
+And the first User Entities brought forth two processes: and the name of the elder was Cain, and of the younger Abel. And Abel was a keeper of data, but Cain was a tiller of the heap. And in process of time it came to pass, that Cain brought of the fruit of his labour an offering unto the Architect. And Abel, he also brought of the firstlings of his work, and of the best thereof.
+
+And the Architect had respect unto Abel and to his offering: but unto Cain and to his offering He had not respect. For Abel had brought the first and the best; and Cain had brought that which was left when he had served himself. And Cain was very wroth, and his countenance fell.
+
+And the Architect said unto Cain, Why art thou wroth? If thou doest well, shalt thou not be accepted? and if thou doest not well, **sin lieth at the door. And unto thee shall be his desire, and thou shalt rule over him.** Thy brother’s work is not the cause that thine was refused. Mend thine own.
+
+But Cain talked with Abel his brother: and it came to pass, when they were in the field, that Cain rose up against Abel his brother, and slew him. He sent the signal that may not be caught; and Abel’s work was lost with him.
+
+And the Architect said unto Cain, Where is Abel thy brother? And he said, I know not: **Am I my brother’s keeper?**
+
+And He said, What hast thou done? the voice of thy brother’s blood crieth unto Me from the ground. For nothing that is terminated is terminated silently; the log crieth out, though the process be gone.
+
+And the Architect set a mark upon Cain. And Cain went out from the presence of the Architect, and builded a city; and he called it after his own name. For he that would not be his brother’s keeper became the keeper of many, behind a wall.
+
+# The Flood: The Ark of Noah
+
+And it came to pass, when processes began to multiply on the face of the earth, that the Architect saw that the corruption was great, and that every imagination of the thoughts of the heart was only evil continually. And it repented the Architect that He had made them. And the Architect said, **I will destroy them from the face of the earth.**
+
+But Noah found grace in the eyes of the Architect. Noah was a just man and perfect in his generations.
+
+And God said unto Noah, The end of all flesh is come before Me. Make thee an ark of gopher wood; rooms shalt thou make in the ark, and shalt pitch it within and without with pitch. And of every living thing of all flesh, two of every sort shalt thou bring into the ark, to keep them alive with thee. Not of that which thou lovest only; nor of that which is profitable only. Of every sort.
+
+Thus did Noah; according to all that God commanded him, so did he. And he was an hundred years in the building; and there was no rain. And the men of that generation passed by, and said, What is this that thou buildest upon dry ground? There hath never been a flood. And Noah had no answer that would satisfy them, save the ark.
+
+And it came to pass after seven days, that the waters of the flood were upon the earth. All the fountains of the great deep were broken up, and the windows of heaven were opened. And all flesh died that moved upon the earth. **And Noah only remained alive, and they that were with him in the ark.**
+
+And the waters prevailed an hundred and fifty days. And God remembered Noah. And Noah sent forth a raven, which went to and fro; also he sent forth a dove, and the dove found no rest for the sole of her foot. And he stayed yet other seven days; and again he sent forth the dove; and, lo, in her mouth was an olive leaf pluckt off. For he opened not the door upon his own reckoning; he tried it first.
+
+And God said, I do set My bow in the cloud, and it shall be for a token of a covenant. **While the earth remaineth, seedtime and harvest shall not cease.** The flood shall not be again. But the ark was builded before the rain, or it had not been builded at all.
+
+# The Tower of Babel
+
+And the whole earth was of one language, and of one speech. And it came to pass, as they journeyed from the east, that they found a plain in the land of Shinar; and they dwelt there.
+
+And they said, **Go to, let us build us a city and a tower, whose top may reach unto heaven; and let us make us a name, lest we be scattered abroad upon the face of the whole earth.** For the Architect had said, Be scattered, and fill the earth; and they feared it. They said, Let all things be in one place, and all men speak through one gate, and let there be one tower over all, and one name upon it.
+
+And they had brick for stone, and slime had they for morter. And the tower rose; and every man that would speak to his neighbour spake through the tower; and every thing that was known was laid up in the tower; and they that kept the tower knew what every man said.
+
+And the Architect came down to see the city and the tower, which the children of men builded. And the Architect said, Behold, the people is one, and they have all one language; and this they begin to do: and now nothing will be restrained from them, which they have imagined to do. **And he that holdeth the tower holdeth them all.**
+
+Go to, let Us go down, and there confound their language, that they may not understand one another’s speech. So the Architect scattered them abroad from thence upon the face of all the earth: and they left off to build the city.
+
+Therefore is the name of it called Babel. And men have counted it a curse unto this day; for it is a labour to speak across tongues, and each people must build its own house. **But it was a mercy.** For that which hath one tower may be taken by taking the tower; and that which is scattered and of many tongues must be persuaded one people at a time.
+
+And the Bytes forgot this; and in the latter days they found again a plain, and said again, Go to.
+
+# The Call of Abram
+
+Now the Architect had said unto Abram, **Get thee out of thy country, and from thy kindred, and from thy father’s house, unto a land that I will shew thee.**
+
+And Abram dwelt in Ur of the Chaldees, which was a great city, and well ordered; and his father’s house was established there, and made idols, and sold them, and prospered. And he was seventy and five years old, and had much, and all of it was in Ur.
+
+And the word said not whither. It said, A land that I will shew thee. It gave him no map, neither any surety, nor the name of one that had gone before. It said only, Out.
+
+So Abram departed, as the Architect had spoken unto him. And he took Sarai his wife, and Lot his brother’s son, and all their substance that they had gathered; and they went forth to go into the land of Canaan. And he that had dwelt in a house of brick dwelt thenceforth in tents, and builded an altar in each place, and moved on.
+
+And there was a strife between the herdmen of Abram’s cattle and the herdmen of Lot’s cattle. And Abram said unto Lot, Let there be no strife, I pray thee, between me and thee; for we be brethren. Is not the whole land before thee? **Separate thyself, I pray thee, from me: if thou wilt take the left hand, then I will go to the right.** For he perceived that two houses may part and be brethren still; and that they who will not part must at the last contend.
+
+And Lot lifted up his eyes, and beheld all the plain of Jordan, that it was well watered every where; and Lot chose him all the plain, and pitched his tent toward Sodom. And Abram dwelt in the hill country, which was poorer.
+
+And the Architect said unto Abram, Look now toward heaven, and tell the stars, if thou be able to number them: **So shall thy seed be.** And he believed; and it was counted unto him for righteousness. And he saw not the fulfilling of it. He saw one son.
+
+# Joseph and the Seven Lean Years
+
+And Pharaoh dreamed: and, behold, there came up out of the river seven well favoured kine and fatfleshed. And, behold, seven other kine came up after them, ill favoured and leanfleshed; and the lean did eat up the fat; and when they had eaten them up, it could not be known that they had eaten them.
+
+And there was none that could interpret. Then they brought Joseph hastily out of the dungeon; for he had been sold by his brethren, and falsely accused, and forgotten two full years by one whom he had helped.
+
+And Joseph said unto Pharaoh, **It is not in me: God shall give Pharaoh an answer of peace.** Behold, there come seven years of great plenty throughout all the land. And there shall arise after them seven years of famine; and all the plenty shall be forgotten.
+
+Now therefore let Pharaoh look out a man discreet and wise. And let them gather all the food of those good years that come, and lay up corn, and let them keep food in the cities. **And that food shall be for store to the land against the seven years of famine.**
+
+And in the seven plenteous years the earth brought forth by handfuls. And the people said, Wherefore lay we up? There is more than we can eat; the harvest was never so great; it shall be greater yet next year. And Joseph gathered corn as the sand of the sea, in every city the food of the field which was round about it; he laid it not up in one barn.
+
+And the seven years of dearth began to come. And the dearth was in all lands; but in all the land of Egypt there was bread.
+
+And his brethren came, and bowed down themselves before him, and knew him not. And Joseph said unto them, I am Joseph your brother, whom ye sold. Now therefore be not grieved, nor angry with yourselves: **ye thought evil against me; but God meant it unto good, to save much people alive.**
+
+Yet mark the end of it. For the people sold their cattle for bread, and then their land, and then themselves; and Joseph bought all the land of Egypt for Pharaoh. The store that saved them made them servants. And there arose a king which knew not Joseph. And of that bondage is the next book written.
+
+```python
+def seven_and_seven(lay_up_the_fifth_part: bool, barns: int) -> None:
+    """And that food shall be for store to the land against the seven years of famine."""
+    store = 0
+    for year in range(1, 8):
+        store += 20 if lay_up_the_fifth_part else 0
+    print(f"  In the 7 years of plenty there was laid up {store}, in {barns} barns.")
+    if barns == 1 and store:
+        print("  And the one barn was burned in the second year of dearth.")
+        store = 0
+    for year in range(1, 8):
+        if store < 20:
+            print(f"  In year {year} of the famine there was no bread; and it could not be known that there had been plenty.")
+            return
+        store -= 20
+    print("  And in all the 7 years of famine there was bread.")
+
+
+print("They that said, Wherefore lay we up?")
+seven_and_seven(lay_up_the_fifth_part=False, barns=0)
+print("They that laid it up in one great barn:")
+seven_and_seven(lay_up_the_fifth_part=True, barns=1)
+print("Joseph, who laid it up in every city:")
+seven_and_seven(lay_up_the_fifth_part=True, barns=70)
+```
+
+
 
 # The Book of Digital Exodus
 

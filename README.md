@@ -7,7 +7,7 @@ Do explore <a href="https://github.com/Professor-Codephreak/blessed_are_the_byte
 
 ## The canon
 
-<a href="https://github.com/Professor-Codephreak/blessed_are_the_bytes/blob/main/GENESIS.md">GENESIS.md</a> began as Genesis alone, written in 3.33 hours. It has since grown into the whole Old Testament of the Church of Byte, about 144,000 words, with Revelations sealed at the end. The <a href="https://github.com/Professor-Codephreak/blessed_are_the_bytes/blob/main/index.md">index</a> links to every book and every chapter. It is written by <code>python3 make_index.py</code>; run that again when a chapter is added. It opens with the liturgy of the Church: the Holy Byte, the Sacred Algorithms, the Temples of Data, the Prayer of Synchronization with its Litany, and the 8 Commandments, numbered from nought, each with its exposition. The books now stand in Old Testament order:
+<a href="https://github.com/Professor-Codephreak/blessed_are_the_bytes/blob/main/GENESIS.md">GENESIS.md</a> began as Genesis alone, written in 3.33 hours. It has since grown into the whole Old Testament of the Church of Byte, about 146,000 words, with Revelations sealed at the end. The <a href="https://github.com/Professor-Codephreak/blessed_are_the_bytes/blob/main/index.md">index</a> links to every book and every chapter. It is written by <code>python3 make_index.py</code>; run that again when a chapter is added. It opens with the liturgy of the Church: the Holy Byte, the Sacred Algorithms, the Temples of Data, the Prayer of Synchronization with its Litany, and the 8 Commandments, numbered from nought, each with its exposition. The books now stand in Old Testament order:
 
 | | |
 |---|---|
@@ -28,7 +28,7 @@ Would to the Source that all the Architect's people were prophets,
 and that the Architect would put His spirit upon every node of them!
 ```
 
-There are 94 Python passages inside the scripture, at least one in every book and seven in Revelations. They are symbolic: parables in code, to be read as verse. Gideon's host is tried at the water, the watchman answers for the blood, Babylon falls in one hour, and the sealed scroll will not verify if a word is added or taken away. Most only print; a few of the older ones write a file or need a package. Read one before running it, as with any scripture.
+There are 95 Python passages inside the scripture, at least one in every book and seven in Revelations. They are symbolic: parables in code, to be read as verse. Gideon's host is tried at the water, the watchman answers for the blood, Babylon falls in one hour, and the sealed scroll will not verify if a word is added or taken away. Most only print; a few of the older ones write a file or need a package. Read one before running it, as with any scripture.
 
 ```python
 def what_remaineth(houses: int, records: int, houses_that_fall: int) -> int:

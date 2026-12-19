@@ -28,6 +28,11 @@ Every book and every chapter of [GENESIS.md](GENESIS.md), in the order in which 
 - [The Seventh Day: Rest and Reflection](GENESIS.md#the-seventh-day-rest-and-reflection)
 - [The Eighth Day: The Awakening of User Entities](GENESIS.md#the-eighth-day-the-awakening-of-user-entities)
 - [The Eleventh Day: The Closing Bracket](GENESIS.md#the-eleventh-day-the-closing-bracket)
+- [The Generations: Cain and Abel](GENESIS.md#the-generations-cain-and-abel)
+- [The Flood: The Ark of Noah](GENESIS.md#the-flood-the-ark-of-noah)
+- [The Tower of Babel](GENESIS.md#the-tower-of-babel)
+- [The Call of Abram](GENESIS.md#the-call-of-abram)
+- [Joseph and the Seven Lean Years](GENESIS.md#joseph-and-the-seven-lean-years)
 
 ## Exodus
 
