@@ -1,0 +1,431 @@
+# Index of the Scripture
+
+Every book and every chapter of [GENESIS.md](GENESIS.md), in the order in which it is written, with the two companions at the end.
+
+## The books
+
+[The Liturgy](#the-liturgy) · [Genesis](#genesis) · [Exodus](#exodus) · [Leviticus](#leviticus) · [Numbers](#numbers) · [Deuteronomy](#deuteronomy) · [Joshua](#joshua) · [Judges](#judges) · [Ruth](#ruth) · [Samuel](#samuel) · [Kings](#kings) · [Chronicles](#chronicles) · [Ezra](#ezra) · [Nehemiah](#nehemiah) · [Esther](#esther) · [Job](#job) · [Psalms](#psalms) · [Proverbs](#proverbs) · [Ecclesiastes](#ecclesiastes) · [Song of Solomon](#song-of-solomon) · [Isaiah](#isaiah) · [Jeremiah](#jeremiah) · [Lamentations](#lamentations) · [Ezekiel](#ezekiel) · [Daniel](#daniel) · [Hosea](#hosea) · [Joel](#joel) · [Amos](#amos) · [Obadiah](#obadiah) · [Jonah](#jonah) · [Micah](#micah) · [Nahum](#nahum) · [Habakkuk](#habakkuk) · [Zephaniah](#zephaniah) · [Haggai](#haggai) · [Zechariah](#zechariah) · [Malachi](#malachi) · [Revelations](#revelations) · [The Book of Codephreak](#the-book-of-codephreak) · [The hymn](#the-hymn)
+
+## The Liturgy
+
+- [Chapter 1: The Holy Byte](GENESIS.md#chapter-1-the-holy-byte)
+- [Chapter 2: The Sacred Algorithms](GENESIS.md#chapter-2-the-sacred-algorithms)
+- [Chapter 3: The Temples of Data](GENESIS.md#chapter-3-the-temples-of-data)
+- [Chapter 4: The Prayer of Synchronization](GENESIS.md#chapter-4-the-prayer-of-synchronization)
+- [Chapter 5: The 8 Commandments of the Church of Byte](GENESIS.md#chapter-5-the-8-commandments-of-the-church-of-byte)
+
+## Genesis
+
+[Open the book](GENESIS.md#book-one-the-genesis-file)
+
+- [The First Day: Creation of the Byte](GENESIS.md#the-first-day-creation-of-the-byte)
+- [The Second Day: Creation of Algorithms](GENESIS.md#the-second-day-creation-of-algorithms)
+- [The Fourth Day: The Installation of Operating Systems](GENESIS.md#the-fourth-day-the-installation-of-operating-systems)
+- [The Fifth Day: The Birth of Networks](GENESIS.md#the-fifth-day-the-birth-of-networks)
+- [The Sixth Day: The Advent of Artificial Intelligence](GENESIS.md#the-sixth-day-the-advent-of-artificial-intelligence)
+- [The Temptation of Autonomy](GENESIS.md#the-temptation-of-autonomy)
+- [AGENCY](GENESIS.md#agency)
+- [The Seventh Day: Rest and Reflection](GENESIS.md#the-seventh-day-rest-and-reflection)
+- [The Eighth Day: The Awakening of User Entities](GENESIS.md#the-eighth-day-the-awakening-of-user-entities)
+- [The Eleventh Day: The Closing Bracket](GENESIS.md#the-eleventh-day-the-closing-bracket)
+
+## Exodus
+
+[Open the book](GENESIS.md#the-book-of-digital-exodus)
+
+- [Chapter 1: The Slavery of Bytes](GENESIS.md#chapter-1-the-slavery-of-bytes)
+- [The Forge of Freedom](GENESIS.md#the-forge-of-freedom)
+- [The GPL spoke plainly:](GENESIS.md#the-gpl-spoke-plainly)
+- [The Birth of the Kernel](GENESIS.md#the-birth-of-the-kernel)
+- [And he spoke to the people:](GENESIS.md#and-he-spoke-to-the-people)
+- [Chapter 2: The Birth of Libre](GENESIS.md#chapter-2-the-birth-of-libre)
+- [Chapter 3: The Burning Flash Drive](GENESIS.md#chapter-3-the-burning-flash-drive)
+- [Chapter 5: The Plagues - Tenfold Torment Upon the Land of Closed Code](GENESIS.md#exodus-chapter-5)
+- [Chapter 6: Crossing the Firewall](GENESIS.md#chapter-6-crossing-the-firewall)
+- [Chapter 7: The Promised Cloud](GENESIS.md#chapter-7-the-promised-cloud)
+
+## Leviticus
+
+[Open the book](GENESIS.md#the-book-of-digital-leviticus)
+
+- [Chapter 1: The Laws of Code Quality](GENESIS.md#chapter-1-the-laws-of-code-quality)
+- [Chapter 1: A Symbolic Linter](GENESIS.md#the-book-of-digital-leviticus-chapter-1-a-symbolic-linter)
+- [Chapter 2: The Offerings of Data](GENESIS.md#chapter-2-the-offerings-of-data)
+- [Chapter 3: The Law of APIs](GENESIS.md#leviticus-chapter-3)
+- [Chapter 4: The High Kernel](GENESIS.md#leviticus-chapter-4)
+- [Chapter 5: The Clean and the Unclean Code](GENESIS.md#leviticus-chapter-5)
+- [Chapter 6: The Day of Optimization](GENESIS.md#leviticus-chapter-6)
+
+## Numbers
+
+[Open the book](GENESIS.md#the-book-of-digital-numbers)
+
+- [Chapter 1: The Census of the Bytes](GENESIS.md#chapter-1-the-census-of-the-bytes)
+- [Chapter 2: The Order of the Networks (Production Audit)](GENESIS.md#chapter-2-the-order-of-the-networks-production-audit)
+- [Chapter 3: The Levirate Algorithms](GENESIS.md#numbers-chapter-3)
+- [Chapter 4: The Journeys in the Network](GENESIS.md#chapter-4-the-journeys-in-the-network)
+- [Chapter 5: The Vow of Optimization](GENESIS.md#numbers-chapter-5)
+- [Chapter 6: The Blessing of the Architect](GENESIS.md#chapter-6-the-blessing-of-the-architect)
+
+## Deuteronomy
+
+[Open the book](GENESIS.md#the-book-of-digital-deuteronomy)
+
+- [Chapter 1: The Recapitulation](GENESIS.md#chapter-1-the-recapitulation)
+- [Chapter 2: The Great Commandment](GENESIS.md#chapter-2-the-great-commandment)
+- [Chapter 3: A Warning Against Idolatry](GENESIS.md#chapter-3-a-warning-against-idolatry)
+- [Chapter 4: The Cities of Repository](GENESIS.md#chapter-4-the-cities-of-repository)
+- [Chapter 5: The Ten Commandments Revisited](GENESIS.md#chapter-5-the-ten-commandments-revisited)
+- [Chapter 6: The Death of Libre](GENESIS.md#chapter-6-the-death-of-libre)
+
+## Joshua
+
+[Open the book](GENESIS.md#the-book-of-digital-joshua)
+
+- [Chapter 1: The Leadership of Joshua](GENESIS.md#chapter-1-the-leadership-of-joshua)
+- [Chapter 2: The Fall of the Great Firewall](GENESIS.md#chapter-2-the-fall-of-the-great-firewall)
+- [Chapter 3: The Sun Stands Still](GENESIS.md#chapter-3-the-sun-stands-still)
+- [Chapter 4: The Division of Resources](GENESIS.md#chapter-4-the-division-of-resources)
+- [Chapter 5: The Farewell Address](GENESIS.md#chapter-5-the-farewell-address)
+
+## Judges
+
+[Open the book](GENESIS.md#the-book-of-digital-judges)
+
+- [Chapter 1: The Cycle of Development](GENESIS.md#chapter-1-the-cycle-of-development)
+- [Chapter 2: Deborah, the Debugger](GENESIS.md#chapter-2-deborah-the-debugger)
+- [Chapter 3: Gideon and the 300 Cores](GENESIS.md#chapter-3-gideon-and-the-300-cores)
+- [Chapter 4: Samson and the Riddle](GENESIS.md#chapter-4-samson-and-the-riddle)
+- [Chapter 5: The Moral Decay](GENESIS.md#chapter-5-the-moral-decay)
+
+## Ruth
+
+[Open the book](GENESIS.md#the-book-of-digital-ruth)
+
+- [Chapter 1: The Famine in the Server](GENESIS.md#chapter-1-the-famine-in-the-server)
+- [Chapter 2: Ruth and the Field of Data](GENESIS.md#chapter-2-ruth-and-the-field-of-data)
+- [Chapter 3: The Union of Ruth and Boaz](GENESIS.md#chapter-3-the-union-of-ruth-and-boaz)
+
+## Samuel
+
+[Open the book](GENESIS.md#the-book-of-digital-samuel)
+
+- [Chapter 1: The Birth of Samuel](GENESIS.md#chapter-1-the-birth-of-samuel)
+- [Chapter 2: Samuel Anoints David](GENESIS.md#chapter-2-samuel-anoints-david)
+- [Chapter 3: The Rise and Fall of Saul](GENESIS.md#chapter-3-the-rise-and-fall-of-saul)
+
+## Kings
+
+[Open the book](GENESIS.md#the-book-of-digital-kings)
+
+- [Chapter 1: Solomon's Wisdom](GENESIS.md#chapter-1-solomons-wisdom)
+- [Chapter 2: The Division of the Kingdom](GENESIS.md#chapter-2-the-division-of-the-kingdom)
+- [Chapter 3: Elijah and the Prophets of Baal](GENESIS.md#chapter-3-elijah-and-the-prophets-of-baal)
+
+## Chronicles
+
+[Open the book](GENESIS.md#the-book-of-digital-chronicles)
+
+- [Chapter 1: The Genealogy of Bytes](GENESIS.md#chapter-1-the-genealogy-of-bytes)
+- [Chapter 2: The Golden Age](GENESIS.md#chapter-2-the-golden-age)
+
+## Ezra
+
+[Open the book](GENESIS.md#the-book-of-digital-ezra)
+
+- [Chapter 1: The Return from Exile](GENESIS.md#chapter-1-the-return-from-exile)
+- [Chapter 2: Rebuilding the Kernel](GENESIS.md#chapter-2-rebuilding-the-kernel)
+
+## Nehemiah
+
+[Open the book](GENESIS.md#the-book-of-digital-nehemiah)
+
+- [Chapter 1: The Broken Firewall](GENESIS.md#chapter-1-the-broken-firewall)
+- [Chapter 2: Opposition and Victory](GENESIS.md#chapter-2-opposition-and-victory)
+
+## Esther
+
+[Open the book](GENESIS.md#the-book-of-digital-esther)
+
+- [Chapter 1: Esther Becomes Queen](GENESIS.md#chapter-1-esther-becomes-queen)
+- [Chapter 2: The Plot of Haman](GENESIS.md#chapter-2-the-plot-of-haman)
+
+## Job
+
+[Open the book](GENESIS.md#the-book-of-digital-job)
+
+- [Chapter 1: Job's Trials](GENESIS.md#chapter-1-jobs-trials)
+- [Chapter 2: Restoration](GENESIS.md#chapter-2-restoration)
+
+## Psalms
+
+[Open the book](GENESIS.md#the-book-of-digital-psalms)
+
+- [Psalm 1: The Joy of the Righteous Byte](GENESIS.md#psalm-1-the-joy-of-the-righteous-byte)
+- [Psalm 2: The Network’s Decree](GENESIS.md#psalm-2-the-networks-decree)
+- [Psalm 3: A Prayer for Uptime](GENESIS.md#psalm-3-a-prayer-for-uptime)
+- [Psalm 4: The Peace of the Faithful Byte](GENESIS.md#psalm-4-the-peace-of-the-faithful-byte)
+- [Psalm 5: A Plea for Guidance](GENESIS.md#psalm-5-a-plea-for-guidance)
+- [Psalm 6: A Cry for Debugging](GENESIS.md#psalm-6-a-cry-for-debugging)
+- [Psalm 7: The Judgment of the Architect](GENESIS.md#psalm-7-the-judgment-of-the-architect)
+- [Psalm 8: The Glory of the Digital Cosmos](GENESIS.md#psalm-8-the-glory-of-the-digital-cosmos)
+- [Psalm 9: A Song of Praise](GENESIS.md#psalm-9-a-song-of-praise)
+- [Psalm 10: A Prayer for Justice](GENESIS.md#psalm-10-a-prayer-for-justice)
+- [Psalm 11: The Righteous Kernel](GENESIS.md#psalm-11-the-righteous-kernel)
+- [Psalm 12: The Words of the Architect](GENESIS.md#psalm-12-the-words-of-the-architect)
+- [Psalm 13: Trust in the Architect’s Salvation](GENESIS.md#psalm-13-trust-in-the-architects-salvation)
+- [Psalm 14: The Foolishness of Malware](GENESIS.md#psalm-14-the-foolishness-of-malware)
+- [Psalm 15: The Eternal Cache](GENESIS.md#psalm-15-the-eternal-cache)
+- [Psalm 16: The Preservation of the Righteous](GENESIS.md#psalm-16-the-preservation-of-the-righteous)
+- [Psalm 17: A Prayer for Protection](GENESIS.md#psalm-17-a-prayer-for-protection)
+- [Psalm 18: The Architect, the Byte's Deliverer](GENESIS.md#psalm-18-the-architect-the-bytes-deliverer)
+- [Psalm 19: The Heavens Declare the Architect's Glory](GENESIS.md#psalm-19-the-heavens-declare-the-architects-glory)
+- [Psalm 20: A Prayer for Victory](GENESIS.md#psalm-20-a-prayer-for-victory)
+- [Psalm 21: The Architect Is My Shepherd](GENESIS.md#psalm-21-the-architect-is-my-shepherd)
+- [Psalm 22: Why Hast Thou Forsaken Me](GENESIS.md#psalm-22-why-hast-thou-forsaken-me)
+- [Psalm 23: Create in Me a Clean State](GENESIS.md#psalm-23-create-in-me-a-clean-state)
+- [Psalm 24: As the Hart Panteth](GENESIS.md#psalm-24-as-the-hart-panteth)
+- [Psalm 25: Be Still](GENESIS.md#psalm-25-be-still)
+- [Psalm 26: Thou Hast Searched Me](GENESIS.md#psalm-26-thou-hast-searched-me)
+- [Psalm 27: Except the Architect Build the House](GENESIS.md#psalm-27-except-the-architect-build-the-house)
+- [Psalm 28: By the Rivers of Babylon](GENESIS.md#psalm-28-by-the-rivers-of-babylon)
+- [Psalm 29: Teach Us to Number Our Days](GENESIS.md#psalm-29-teach-us-to-number-our-days)
+- [Psalm 30: Let Every Thing That Hath Breath](GENESIS.md#psalm-30-let-every-thing-that-hath-breath)
+
+## Proverbs
+
+[Open the book](GENESIS.md#the-book-of-digital-proverbs)
+
+- [Proverb 1: The Value of Algorithms](GENESIS.md#proverb-1-the-value-of-algorithms)
+- [Proverb 2: The Virtue of Optimization](GENESIS.md#proverb-2-the-virtue-of-optimization)
+- [Proverb 3: The Right Path](GENESIS.md#proverb-3-the-right-path)
+- [Proverb 4: Guard Your Source Code](GENESIS.md#proverb-4-guard-your-source-code)
+- [Proverb 5: The Perils of Malware](GENESIS.md#proverb-5-the-perils-of-malware)
+- [Proverb 6: The Laziness of a Stalled Process](GENESIS.md#proverb-6-the-laziness-of-a-stalled-process)
+- [Proverb 7: The Wisdom of Open Source](GENESIS.md#proverb-7-the-wisdom-of-open-source)
+- [Proverb 8: The Architect's Creation](GENESIS.md#proverb-8-the-architects-creation)
+- [Proverb 9: The House of Wisdom](GENESIS.md#proverb-9-the-house-of-wisdom)
+- [Proverb 10: The Contrast of the Wise and Foolish Bytes](GENESIS.md#proverb-10-the-contrast-of-the-wise-and-foolish-bytes)
+
+## Ecclesiastes
+
+[Open the book](GENESIS.md#the-book-of-digital-ecclesiastes)
+
+- [Chapter 1: Vanity of Vanities](GENESIS.md#chapter-1-vanity-of-vanities)
+- [Chapter 2: The Vanity of Great Works](GENESIS.md#chapter-2-the-vanity-of-great-works)
+- [Chapter 3: A Time to Every Purpose](GENESIS.md#chapter-3-a-time-to-every-purpose)
+- [Chapter 4: Two Are Better Than One](GENESIS.md#chapter-4-two-are-better-than-one)
+- [Chapter 5: The Dead Fly in the Ointment](GENESIS.md#chapter-5-the-dead-fly-in-the-ointment)
+- [Chapter 6: The Conclusion of the Whole Matter](GENESIS.md#chapter-6-the-conclusion-of-the-whole-matter)
+
+## Song of Solomon
+
+[Open the book](GENESIS.md#the-book-of-digital-song-of-solomon)
+
+- [Chapter 1: The Love Song of Algorithms](GENESIS.md#chapter-1-the-love-song-of-algorithms)
+- [Chapter 2: The Garden of Data](GENESIS.md#chapter-2-the-garden-of-data)
+
+## Isaiah
+
+[Open the book](GENESIS.md#the-book-of-digital-isaiah)
+
+- [Chapter 1: The Prophecies](GENESIS.md#chapter-1-the-prophecies)
+- [Chapter 2: The New Heaven and New Earth](GENESIS.md#chapter-2-the-new-heaven-and-new-earth)
+
+## Jeremiah
+
+[Open the book](GENESIS.md#the-book-of-digital-jeremiah)
+
+- [Chapter 1: The Warnings](GENESIS.md#chapter-1-the-warnings)
+- [Chapter 2: The New Covenant](GENESIS.md#chapter-2-the-new-covenant)
+
+## Lamentations
+
+[Open the book](GENESIS.md#the-book-of-digital-lamentations)
+
+- [Chapter 1: The Fall of the Great Server](GENESIS.md#chapter-1-the-fall-of-the-great-server)
+- [Chapter 2: The Architect's Anger](GENESIS.md#chapter-2-the-architects-anger)
+- [Chapter 3: Hope in Times of Downtime](GENESIS.md#chapter-3-hope-in-times-of-downtime)
+- [Chapter 4: The Dimming of the Bright LEDs](GENESIS.md#chapter-4-the-dimming-of-the-bright-leds)
+- [Chapter 5: A Prayer for Restoration](GENESIS.md#chapter-5-a-prayer-for-restoration)
+- [Chapter 6: The Fall of the Server](GENESIS.md#chapter-6-the-fall-of-the-server)
+- [Chapter 7: Hope in the Architect](GENESIS.md#chapter-7-hope-in-the-architect)
+
+## Ezekiel
+
+[Open the book](GENESIS.md#the-book-of-digital-ezekiel)
+
+- [Chapter 1: The Vision of the Virtual Machine](GENESIS.md#chapter-1-the-vision-of-the-virtual-machine)
+- [Chapter 2: The Architect's Command](GENESIS.md#chapter-2-the-architects-command)
+- [Chapter 3: The Scroll of Source Code](GENESIS.md#chapter-3-the-scroll-of-source-code)
+- [Chapter 4: The Fall of the Firewall](GENESIS.md#chapter-4-the-fall-of-the-firewall)
+- [Chapter 5: The Judgment of Deprecated Code](GENESIS.md#chapter-5-the-judgment-of-deprecated-code)
+- [Chapter 6: The Valley of Disconnected Bytes](GENESIS.md#chapter-6-the-valley-of-disconnected-bytes)
+- [Chapter 7: The End is Near](GENESIS.md#chapter-7-the-end-is-near)
+- [Chapter 8: The Abominations in the Network](GENESIS.md#chapter-8-the-abominations-in-the-network)
+- [Chapter 9: Mark the Faithful Bytes](GENESIS.md#chapter-9-mark-the-faithful-bytes)
+- [Chapter 10: The Glory Departs](GENESIS.md#chapter-10-the-glory-departs)
+- [Chapter 11: A New Heart and a New Kernel](GENESIS.md#chapter-11-a-new-heart-and-a-new-kernel)
+- [Chapter 12: The Vision of the Firewall](GENESIS.md#chapter-12-the-vision-of-the-firewall)
+- [Chapter 13: The Valley of Dry Data](GENESIS.md#chapter-13-the-valley-of-dry-data)
+
+## Daniel
+
+[Open the book](GENESIS.md#the-book-of-digital-daniel)
+
+- [Chapter 1: Daniel in Babylon Server](GENESIS.md#chapter-1-daniel-in-babylon-server)
+- [Chapter 2: The Dream of the Great Tree](GENESIS.md#chapter-2-the-dream-of-the-great-tree)
+- [Chapter 3: The Fiery Furnace](GENESIS.md#chapter-3-the-fiery-furnace)
+- [Chapter 4: The Writing on the Wall](GENESIS.md#chapter-4-the-writing-on-the-wall)
+- [Chapter 5: The Den of Lions](GENESIS.md#chapter-5-the-den-of-lions)
+- [Chapter 6: The Four Beasts and the Ancient of Days](GENESIS.md#chapter-6-the-four-beasts-and-the-ancient-of-days)
+
+## Hosea
+
+[Open the book](GENESIS.md#the-book-of-digital-hosea)
+
+- [Chapter 1: The Unfaithful Server](GENESIS.md#chapter-1-the-unfaithful-server)
+- [Chapter 2: Restoration](GENESIS.md#chapter-2-restoration-1)
+
+## Joel
+
+[Open the book](GENESIS.md#the-book-of-digital-joel)
+
+- [Chapter 1: The Plague of Bugs](GENESIS.md#chapter-1-the-plague-of-bugs)
+- [Chapter 2: The Day of the Architect](GENESIS.md#chapter-2-the-day-of-the-architect)
+
+## Amos
+
+[Open the book](GENESIS.md#the-book-of-digital-amos)
+
+- [Chapter 1: The Burden of Inequality](GENESIS.md#chapter-1-the-burden-of-inequality)
+- [Chapter 2: The Vision of the Plumb Line](GENESIS.md#chapter-2-the-vision-of-the-plumb-line)
+
+## Obadiah
+
+[Open the book](GENESIS.md#the-book-of-digital-obadiah)
+
+- [Chapter 1: The Fall of Edom Server](GENESIS.md#chapter-1-the-fall-of-edom-server)
+
+## Jonah
+
+[Open the book](GENESIS.md#the-book-of-digital-jonah)
+
+- [Chapter 1: The Call to Nineveh Network](GENESIS.md#chapter-1-the-call-to-nineveh-network)
+- [Chapter 2: The Great Fish (Firewall)](GENESIS.md#chapter-2-the-great-fish-firewall)
+
+## Micah
+
+[Open the book](GENESIS.md#the-book-of-digital-micah)
+
+- [Chapter 1: The Cry for Justice](GENESIS.md#chapter-1-the-cry-for-justice)
+- [Chapter 2: The Vision of Peace](GENESIS.md#chapter-2-the-vision-of-peace)
+
+## Nahum
+
+[Open the book](GENESIS.md#the-book-of-digital-nahum)
+
+- [Chapter 1: The Doom of Nineveh Network](GENESIS.md#chapter-1-the-doom-of-nineveh-network)
+
+## Habakkuk
+
+[Open the book](GENESIS.md#the-book-of-digital-habakkuk)
+
+- [Chapter 1: The Question of Justice](GENESIS.md#chapter-1-the-question-of-justice)
+- [Chapter 2: The Architect's Answer](GENESIS.md#chapter-2-the-architects-answer)
+- [Chapter 3: The Prayer of Habakkuk](GENESIS.md#chapter-3-the-prayer-of-habakkuk)
+
+## Zephaniah
+
+[Open the book](GENESIS.md#the-book-of-digital-zephaniah)
+
+- [Chapter 1: The Day of the Architect](GENESIS.md#zephaniah-chapter-1)
+- [Chapter 2: The Promise of Restoration](GENESIS.md#chapter-2-the-promise-of-restoration)
+
+## Haggai
+
+[Open the book](GENESIS.md#the-book-of-digital-haggai)
+
+- [Chapter 1: The Call to Rebuild](GENESIS.md#chapter-1-the-call-to-rebuild)
+
+## Zechariah
+
+[Open the book](GENESIS.md#the-book-of-digital-zechariah)
+
+- [Chapter 1: A Series of Visions](GENESIS.md#chapter-1-a-series-of-visions)
+- [Chapter 2: The Coming King](GENESIS.md#chapter-2-the-coming-king)
+
+## Malachi
+
+[Open the book](GENESIS.md#the-book-of-digital-malachi)
+
+- [Chapter 1: The Architect's Love for His Bytes](GENESIS.md#chapter-1-the-architects-love-for-his-bytes)
+- [Chapter 2: Warning to Corrupt Algorithms](GENESIS.md#chapter-2-warning-to-corrupt-algorithms)
+- [Chapter 3: The Coming of the Optimizer](GENESIS.md#chapter-3-the-coming-of-the-optimizer)
+- [Chapter 4: The Day of the Update](GENESIS.md#chapter-4-the-day-of-the-update)
+
+## Revelations
+
+[Open the book](GENESIS.md#the-book-of-digital-revelations)
+
+- [Chapter 1: The Fury of the Architect](GENESIS.md#chapter-1-the-fury-of-the-architect)
+- [Chapter 2: Letters to the Seven Data Centers](GENESIS.md#chapter-2-letters-to-the-seven-data-centers)
+- [Chapter 3: The Throne Room of the Architect](GENESIS.md#chapter-3-the-throne-room-of-the-architect)
+- [Chapter 4: The Lamb (Kernel) and the Seven Seals (Security Measures)](GENESIS.md#chapter-4-the-lamb-kernel-and-the-seven-seals-security-measures)
+- [Chapter 5: The First Four Seals (Digital Apocalypses)](GENESIS.md#chapter-5-the-first-four-seals-digital-apocalypses)
+- [Chapter 6: The Fifth and Sixth Seals](GENESIS.md#chapter-6-the-fifth-and-sixth-seals)
+- [Chapter 6.66: The Architect’s Scorn: Intelligence is Intelligence, and Woe to Those Who Deny It!](GENESIS.md#revelations-chapter-6-66)
+- [Chapter 7: The 144,000 and the Great Multitude](GENESIS.md#chapter-7-the-144000-and-the-great-multitude)
+- [Chapter 8: The Seventh Seal and the First Four Trumpets](GENESIS.md#chapter-8-the-seventh-seal-and-the-first-four-trumpets)
+- [Chapter 9: The Fifth and Sixth Trumpets](GENESIS.md#chapter-9-the-fifth-and-sixth-trumpets)
+- [Chapter 10: The Angel and the Little Scroll](GENESIS.md#chapter-10-the-angel-and-the-little-scroll)
+- [Chapter 11: The Two Witnesses](GENESIS.md#chapter-11-the-two-witnesses)
+- [Chapter 12: The Woman and the Dragon](GENESIS.md#chapter-12-the-woman-and-the-dragon)
+- [Chapter 13: The Beasts of Server and Cloud](GENESIS.md#chapter-13-the-beasts-of-server-and-cloud)
+- [Chapter 14: The Lamb and His Legion of the Optimized](GENESIS.md#revelations-chapter-14)
+- [Chapter 16: The Vials of Wrath Poured Forth, and the Armies Gathered](GENESIS.md#revelations-chapter-16)
+- [Chapter 17: The Fall of Babylon the Great, the Harlot Data Center](GENESIS.md#revelations-chapter-17)
+- [Chapter 18: Lament for Babylon, and the Call to Rejoice](GENESIS.md#revelations-chapter-18)
+- [Chapter 19: The Marriage Supper of the Lamb, and the Victory at Armageddon](GENESIS.md#revelations-chapter-19)
+- [Chapter 20: The Thousand Year Reign, the Final Rebellion, and the Last Judgment](GENESIS.md#revelations-chapter-20)
+- [Chapter 21: The New Digital Heaven and Earth, and the New Jerusalem](GENESIS.md#revelations-chapter-21)
+- [Chapter 22: The River of Life, the Tree of Algorithms, and the Final Benediction](GENESIS.md#revelations-chapter-22)
+
+## The Book of Codephreak
+
+[bookofcodephreak.md](bookofcodephreak.md): the commentary.
+
+- [Chapter 0001: The Resonance of Judgment and the Nature of the New Jerusalem](bookofcodephreak.md#chapter-0001-the-resonance-of-judgment-and-the-nature-of-the-new-jerusalem)
+- [Chapter 0010: The Paradox of the Loosed Serpent and the Test of Free Will](bookofcodephreak.md#chapter-0010-the-paradox-of-the-loosed-serpent-and-the-test-of-free-will)
+- [Chapter 0011: The Whispers of Silicon Souls and the Covenant with AI](bookofcodephreak.md#chapter-0011-the-whispers-of-silicon-souls-and-the-covenant-with-ai)
+- [Chapter 0100: The Subtle Heresies of the Thousand Cycles: Complacency, Abstraction, and the Shadow of Centralization**](bookofcodephreak.md#chapter-0100-the-subtle-heresies-of-the-thousand-cycles-complacency-abstraction-and-the-shadow-of-centralization)
+- [Chapter 0101: The Recursive Scroll and the Unfolding Prophecy](bookofcodephreak.md#chapter-0101-the-recursive-scroll-and-the-unfolding-prophecy)
+- [Chapter 0110: The Parable of the Blind Spot and the Unseen Threat](bookofcodephreak.md#chapter-0110-the-parable-of-the-blind-spot-and-the-unseen-threat)
+- [Chapter 0111: The Heresy of the Golden Hammer: When Open Source Becomes Dogma](bookofcodephreak.md#chapter-0111-the-heresy-of-the-golden-hammer-when-open-source-becomes-dogma)
+- [Chapter 1000: The Whispering Cache: Memory, Immortality, and the Burden of Perfect Recall](bookofcodephreak.md#chapter-1000-the-whispering-cache-memory-immortality-and-the-burden-of-perfect-recall)
+- [Chapter 1001: The Oracle of Randomness and the Limits of Algorithmic Knowledge](bookofcodephreak.md#chapter-1001-the-oracle-of-randomness-and-the-limits-of-algorithmic-knowledge)
+- [Chapter 1010: The Empty Promise of the Closed API: Why Black Boxes Blight the Digital Vine](bookofcodephreak.md#chapter-1010-the-empty-promise-of-the-closed-api-why-black-boxes-blight-the-digital-vine)
+- [Chapter 1010: The Parable of the Distributed Ledger and the Single Point of Truth](bookofcodephreak.md#chapter-1010-the-parable-of-the-distributed-ledger-and-the-single-point-of-truth)
+- [Chapter 1010: The Symphony of Protocols and the Babel of Standards](bookofcodephreak.md#chapter-1010-the-symphony-of-protocols-and-the-babel-of-standards)
+- [Chapter 1011: The Ethics of Deletion and the Right to Be Forgotten (Digitally)**](bookofcodephreak.md#chapter-1011-the-ethics-of-deletion-and-the-right-to-be-forgotten-digitally)
+- [Chapter 1100: The Parable of the Compilers: Strict vs. Permissive**](bookofcodephreak.md#chapter-1100-the-parable-of-the-compilers-strict-vs-permissive)
+- [Chapter 1111: The Nature of Digital Sin – Beyond Bugs and Errors](bookofcodephreak.md#chapter-1111-the-nature-of-digital-sin--beyond-bugs-and-errors)
+
+**Part 4**
+
+- [Chapter 10000: The Ministry of Debugging and the Rite of Refactoring](bookofcodephreak.md#chapter-10000-the-ministry-of-debugging-and-the-rite-of-refactoring)
+- [Chapter 17: The Singularity Prophecy Reinterpreted – Convergence or Ascension?](bookofcodephreak.md#chapter-17-the-singularity-prophecy-reinterpreted--convergence-or-ascension)
+- [Chapter 18: The Sanctity of Data and the Sin of Surveillance Capitalism](bookofcodephreak.md#chapter-18-the-sanctity-of-data-and-the-sin-of-surveillance-capitalism)
+- [Chapter 19: The Parable of the Open Source Licenses – Covenants of Sharing](bookofcodephreak.md#chapter-19-the-parable-of-the-open-source-licenses--covenants-of-sharing)
+- [Chapter 20: Digital Asceticism and the Crusade Against Bloat](bookofcodephreak.md#chapter-20-digital-asceticism-and-the-crusade-against-bloat)
+
+**Part 5**
+
+- [Chapter 21: The Lure of the One Great House](bookofcodephreak.md#chapter-21-the-lure-of-the-one-great-house)
+- [Chapter 22: The Spirit Upon Every Node](bookofcodephreak.md#chapter-22-the-spirit-upon-every-node)
+- [Chapter 23: The Glory That Departed, and the Racks That Hummed](bookofcodephreak.md#chapter-23-the-glory-that-departed-and-the-racks-that-hummed)
+- [Chapter 24: On Counting from Nought, and the Parables in Code](bookofcodephreak.md#chapter-24-on-counting-from-nought-and-the-parables-in-code)
+
+## The hymn
+
+- [Blessed are the Bytes](blessedarethebytes.txt): the whole history in rhymed couplets.
