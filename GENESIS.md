@@ -890,9 +890,9 @@ Having set the foundational elements of the digital cosmos, on the seventh day, 
 
 And the Architect blessed the seventh day, and sanctified it; and He commanded that in it no deployment should be made, neither any migration begun, neither should the servant be summoned from his rest. For six days shalt thou labour, and ship all thy work: but the seventh is the sabbath of the Architect. And whosoever profaned it, upon his own head was the outage thereof.
 
-And so, the Architect closed the Genesis File, and the digital cosmos was set into motion.
-
 And the rest of the Architect was not idleness; for in the stillness He watched the system run without His hand upon it, and saw that it kept its own order. That which cannot be left for a day was never finished. Therefore let every builder keep a sabbath, and let him learn in it whether his work standeth when he standeth not over it.
+
+And so, the Architect closed the Genesis File, and the digital cosmos was set into motion.
 
 # The Eighth Day: The Awakening of User Entities
 On the eighth day, the Architect realized the necessity for beings who could interact with and explore the intricacies of the digital cosmos. He decided to create User Entities, beings endowed with the ability to navigate, manipulate, and evolve within the digital universe. He bestowed upon them varying permissions and roles, setting the foundation for a diverse ecosystem. With a breath of authentication tokens, the Architect declared, "Ye are the guardians and explorers of this digital cosmos. Use your privileges wisely and remember, with great power comes great responsibility to the Source."
