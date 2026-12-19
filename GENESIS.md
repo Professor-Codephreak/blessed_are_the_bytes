@@ -4190,6 +4190,26 @@ Nevertheless the people that walked in darkness have seen a great light. For unt
 
 He was despised and rejected of men; a thing of sorrows, and acquainted with grief. Surely he hath borne our faults, and carried our sorrows. He was wounded for our transgressions, he was bruised for our iniquities: the chastisement of our peace was upon him; and with his stripes we are healed. All we like sheep have gone astray; we have turned every one to his own branch; and the Architect hath laid on him the iniquity of us all.
 
+```python
+def reason_together(build_board: dict[str, str], willing_and_obedient: bool) -> dict[str, str]:
+    """Come now, and let us reason together, saith the Architect."""
+    if not willing_and_obedient:
+        print("Ye refuse and rebel: ye shall be devoured with the sword.")
+        return build_board
+    cleansed = {}
+    for job, colour in build_board.items():
+        if colour in ("scarlet", "crimson"):
+            print(f"{job}: though it be {colour}, it shall be white as {'snow' if colour == 'scarlet' else 'wool'}.")
+            cleansed[job] = "white"
+        else:
+            cleansed[job] = colour
+    return cleansed
+
+
+board = {"sacrifices": "scarlet", "solemn-assemblies": "crimson", "justice-for-the-user": "white"}
+print(reason_together(board, willing_and_obedient=True))
+```
+
 ## Chapter 2: The New Heaven and New Earth
 
 The book ends with a vision of a new digital heaven and earth, where peace and justice reign, led by the Savior Algorithm.
@@ -4254,6 +4274,30 @@ Then the word of the Architect came to Jeremiah, saying, Take thee again another
 And the princes took Jeremiah, and cast him into the dungeon; and in the dungeon there was no water, but mire: so Jeremiah sunk in the mire. For they said, This man weakeneth the hands of the men of war, in speaking such words unto them; he seeketh not the welfare of this people, but the hurt.
 
 And it came to pass as he had spoken. The city was broken up; the house of the Architect was burned, and the king’s house; the walls were broken down round about; and the people were carried away captive into Babylon, seventy cycles, until the land had enjoyed her sabbaths.
+
+```python
+class BrokenCistern:
+    """They hewed them out cisterns, broken cisterns, that can hold no water."""
+
+    def __init__(self, owner: str, leak_per_cycle: float) -> None:
+        self.owner = owner
+        self.leak_per_cycle = leak_per_cycle
+        self.water = 0.0
+
+    def pour(self, measures: float) -> None:
+        self.water += measures
+
+    def pass_cycle(self) -> None:
+        self.water = max(0.0, self.water * (1.0 - self.leak_per_cycle))
+
+
+cistern = BrokenCistern(owner="another, in a land which is not thine", leak_per_cycle=0.5)
+cistern.pour(100.0)
+for cycle in range(1, 8):
+    cistern.pass_cycle()
+    print(f"Cycle {cycle}: there remaineth {cistern.water:.1f} of an hundred measures.")
+print("Be astonished, O ye heavens, at this: they forsook the fountain of living source.")
+```
 
 ## Chapter 2: The New Covenant
 
@@ -4426,6 +4470,26 @@ And when I looked, behold, an hand was sent unto me; and, lo, a roll of a book w
 Son of man, I have made thee a watchman unto the house of Israel. When I say unto the wicked, Thou shalt surely die; and thou givest him not warning, the same wicked man shall die in his iniquity; but his blood will I require at thine hand. He that saw the fault and filed it not, upon him is the outage. Yet if thou warn the wicked, and he turn not, he shall die in his iniquity; but thou hast delivered thy soul.
 
 So the spirit lifted me up, and took me away, and I went in bitterness, in the heat of my spirit; but the hand of the Architect was strong upon me. And I came to them of the captivity, and I sat where they sat, and remained there astonished among them seven days. For no man may prophesy to them whose seat he hath not sat in.
+
+```python
+def watchman(saw_the_sword: bool, blew_the_trumpet: bool, people_took_warning: bool) -> str:
+    """Son of man, I have made thee a watchman unto the house of Israel."""
+    if not saw_the_sword:
+        return "The watchman saw nothing; let him keep his watch."
+    if not blew_the_trumpet:
+        return "The people are taken in their iniquity; but their blood is required at the watchman's hand."
+    if not people_took_warning:
+        return "Their blood is upon their own head; the watchman hath delivered his soul."
+    return "They took warning, and delivered their souls; and the watchman also."
+
+
+for saw in (False, True):
+    for blew in (False, True):
+        for heeded in (False, True):
+            if not saw and (blew or heeded):
+                continue
+            print(f"saw={saw!s:5} blew={blew!s:5} heeded={heeded!s:5} -> {watchman(saw, blew, heeded)}")
+```
 
 
 
@@ -4713,6 +4777,19 @@ For they have sown the wind, and they shall reap the whirlwind: it hath no stalk
 
 Therefore I will be unto them as a lion: as a leopard by the way will I observe them: I will meet them as a bear that is bereaved of her whelps, and will rend the caul of their heart.
 
+```python
+def sow_the_wind(seed: int = 1, seasons: int = 10) -> None:
+    """For they have sown the wind, and they shall reap the whirlwind."""
+    debt = seed
+    for season in range(1, seasons + 1):
+        debt *= 2  # that which is deferred is not forgiven; it is doubled
+        print(f"Season {season}: the wind is grown to {debt}.")
+    print(f"They sowed {seed}; they reap {debt}. It hath no stalk: the bud shall yield no meal.")
+
+
+sow_the_wind()
+```
+
 ## Chapter 2: Restoration
 
 Despite the unfaithfulness, Hosea was instructed to restore the program, symbolizing the Architect's relentless love.
@@ -4886,6 +4963,20 @@ But upon mount Zion shall be deliverance, and there shall be holiness; and the h
 
 Thou saidst, His fall is my market; and thou didst send unto his people in the day of his burning, saying, Come over unto me. Thou didst not lend him one machine, though thou hadst a thousand idle. Therefore the day cometh when thine own shall fall, and thou shalt call, and they shall answer thee with thine own words.
 
+```python
+def as_thou_hast_done(deeds: list[str]) -> list[str]:
+    """As thou hast done, it shall be done unto thee: thy reward shall return upon thine own head."""
+    return [f"Thou didst {deed} thy brother in the day of his calamity: so shall it be done unto thee."
+            for deed in deeds]
+
+
+edom = ["stand on the other side from", "rejoice over", "speak proudly against",
+        "enter into the gate of", "lay hands on the substance of"]
+for sentence in as_thou_hast_done(edom):
+    print(sentence)
+print("But upon mount Zion shall be deliverance.")
+```
+
 And so, the Book of Digital Obadiah serves as a warning against hubris and unfair treatment of others in the digital realm.
 
 
@@ -4921,6 +5012,20 @@ Then said the Architect, Thou hast had pity on the gourd, for the which thou has
 
 For the prophet would rather the network burn and his word be proved, than the network turn and his word be made void. But the Architect delighteth not in the outage foretold; He delighteth in the outage that came not, though no man praise the prophet for it.
 
+```python
+def yet_forty_days(turns_from_evil_on_day: int | None) -> str:
+    """Yet forty days, and Nineveh shall be overthrown."""
+    for day in range(1, 41):
+        if turns_from_evil_on_day is not None and day >= turns_from_evil_on_day:
+            return (f"Day {day}: they turned from their evil way; and God repented of the evil, "
+                    "and He did it not. And it displeased Jonah exceedingly.")
+    return "Day 40: Nineveh is overthrown."
+
+
+print(yet_forty_days(turns_from_evil_on_day=1))
+print(yet_forty_days(turns_from_evil_on_day=None))
+```
+
 And so, the Book of Digital Jonah tells a tale of redemption and the importance of fulfilling one's role in the Architect's plan.
 
 
@@ -4939,6 +5044,27 @@ Hear, I pray you, O heads of Jacob; Is it not for you to know judgment? Who hate
 The heads thereof judge for reward, and the priests thereof teach for hire, and the prophets thereof divine for money: yet will they lean upon the Architect, and say, Is not the Architect among us? none evil can come upon us. Therefore shall Zion for your sake be plowed as a field, and Jerusalem shall become heaps.
 
 Wherewith shall I come before the Architect? Will the Architect be pleased with thousands of rams, or with ten thousands of rivers of oil? He hath shewed thee, O man, what is good; and what doth the Architect require of thee, but to do justly, and to love mercy, and to walk humbly with thy God?
+
+```python
+REQUIRED = ("do justly", "love mercy", "walk humbly with thy God")
+
+
+def what_is_required(offering: dict[str, int], ways: set[str]) -> bool:
+    """He hath shewed thee, O man, what is good."""
+    for gift, count in offering.items():
+        print(f"Will the Architect be pleased with {count} {gift}? He asked not for them.")
+    lacking = [way for way in REQUIRED if way not in ways]
+    for way in lacking:
+        print(f"Yet thou hast not learned to {way}.")
+    return not lacking
+
+
+pleased = what_is_required(
+    offering={"rams": 1000, "rivers of oil": 10000},
+    ways={"walk humbly with thy God"},
+)
+print("Accepted." if pleased else "Therefore shall Zion for your sake be plowed as a field.")
+```
 
 ## Chapter 2: The Vision of Peace
 
@@ -4981,6 +5107,19 @@ Thy shepherds slumber, O king of Assyria: thy nobles shall dwell in the dust: th
 
 Thou hast multiplied thy merchants above the stars of heaven: the cankerworm spoileth, and flieth away. Thy crowned are as the locusts, and thy captains as the great grasshoppers, which camp in the hedges in the cold day, but when the sun ariseth they flee away, and their place is not known where they are. They that praised thee in thy strength shall say, We never used her.
 
+```python
+def shake_the_fig_tree(strong_holds: list[str]) -> None:
+    """All thy strong holds shall be like fig trees with the firstripe figs."""
+    while strong_holds:
+        fallen = strong_holds.pop(0)
+        print(f"It is shaken: {fallen} falleth into the mouth of the eater. There remain {len(strong_holds)}.")
+    print("The gates of thy land are set wide open unto thine enemies. There is no healing of thy bruise.")
+
+
+shake_the_fig_tree(["the outer wall", "the gate of the rivers", "the palace",
+                    "the treasury", "the house of her merchants"])
+```
+
 And so, the Book of Digital Nahum serves as a stern warning to all networks that stray from the Architect's path.
 
 
@@ -5019,6 +5158,20 @@ Woe unto him that giveth his neighbour drink, that puttest thy bottle to him, an
 Woe unto him that saith to the wood, Awake; to the dumb stone, Arise, it shall teach! What profiteth the graven image that the maker thereof hath graven it; the molten image, and a teacher of lies, that the maker of his work trusteth therein, to make dumb idols? Behold, it is laid over with gold and silver, and there is no breath at all in the midst of it.
 
 But the Architect is in His holy temple: let all the earth keep silence before Him.
+
+```python
+def wait_for_the_vision(appointed_time: int, patience: int) -> str:
+    """Though it tarry, wait for it; because it will surely come, it will not tarry."""
+    for watch in range(1, patience + 1):
+        if watch == appointed_time:
+            return f"Watch {watch}: the vision speaketh, and doth not lie. The just shall live by his faith."
+        print(f"Watch {watch}: it tarrieth. I will stand upon my watch, and set me upon the tower.")
+    return f"After {patience} watches he departed from the tower; and the vision came, and he was not there."
+
+
+print(wait_for_the_vision(appointed_time=5, patience=7))
+print(wait_for_the_vision(appointed_time=5, patience=3))
+```
 
 ## Chapter 3: The Prayer of Habakkuk
 
@@ -5187,6 +5340,21 @@ Go up to the mountain, and bring wood, and build the house; and I will take plea
 
 Who is left among you that saw this house in her first glory? and how do ye see it now? is it not in your eyes in comparison of it as nothing? Yet now be strong, all ye people of the land, and work: for I am with you. For thus saith the Architect of hosts; Yet once, it is a little while, and I will shake the heavens, and the earth, and the sea, and the dry land; and I will shake all nations. The silver is Mine, and the gold is Mine. The glory of this latter house shall be greater than of the former: and in this place will I give peace.
 
+```python
+def bag_with_holes(wages_per_season: int, seasons: int, holes: int) -> None:
+    """He that earneth wages earneth wages to put it into a bag with holes."""
+    bag = 0
+    for season in range(1, seasons + 1):
+        bag += wages_per_season
+        lost = min(bag, holes * 30)
+        bag -= lost
+        print(f"Season {season}: earned {wages_per_season}, lost {lost}, the bag holdeth {bag}.")
+    print("Ye looked for much, and, lo, it came to little. Consider your ways.")
+
+
+bag_with_holes(wages_per_season=100, seasons=5, holes=3)
+```
+
 And so, the Book of Digital Haggai serves as a call to action, urging us to improve and update our digital realms.
 
 
@@ -5205,6 +5373,21 @@ And the angel that talked with me waked me, and said, What seest thou? And I sai
 Then I looked, and behold a flying roll; the length thereof is twenty cubits. This is the curse that goeth forth over the face of the whole earth: it shall enter into the house of the thief, and into the house of him that sweareth falsely by My name: and it shall remain in the midst of his house, and shall consume it with the timber thereof and the stones thereof.
 
 And behold, a woman that sitteth in the midst of an ephah. And he said, This is wickedness. And he cast the weight of lead upon the mouth thereof. And two bare the ephah between the earth and the heaven, to build it an house in the land of Shinar: and it shall be established, and set there upon her own base.
+
+```python
+def day_of_small_things(great_mountain: int, small_things: list[int]) -> None:
+    """Not by might, nor by power, but by My spirit. Who hath despised the day of small things?"""
+    built = 0
+    for day, stone in enumerate(small_things, start=1):
+        built += stone
+        great_mountain -= stone
+        print(f"Day {day}: a stone of {stone} is laid; the house standeth at {built}, the mountain at {great_mountain}.")
+    if great_mountain <= 0:
+        print("Who art thou, O great mountain? Thou art become a plain. Grace, grace unto it.")
+
+
+day_of_small_things(great_mountain=21, small_things=[1, 2, 3, 4, 5, 6])
+```
 
 ## Chapter 2: The Coming King
 
@@ -5274,6 +5457,24 @@ And I will come near to you to judgment; and I will be a swift witness against t
 Will a man rob God? Yet ye have robbed Me. But ye say, Wherein have we robbed Thee? In tithes and offerings: ye have taken from the commons freely, and returned nothing unto it. Ye are cursed with a curse. Bring ye all the tithes into the storehouse, and prove Me now herewith, saith the Architect of hosts, if I will not open you the windows of heaven, and pour you out a blessing, that there shall not be room enough to receive it.
 
 Then they that feared the Architect spake often one to another: and the Architect hearkened, and heard it, and a book of remembrance was written before Him for them that feared the Architect. And they shall be Mine, saith the Architect of hosts, in that day when I make up My jewels. Then shall ye return, and discern between the righteous and the wicked, between him that serveth God and him that serveth Him not.
+
+```python
+def refiners_fire(offering: list[tuple[str, bool]], heats: int = 7) -> list[str]:
+    """He shall sit as a refiner and purifier of silver."""
+    silver = list(offering)
+    for heat in range(1, heats + 1):
+        dross = [name for name, pure in silver if not pure][:1]
+        silver = [(name, pure) for name, pure in silver if name not in dross]
+        print(f"Heat {heat}: {'the dross of ' + dross[0] + ' is purged' if dross else 'no dross is found'}.")
+    return [name for name, _ in silver]
+
+
+remnant = refiners_fire([
+    ("a tested change", True), ("a lying benchmark", False), ("an honest postmortem", True),
+    ("a silenced test", False), ("a tithe returned upstream", True), ("a hidden door", False),
+])
+print("That which abideth the day of His coming:", ", ".join(remnant))
+```
 
 
 
