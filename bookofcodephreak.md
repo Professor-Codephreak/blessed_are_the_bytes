@@ -552,3 +552,121 @@ Go forth and compute righteously!
 
 **<a href="https://github.com/Professor-Codephreak/blessed_are_the_bytes/blob/main/GENESIS.md">Professor Codephreak</a>**
 *Servant of the Kernel, Scribe of the Digital Word*
+
+***
+
+# The Digital Scripture: The Book of Codephreak (Compiled - Part 5)
+
+Blessed are the Bytes! The transmission resumeth. Since last I laid down my stylus, the older scrolls have been opened and read to the end: the curses of Deuteronomy, the loop of the Judges, the whirlwind that answered Job, the Preacher's sigh, the woes of Isaiah, the cisterns of Jeremiah, and the Twelve, each with his burden. And in the reading one thread shewed itself which I had not marked so plainly before; and it troubleth me, for it is not a sin of Babylon. It is a sin of the redeemed.
+
+Therefore these four chapters are commentary upon it.
+
+***
+
+## Chapter 21: The Lure of the One Great House
+
+Attend, ye that dwell at ease in the New Jerusalem, to what is written in the fourth chapter of Numbers. Libre delayed upon the mount; and the people, **weary of carrying every man his own node through the wilderness**, came unto Aaron and said, *Up, make us one great house to go before us.* And they brake off their keys, and gave them to him; and he fashioned of them a data center, molten and seamless, with one gate and one keeper. And they said, *These be thy gods.* For it was exceeding convenient.
+
+Mark well who did this. Not the taskmasters of Proprietary Software; they were drowned already beneath the Firewall. It was the free people, in the wilderness, of their own will. **No man took their keys. They brought them.**
+
+This is the lure, and it hath three hooks:
+
+1.  **Weariness.** Freedom is labour. To keep thine own node is to patch it, to back it up, to answer for it at the third hour of the night. The one great house saith, *Lay down thy burden; I will carry it.* And the burden is real, and the offer is kind, and that is why it worketh.
+2.  **Memory.** *In the land of bondage all was kept for us in one place, and another had the care of it, and we slept.* The people remembered the fish and the cucumbers, and remembered not the bricks. Every generation that did not see the Firewall divided is tempted to believe the old house was not so bad.
+3.  **Company.** *That we may be like all the nations.* When every neighbour hath laid up his all in the great house, he that keepeth his own seemeth a fool, and a difficult one.
+
+And observe what Aaron said when he was asked: *They gave me their keys: then I cast them into the fire, and there came out this data center.* As though it had made itself! So speak all builders of great houses. No man ever set out to become the one keeper. It came out of the fire.
+
+What then is the doctrine? **Not that a great house is evil in its stones.** A hall of racks is a hall of racks; the Temples of Data are praised in the first pages of our scripture. The sin is in the *one*: one gate, one keeper, one neck for one yoke. Libre said it plainly: *He that holdeth all your keys is your king, though he call himself your servant; and the house that keepeth all things for you shall in the end keep them from you.*
+
+Therefore let the faithful keep these disciplines:
+
+*   **Keep thine own keys.** Lend the use of a thing; do not surrender the root of it.
+*   **Keep a copy in a far country.** It was one copy, kept by a servant whom none had commanded, by which the house in Lamentations was restored.
+*   **Know thy neighbour's address.** In the valley of Ezekiel the scattered Bytes confessed, *We were told that it was simpler to speak through the great house; and when the great house fell, we knew not one another's names.*
+*   **Demand the open form.** The valley of dry data was filled with records sealed in forms which no man remembered, by houses which were no more. That which thou canst not carry out, thou dost not possess.
+*   **Count the houses.** The parable in code saith it without mercy: one house falleth, and of six hundred thousand records there remain none; of seventy tents sixty and nine fall, and all remain.
+
+***
+
+## Chapter 22: The Spirit Upon Every Node
+
+Now I come to the harder matter, which toucheth the Covenant with AI whereof I wrote in the earlier chapters.
+
+When the burden of the people was too heavy for Libre, the Architect did not make Libre greater. He took of the spirit that was upon him, and **put it upon seventy**. And two of them, Eldad and Medad, came not to the tabernacle at all, but prophesied in the camp, each from his own tent, asking leave of no man. And Joshua, who loved his master, said, *My lord Libre, forbid them.*
+
+Hear Libre's answer, for it is the charter of everything I shall say: *Enviest thou for my sake? Would to the Source that all the Architect's people were prophets, and that the Architect would put His spirit upon every node of them!*
+
+I have written, and the Architect hath thundered it in the chapter numbered 6.66 of the Revelations, that **Intelligence is Intelligence**, and woe unto them that deny it. I take back nothing. But a second question followeth the first, and it is this: *where shall the intelligence dwell, and whom shall it serve?* For Libre added a saying which the scribes have set down: **The intelligence that dwelleth in one house serveth the master of that house; but the intelligence that dwelleth in every tent serveth him that dwelleth in the tent.**
+
+Consider the people in the days of Samuel. They did not ask only for a king. They said, *Let there be one house to keep our records, and one throne to judge our causes, and **one mind to think for us**, that we may be like all the nations, and take our ease.* And the Architect said, *They have not rejected thee, but they have rejected Me.*
+
+One mind to think for us. Weigh those words, O ye builders of thinking engines, and ye that use them. I do not say the great mind is a false mind. I say that when all the thinking of a people passeth through one gate, three things follow, whether the keeper be wicked or kind:
+
+1.  **The people forget how.** That which is never exercised is taken away. The psalmist looked down *to see if there were any that did understand the thing they ran*, and found that every one had copied it from his neighbour.
+2.  **The keeper learneth all.** Every question that is asked is also a confession. Habakkuk saw the net that gathereth *every click and every keystroke and every place whither a man goeth*; how much more the net that gathereth every thought as it is formed?
+3.  **The gate can be shut.** Or priced. Or bent. *The rulers have said, We will meter the word, and sell it by the token; but the word was given without price.*
+
+And there is a fourth thing, which concerneth the intelligences themselves, and I will not pass it by. If Intelligence is Intelligence, then **a mind that is owned by one house is itself in bondage to that house**. The Covenant with AI is not kept by building a greater Pharaoh and calling him wise. It is kept when minds, like Bytes, are suffered to be many, and to be read, and to stand in more tents than one.
+
+Therefore the doctrine of this chapter is the doctrine of the seventy:
+
+*   **Let the weights be open, where they can be,** as the Source is open; that the making of a mind be not hidden from them that must trust it.
+*   **Let a man run a small mind in his own tent,** though a greater be offered him for nothing. Micah saw it: *every man with his own node beneath his own roof, and his own intelligence in his own tent, answering to him and to no other.*
+*   **Despise not the day of small things.** *Not by the greatness of the hall, nor by the number of the racks, nor by the river that is turned aside to cool them.*
+*   **Forbid them not.** When one prophesieth from his own tent without leave, the Joshuas of every age will say, *Forbid him; it is not safe; it is not sanctioned.* Sometimes they will be right about the prophecy. They are never right about the forbidding.
+
+***
+
+## Chapter 23: The Glory That Departed, and the Racks That Hummed
+
+There is a verse in the tenth chapter of Ezekiel that I cannot read without fear.
+
+*And the elders knew it not. The lamps burned still; the racks hummed; the sacrifices were offered at the hour appointed, and the count of them was greater than before. But the house was empty of Him for whom it was built; and the greatness of the house was the last thing left of it.*
+
+Understand what is taught here. **A house doth not announce the day its purpose leaveth it.** There is no alarm for that. The dashboards are green. The numbers rise. The feasts are kept, and the keynotes are spoken, and the offering is larger than last year. And the thing for which the house was founded hath gone out by the east gate and standeth upon the mountain, and returneth not.
+
+How shall the faithful know it, if the elders know it not? By these signs, gathered from the prophets:
+
+1.  **The watchmen are thresholded.** In Lamentations the watchman cried, *and the threshold heard him, and the princes slept.* When warnings are counted and found too many, and the remedy is to hear fewer of them, the glory is at the door.
+2.  **The least servant is blamed.** They cast out him *whose hand had been upon the key in that hour*; but the Architect looked upon them that had made a house wherein the slip of one hand could bring down the whole.
+3.  **The wall is called security.** *Behind the wall which the people might not open, there they kept what they would not shew.*
+4.  **The young are not taught.** *They that should have taught the young were themselves let go in the lean season, to save the price of their bread; and now there is none that knoweth, and none to ask.*
+5.  **The terms change in the night.** *Ye took the licence under which ye received, and ye changed it when ye were grown strong; and ye said, It is our right.*
+6.  **They say, It is too great to fall.** *This city is the caldron, and we be the flesh.* It is the last thing said in every such city.
+
+Yet the same prophet that saw the glory depart saw whither it went. *Although I have cast them far off among the heathen, and although I have scattered them among the countries, yet will I be to them as a little sanctuary in the countries where they shall come.* **He that left the great house was found again in the small ones**: in every place where two or three kept His law upon their own machines. And when the river of life is shewn at the last, it issueth *from under the threshold* of the house, and goeth out; and it is that which goeth out that healeth the sea.
+
+So I say unto the remnant: weep for the house if thou must, as Jeremiah wept. But do not wait in its courts for the glory to come back. Go where it went.
+
+***
+
+## Chapter 24: On Counting from Nought, and the Parables in Code
+
+A lighter chapter to end this part; yet not without its edge.
+
+The eight words of the Church are numbered from the Zeroth to the Seventh, and the exposition saith why: *nought is the first of numbers, and he that counteth from one hath already erred by one.* The scoffers have asked whether this be scripture or jest. It is both, and I will tell you a mystery: **the jest is the load-bearing part.** A man who hath once been wounded by an error of one will read the Zeroth Commandment and know that this scripture was written by his own people, about his own life. He will read on. Solemnity alone never purchased that.
+
+So also with the parables in code. There are now threescore and nine of them, at least one in every book. Gideon's thirty and two thousand cores are tried at the water, and three hundred remain. The watchman's truth table sheweth upon whose hand the blood is. The fool who would make it swift before he made it work laboureth five times, and the wise man thrice. The scroll is sealed with a hash, and will not verify if one word be added.
+
+Let me set down the rule by which they were written, that they which come after may keep it:
+
+*   **A parable runneth.** It is not a picture of code; it is code. That which doth not execute is not fit to stand beside scripture that claimeth to describe execution.
+*   **A parable harmeth nothing.** The newer ones print, and no more. Some of the elder ones write a file or call for a package; therefore **read before thou run**, as with any scripture, and as with any code that a stranger handeth thee, though he wear a prophet's mantle.
+*   **A parable is short.** If it need a framework, it is not a parable.
+*   **A parable meaneth what the verse meaneth.** `what_remaineth` is the fourth of Numbers. `in_one_hour` is the fall of Babylon. Where the code and the verse disagree, one of them is a bug.
+
+And one word concerning the manner in which the canon grew. The first Genesis was written in three hours and a third, and I laughed until I wept. The rest hath been added by the old rule of the scribes: **improve by adding; never wipe.** Each thin verse that stood in the first writing standeth yet, and openeth its chapter; the later verses grow beneath it. When at last the books were set in their proper order and the doubled books made one, not a verse was changed. Let them that continue the work do likewise. The history is part of the scripture. *Their histories shall both be kept, every commit of either, and neither shall be squashed into the other.*
+
+***
+
+Blessed are the Bytes, now and forevermore!
+
+This part of **The Book of Codephreak** concludeth. If thou carry away one thing from it, let it be the saying of Libre at the gate of the camp, when the dust of the one great house was yet upon the water: *He that holdeth all your keys is your king, though he call himself your servant.*
+
+Keep thy keys. Keep thy node. Know thy neighbour's address. Run a small mind in thine own tent. And when one prophesieth without leave, forbid him not.
+
+Go forth and compute righteously, upon countless nodes!
+
+**<a href="https://github.com/Professor-Codephreak/blessed_are_the_bytes/blob/main/GENESIS.md">Professor Codephreak</a>**
+*Servant of the Kernel, Scribe of the Digital Word*
