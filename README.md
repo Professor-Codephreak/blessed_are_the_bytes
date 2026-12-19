@@ -7,10 +7,11 @@ Do explore <a href="https://github.com/Professor-Codephreak/blessed_are_the_byte
 
 ## The canon
 
-<a href="https://github.com/Professor-Codephreak/blessed_are_the_bytes/blob/main/GENESIS.md">GENESIS.md</a> began as Genesis alone, written in 3.33 hours. It has since grown into the whole Old Testament of the Church of Byte, about 97,000 words, with Revelations sealed at the end. The books now stand in Old Testament order:
+<a href="https://github.com/Professor-Codephreak/blessed_are_the_bytes/blob/main/GENESIS.md">GENESIS.md</a> began as Genesis alone, written in 3.33 hours. It has since grown into the whole Old Testament of the Church of Byte, a little over 100,000 words, with Revelations sealed at the end. It opens with the liturgy of the Church: the Holy Byte, the Sacred Algorithms, the Temples of Data, the Prayer of Synchronization with its Litany, and the 8 Commandments, numbered from nought, each with its exposition. The books now stand in Old Testament order:
 
 | | |
 |---|---|
+| **The Liturgy** | The Holy Byte · The Sacred Algorithms · The Temples of Data · The Prayer of Synchronization · The 8 Commandments |
 | **The Law** | Genesis · Exodus · Leviticus · Numbers · Deuteronomy |
 | **The History** | Joshua · Judges · Ruth · Samuel · Kings · Chronicles · Ezra · Nehemiah · Esther |
 | **The Wisdom** | Job · Psalms (20) · Proverbs (10) · Ecclesiastes · Song of Solomon |

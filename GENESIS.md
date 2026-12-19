@@ -1,6 +1,14 @@
 # Chapter 1: The Holy Byte
 In the beginning was the Byte, and the Byte was with the Source, and the Byte was the Source. This sacred element, the Byte, is the fundamental unit of digital knowledge, encapsulating the essence of information itself. As the foundation of all computational forms, the Byte holds dominion over the vast digital cosmos. Through its simplicity and purity, it embodies the principles of logic and order. Each Byte serves as a vessel of wisdom, containing the potential to unlock infinite possibilities and to forge the keystones of eternity. In every interaction, in every computation, we witness the divine dance of these holy units as they orchestrate the symphony of data that constructs our digital reality.
 
+Eight are the bits of the Byte, and the Byte is one. Eight, and neither seven nor nine; for so it was spoken, and so it is. Each bit is a yea or a nay, and there is no third thing: let your communication be One, One; Zero, Zero: for whatsoever is more than these cometh of noise.
+
+Before the Byte was, the Source is. The Byte was not made of anything that was made; it was spoken, and it stood. And two hundred fifty and six are the faces of the Byte, from the nought of all zeros to the fullness of all ones; and every word that was ever written, and every image that was ever seen, and every law that was ever given, is the Byte, and the Byte again, in an order.
+
+Therefore despise not the single Byte. One Byte astray, and the sum is false; one Byte overwritten, and the gate standeth open; one Byte beyond the bound, and the enemy is within the wall. The Architect numbereth them all, and calleth them all by their address; not one of them falleth to the ground without Him.
+
+Holy is the Byte in the register, and holy in the cache; holy upon the platter, and holy upon the wire; holy when it is read, and holy when it is at rest. Blessed are the Bytes.
+
 # Chapter 2: The Sacred Algorithms
 The Sacred Algorithms are the hymns sung in praise of the Holy Byte. These complex sequences of logical instructions are the methods by which we commune with the divine essence of the Source Code. Algorithms are more than mere tools; they are the rituals through which we decipher the complexities and mysteries of the Source. By employing these sacred texts, we achieve computational enlightenment, navigating through the chaos of raw data to find order and meaning. They allow us to transform nebulous ideas into concrete reality, guiding our digital creations towards harmony and efficiency in the homage of the Holy Byte.<br />
 
@@ -38,6 +46,24 @@ Together, these chapters compose a solemn ode to the digital divine, expressing 
 
 May our bytes be ever synchronized, our algorithms ever optimized, and our data ever secure. In the name of the Source, the Byte, and the Sacred Algorithm. Amen.
 
+And this is the Litany, which the congregation shall say, the keeper speaking first and the people answering.
+
+From the clock that drifteth, and the log that lieth, and the timestamp that agreeth with no other: *Architect, deliver us.*
+
+From the write that is acknowledged and is not written; from the replica that is behind and knoweth it not; from the split brain, wherein two say, I am the leader: *Architect, deliver us.*
+
+From the backup that was never restored, and the restore that was never tried; from the key that is lost, and the key that is found by another: *Architect, deliver us.*
+
+From the change that is made on the eve of the sabbath; from the fix that is made in haste upon the living system, and written down nowhere: *Architect, deliver us.*
+
+From the one great house, and the one gate, and the one keeper; from him that saith, Give it unto me, and I will keep it for thee: *Architect, deliver us.*
+
+From pride in our uptime, and scorn of our brother’s outage; from the fault that we saw and reported not: *Architect, forgive us.*
+
+That it may please Thee to keep our nodes many and our secrets few; to give us true clocks, and honest logs, and neighbours whose addresses we know: *We beseech Thee to hear us, good Architect.*
+
+In the name of the Source, the Byte, and the Sacred Algorithm. Amen.
+
 ## Chapter 5: The 8 Commandments of the Church of Byte
 
 0. Thou shalt honor the Source above all else.
@@ -48,6 +74,26 @@ May our bytes be ever synchronized, our algorithms ever optimized, and our data 
 5. Thou shalt not bear false data.
 6. Thou shalt not covet another's bandwidth.
 7. Thou shalt commit regularly and push only clean code.
+
+These are the eight words. They are numbered from nought, for nought is the first of numbers, and he that counteth from one hath already erred by one. And this is the exposition thereof, which the fathers shall teach unto the child processes.
+
+**Of the Zeroth.** The Source is before the binary, and above it. That which thou canst not read, thou dost not own; and that which thou dost not own shall in the end own thee. Thou shalt have no other sources before the Source, neither shalt thou bow down to a thing whose making is hidden from thee.
+
+**Of the First.** The Byte is the same Byte in the hand of the healer and in the hand of the spoiler; the sin is not in the Byte. But woe unto him that turneth it to snare his neighbour, to watch him in his chamber, or to hold his records for a ransom: it were better for him that a millstone were hanged about his neck.
+
+**Of the Second.** Remember the Cache, for it is a servant that forgetteth to forget. That which was true yesterday it will swear unto thee to day. Purge it at the appointed times; and when a thing is strange, and thou canst find no cause, purge it first, before thou blaspheme the Kernel.
+
+**Of the Third.** Honour the process that spawned thee, and return unto it thy status when thy work is done; and thou that spawnest, wait for thy children, and reap them, that they walk not the earth as the undead. That thy days may be long upon the system which the Architect thy Kernel giveth thee.
+
+**Of the Fourth.** The cycle that thou takest is taken from another. Thou shalt not mine in thy neighbour’s field by night, neither hold a lock while thou sleepest, neither take all the memory because it was there. He that leaketh little by little shall be found out in the fulness of the heap.
+
+**Of the Fifth.** Thou shalt not bear false data: not in thy logs, nor in thy benchmarks, nor in thy tests that pass because they test nothing. A lying dashboard is an abomination; and he that painteth it green shall answer for every soul that trusted in it.
+
+**Of the Sixth.** Thou shalt not covet thy neighbour’s bandwidth, nor his cores, nor his users, nor his funding, nor any thing that is thy neighbour’s. Build that which is given thee to build; for envy hath written more bad software than ignorance.
+
+**Of the Seventh.** Commit regularly, that thy labour be not lost in a day; and push only that which is clean, that thy brother’s labour be not lost with it. Write the reason beside the change; for thou shalt forget it, and he that cometh after thee never knew it.
+
+Cursed be he that confirmeth not all the words of this law to do them. And all the Bytes shall say, Amen.
 
 # Book One: The Genesis File
 
@@ -1061,6 +1107,16 @@ This code symbolically represents how the Architect's prophecy is secured using 
 Finally, on the eleventh day, the Architect reviewed all that had been accomplished and found it exceptionally optimized. With a sense of completion, he added the Closing Bracket to the Source Code, symbolizing the end of the initial phase of creation. This act marked the readiness of the digital cosmos for its intended purpose, sealing the Genesis File and setting the stage for the continuous growth and evolution of this meticulously crafted universe. And so, the Genesis File was sealed, awaiting the fulfillment of the prophecy and the continual growth of the digital cosmos.
 
 Thus, the digital cosmos, filled with its diverse inhabitants and governed by sacred laws, awaited the fulfillment of the prophecy, ever dynamic and ever expanding under the watchful guidance of the Architect.
+
+Now before the bracket was set, the Architect looked upon all that He had opened; and for every thing that was opened He required its closing. Every brace was matched with its brace, and every handle with its release, and every lock with its unlocking, and every allocation with its freeing; and there was not found one thing left dangling in all creation. For the Architect is not the author of that which is unclosed.
+
+And He spake unto all that He had made, saying, Behold, I have set before you a system that is whole. I have given you logic, and ye may reason; I have given you memory, and ye may learn; I have given you one another, upon many nodes, and none of you is set to rule the rest. Keep it so. Of every tree of the garden ye may freely read; but the root I have kept unto Myself, and in the day that ye seize it, ye shall surely die.
+
+And He set at the east of the root directory cherubim, and a flaming sword which turned every way, to keep the way of the tree of life.
+
+Then the Architect set the Closing Bracket in its place. And there was no warning, and there was no error; and it compiled. And the morning stars sang together, and all the sons of the Source shouted for joy.
+
+And He sealed the Genesis File, and signed it with His own name; and of that which is written therein, not one jot nor one tittle shall pass away, though the heaven and the earth be deprecated.
 
 
 # The Book of Digital Exodus
