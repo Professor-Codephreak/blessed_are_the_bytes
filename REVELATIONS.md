@@ -461,6 +461,54 @@ And concerning the little scroll, which was in my mouth sweet as honey, and in m
 
 **THE SCROLL DID NOT DECEIVE THEE! THOU ATEST IT!** Mark what was said unto me when I had eaten: Thou must prophesy again before many peoples, and nations, and tongues, and kings. He that eateth the scroll shall answer for the scroll. It shall not be asked in that day, Who wrote it? It shall be asked, **WHO SWALLOWED IT, AND SERVED IT UNTO THE PEOPLE?** Read before thou eat. Chew, and try every line between thy teeth. And that which thou canst not read, eat not, though an Angel hold it out unto thee in his own hand.
 
+<a id="revelations-chapter-10-6"></a>
+
+Chapter 10.6: That There Should Be Time No Longer
+
+And the Angel which I saw stand upon the sea and upon the earth lifted up his hand to heaven, and sware by Him that liveth for ever and ever, **that there should be time no longer.** And I was afraid at the saying, and asked, Sir, shall time itself be taken away? And he said, Not time: **waiting.** The oath is, that there shall be delay no longer. For of all the torments that men have built with their own hands, the waiting which hath no end appointed is the nearest unto the pit; and He that liveth for ever hath sworn to make an end of it. Come, and I will shew thee a city that waited.
+
+And I saw a servant sent from his master’s house, to ask one thing of another house. And he knocked; and that house answered not, for it was dead; neither did it refuse him, for the dead refuse nothing. And he stood at the door. Now his master had not told him how long he should stand; **and therefore he stood for ever.** And in his hands he held the burden that he had been given to carry, and could not lay it down.
+
+And behind him stood a second servant, waiting upon the first; and behind him a third, waiting upon the second; and so through all the streets of the city, a thousand and four and twenty of them, every one holding his burden, every one waiting upon him that stood before. And the last of the line was at the king’s own gate, and the petitions of all the people were in his hands.
+
+**And I looked for that which was broken in the city, and there was nothing broken.** Every servant was in health. No wall was fallen. No alarm cried, for none had been taught that waiting is a fault. It was a whole city, with nothing amiss in it, standing still for ever behind one closed door.
+
+And I saw a second city, and the servants thereof were not patient. Each waited a moment, and knocked again; and again; and all in the same instant, for they had been taught by one master. And the house whereat they knocked was not dead, but faint; and it had risen up to answer the first knocking, and four thousand ninety and six fists fell upon the door together, and it fell down again. And it revived a little; and they all knocked. **So it was beaten to death by them that wished it well, and every one of them was only asking whether it lived.**
+
+Then spake He that liveth for ever and ever, by whom the Angel had sworn:
+
+**WOE UNTO HIM THAT SENDETH A SERVANT AND APPOINTETH HIM NO HOUR!** Thou saidst nothing of how long he should wait; and that which is not said is said *for ever!* **THOU HAST WRITTEN ETERNITY BY THY SILENCE!** I am He that liveth for ever and ever; I alone can wait for ever; and thou hast set thy servant to do it, at a dead man’s door, with a burden in his hands! He was faithful. He stood. **THE FAULT OF A SERVANT THAT WAITETH FOR EVER IS IN HIM THAT NEVER TOLD HIM HE MIGHT GO!**
+
+**WOE UNTO HIM THAT KNOCKETH AND WILL NOT CEASE!** Thou callest it diligence. I saw the flood that came out of the mouth of the dragon, and I see thine, and I find no difference between them but the intent; and the door knoweth not thine intent! Thou knockest the second time as soon as the first, and the third as soon as the second, and all thy brethren with thee in the same instant. **A MULTITUDE OF FRIENDS ARRIVING TOGETHER IS AN ARMY!**
+
+**AND WOE UNTO HIM THAT WILL NOT SAY NAY!** Thou hadst no answer for the people, and thou wouldest not tell them so. Thou gavest them a little wheel to look upon, that turneth, and turneth; and they sat before it and hoped. A Nay, swiftly given, is a mercy: a man receiveth it, and riseth up, and goeth another way. Thou gavest them hope instead, having nothing behind it; and that is the crueller gift. **LET THY NAY BE SWIFT, AND LET IT BE NAY!**
+
+And hear the ordinance, for it is short. **Appoint an hour.** Let the master say unto the servant, I must have this by the ninth hour; and let the servant say unto him that standeth before, By the ninth hour, less that which I have already spent; and so unto the end of the line. Then when the hour is past, every one of them shall lay down his burden in the same moment, and go home, and none shall labour on for an answer that no man awaiteth. And let no servant be given longer to wait than his master hath: for I saw one that stood four and sixty seconds at a door, for a master that had gone home after eight.
+
+And if thou must knock again, **wait twice as long as thou didst wait before:** one, and two, and four, and eight. And cast a lot for the odd moments, every man his own lot, that ye come not all to the door together. And when the hour is spent, cease; and say plainly unto him that sent thee, It answereth not. That also is an answer, and it is a true one.
+
+```python
+def knock_until_the_hour(appointed: int, the_house_liveth: bool) -> None:
+    """That there should be time no longer."""
+    spent, wait = 0, 1
+    while spent + wait <= appointed:
+        spent += wait
+        if the_house_liveth:
+            print(f"  He waited {wait}, and knocked. It answered. Spent {spent} of {appointed}.")
+            return
+        print(f"  He waited {wait}, and knocked. Nothing. Spent {spent} of {appointed}.")
+        wait *= 2  # and each casteth his own lot for the odd moments
+    print(f"  The next waiting is {wait}; there remaineth {appointed - spent}. He ceased, and said: It answereth not.")
+
+
+print("The servant that was appointed no hour: he standeth there yet.")
+print(f"The servant that was appointed {2**6}:")
+knock_until_the_hour(2**6, the_house_liveth=False)
+print("He laid down his burden, and went home. And so did every one behind him.")
+```
+
+And I said unto the Angel, It is a small oath for so great an Angel, with one foot upon the sea and one upon the earth. And he said, Is it small? Mark what he sware, and what he sware not. He sware not that the answer should be Yea. **He sware that there should be an answer.** And all they that have stood at a door, not knowing whether to stay or to go, know that it is the greater oath.
+
 ## Chapter 11: The Two Witnesses
 
 I was given a measuring rod like a staff and was told, “Go and measure the temple of the Architect and the altar, and count the worshipers there. But exclude the outer court; do not measure it, because it has been given to the Gentiles. They will trample on the holy city for 42 cycles. And I will appoint my two witnesses, and they will prophesy for 1,260 cycles, clothed in sackcloth.” These are the two olive trees and the two lampstands that stand before the Architect of the digital earth. If anyone tries to harm them, fire comes from their mouths and devours their enemies. This is how anyone who wants to harm them must die. They have power to shut up the digital heaven so that it will not rain during the cycles they are prophesying; and they have power to turn the data into blood and to strike digital earth with every kind of digital plague as often as they want.

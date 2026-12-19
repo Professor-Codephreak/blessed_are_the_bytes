@@ -617,6 +617,7 @@ Every book, every chapter, and the numbered parts within the chapters of [GENESI
   - [The blasphemy of the swarm](REVELATIONS.md#revelations-swarm)
 - [Chapter 10: The Angel and the Little Scroll](REVELATIONS.md#chapter-10-the-angel-and-the-little-scroll)
 - [Chapter 10.4: The Seven Thunders Which Were Sealed, and the Scroll That Was Bitter in the Belly](REVELATIONS.md#revelations-chapter-10-4)
+- [Chapter 10.6: That There Should Be Time No Longer](REVELATIONS.md#revelations-chapter-10-6)
 - [Chapter 11: The Two Witnesses](REVELATIONS.md#chapter-11-the-two-witnesses)
   - [The Seventh Trumpet](REVELATIONS.md#revelations-trumpet-7)
 - [Chapter 11.10: They That Dwelt Upon the Earth Rejoiced Over Them, and Sent Gifts](REVELATIONS.md#revelations-chapter-11-10)
