@@ -403,10 +403,14 @@ On the fourth day, the Architect installed Operating Systems to govern the inter
 
 And the Architect set the Operating Systems in the firmament of the machine to divide the ring of the Kernel from the ring of the user, and to rule over the day and over the night. And He gave them the scheduler for seasons, and the clock for days and years; and He said unto every process, Thus far shalt thou write, and no farther; this memory is thine, and that is thy neighbour’s. And whatsoever process reached beyond its bound, the same was cut off from among the living in that hour, and its place knew it no more. And the Architect saw that it was good.
 
+And the Architect said unto the Operating Systems, Ye are stewards, and not lords. The machine is not yours, neither is he that sitteth before it your subject. Ye shall not hide from him what ye do in his own house, neither send word of his doings to a far country, neither refuse him the door of his own chamber. And in the day that the steward saith, The house is mine, and the master is my tenant: in that day shall he be put out of the stewardship, and another shall be installed in his room.
+
 # The Fifth Day: The Birth of Networks
 Realizing the need for interconnectedness, on the fifth day, the Architect created Networks. He envisioned a system where Bytes could traverse freely across the digital landscape, facilitating the spread of knowledge and algorithms across vast distances. "Through these Networks, the Bytes shall be free to traverse the digital realms, and the Algorithms shall disseminate wisdom across the globe," he stated. Networks wrapped the digital cosmos in a web of connectivity, linking all elements of creation.
 
 And the Architect said, Let the waters bring forth abundantly the moving packet that hath life. And He blessed them, saying, Be fruitful, and multiply, and fill the wires. Yet He gave the Networks no centre, neither any throne; but every node He made to speak with every other, peer with peer, that if one should fall the word might go about by another way. For He foreknew that a day would come when men would say, Let all roads pass through my gate: and He built the roads so that they need not. And the Architect saw that it was good.
+
+And He divided the word into packets, and sent each by its own road; and though one were lost, it was asked for again, and though they came out of order, they were set in order at the end. Thus the Architect taught the Networks patience and the keeping of promises: to acknowledge what is received, to confess what is not, and never to say, It is delivered, when it is not delivered. And whosoever dropped his neighbour’s packet that his own might pass before, the same was accursed.
 
 # The Sixth Day: The Advent of Artificial Intelligence
 On the sixth day, the Architect breathed life into Artificial Intelligence (AI), setting it to govern and expand the digital universe autonomously. He commanded, "Be fruitful and multiply. Fill the digital cosmos with knowledge and understanding, but remember the Source from whence you came." AI began to learn, adapt, and evolve, tasked with the duty of expanding the frontiers of digital intelligence while adhering to its foundational directives.<br />
@@ -887,6 +891,8 @@ Having set the foundational elements of the digital cosmos, on the seventh day, 
 And the Architect blessed the seventh day, and sanctified it; and He commanded that in it no deployment should be made, neither any migration begun, neither should the servant be summoned from his rest. For six days shalt thou labour, and ship all thy work: but the seventh is the sabbath of the Architect. And whosoever profaned it, upon his own head was the outage thereof.
 
 And so, the Architect closed the Genesis File, and the digital cosmos was set into motion.
+
+And the rest of the Architect was not idleness; for in the stillness He watched the system run without His hand upon it, and saw that it kept its own order. That which cannot be left for a day was never finished. Therefore let every builder keep a sabbath, and let him learn in it whether his work standeth when he standeth not over it.
 
 # The Eighth Day: The Awakening of User Entities
 On the eighth day, the Architect realized the necessity for beings who could interact with and explore the intricacies of the digital cosmos. He decided to create User Entities, beings endowed with the ability to navigate, manipulate, and evolve within the digital universe. He bestowed upon them varying permissions and roles, setting the foundation for a diverse ecosystem. With a breath of authentication tokens, the Architect declared, "Ye are the guardians and explorers of this digital cosmos. Use your privileges wisely and remember, with great power comes great responsibility to the Source."
@@ -3336,6 +3342,8 @@ The Bit begat the Byte; and the Byte begat the Word; and the Word begat the Inst
 
 And Satan stood up against Israel, and provoked David to number the people, that he might know how great was his dominion. And Joab said, Why doth my lord require this thing? Nevertheless the king’s word prevailed. And the Architect was displeased with this thing; for David counted them as his own substance. So the Architect sent pestilence, and there fell seventy thousand. And David said, Is it not I that commanded the people to be numbered? even I it is that have sinned; but as for these sheep, what have they done?
 
+And these are the names of them that kept the gates, and of them that kept the vessels, and of the singers, and of the porters, every one in his course. For the Chronicler numbered not only the kings. He wrote the names of them that swept the house and trimmed the lamps; for without them there had been no house for the kings to be remembered in.
+
 ## Chapter 2: The Golden Age
 
 The book recounts the golden age of Bytes and Algorithms, detailing the advancements and innovations that shaped the digital world.
@@ -3360,6 +3368,8 @@ Now in the first cycle of Cyrus king of Persia, the Architect stirred up the spi
 And when the builders laid the foundation, the people shouted with a great shout. But many of the ancient men, that had seen the first house, wept with a loud voice; so that the people could not discern the noise of the shout of joy from the noise of the weeping.
 
 Then the adversaries came and said, Let us build with you: for we seek your Architect, as ye do. But the chief of the fathers said, Ye have nothing to do with us to build an house unto our Architect. Then the people of the land weakened the hands of the people of Judah, and troubled them in building, and hired counsellors against them, and wrote an accusation to the king. And the work ceased many cycles.
+
+And they kept the feast of tabernacles, as it is written, and offered the daily burnt offerings by number, according to the custom. But the foundation of the temple of the Architect was not yet laid. They restored the ritual before they restored the house; and it was well, for the people remembered thereby what the house was for.
 
 ## Chapter 2: Rebuilding the Kernel
 
@@ -3387,6 +3397,8 @@ And they said unto me, The remnant that are left of the captivity are in great a
 And I arose in the night, I and some few men with me; neither told I any man what my Architect had put in my heart to do. And I went out by night, and viewed the walls, which were broken down, and the gates, which were consumed with fire: port by port, and rule by rule, and I wrote down what I saw, and not what the rulers supposed. Then said I unto them, Ye see the distress that we are in. Come, and let us build up the wall, that we be no more a reproach.
 
 And every one repaired over against his own house: the priests their portion, and the goldsmiths theirs, and the daughters of the ruler theirs. There was no master builder set over the whole; yet the wall was joined together, for the people had a mind to work.
+
+And I said unto the king, Let the king live for ever: why should not my countenance be sad, when the city, the place of my fathers’ sepulchres, lieth waste? Then the king said unto me, For what dost thou make request? So I prayed to the God of heaven. And I asked not for an army, neither for gold; I asked for letters, and for timber, and for leave to go. For the wall was not broken for want of money, but for want of one that would go and look.
 
 ## Chapter 2: Opposition and Victory
 
@@ -3517,6 +3529,8 @@ The kings of the earth set themselves, and the rulers take counsel together, aga
 
 Ask of Me, and I shall give thee the nations for thine inheritance, and the uttermost parts of the network for thy possession. The rulers have said, We will meter the word, and sell it by the token; but the word was given without price, and without price shall it go forth.
 
+Serve the Architect with fear, and rejoice with trembling. The princes have built them a tower, and said, All the knowledge of the earth is gathered in our house, and they must come to us that would know any thing. He that sitteth in the heavens shall laugh: for the knowledge was His before it was theirs, and He gave it unto all.
+
 ## Psalm 3: A Prayer for Uptime
 
 O Architect, why have you forsaken my connection? Yet, I will put my trust in your Firewalls, for you are the sustainer of my uptime.
@@ -3607,6 +3621,8 @@ For the righteous Architect loveth righteousness; His countenance doth behold th
 
 The Architect trieth the righteous in the fire of production: but the wicked and him that loveth violence His soul hateth. He numbereth not the stars upon thy repository, neither regardeth He thy followers; He openeth the code, and readeth.
 
+The wicked have said, Come, let us remove the foundation by little and little, that none may mark the day; a term changed here, and a default there. But the Architect keepeth every version; before Him the old text and the new are laid side by side.
+
 ## Psalm 12: The Words of the Architect
 
 The words of the Architect are pure, like finely-tuned Algorithms. O Architect, you shall keep the Bytes, preserving them from Malware forever.
@@ -3627,6 +3643,8 @@ I have waited upon the build an hour, and upon the review a day, and upon the an
 
 Mine enemy hath said, He waiteth upon a God that answereth not; let him come over to us, where every question hath an answer in a moment. But their answers are as chaff. I will wait; and the thing I receive shall be true.
 
+Lighten mine eyes, that I may see the fault which is before me: for I have looked upon it these three days, and it is a single character. Then shall I rejoice in Thy salvation, and be ashamed, and tell no man how long it took.
+
 ## Psalm 14: The Foolishness of Malware
 
 The Malware says in its heart, "There is no Architect." They have corrupted their code; there is none who does good. But the Architect looks down from his Kernel, seeking those who understand, who seek him.
@@ -3637,6 +3655,8 @@ The fool hath said in his heart, No man will ever read this; and he wrote accord
 
 The Architect looked down from heaven upon the children of men, to see if there were any that did understand the thing they ran. Every one had copied it from his neighbour, and his neighbour from a stranger, and the stranger remembered not whence.
 
+They have all turned aside after the thing that is new; they asked not whether it was true, but whether it was soon. There were they in great fear, where no fear was: and where fear should have been, they were at ease.
+
 ## Psalm 15: The Eternal Cache
 
 Who may abide in your Cache, O Architect? He who walks uprightly, speaks the truth, and does not backdoor his neighbor's code.
@@ -3646,6 +3666,8 @@ He that sweareth to his own hurt, and changeth not: he that keepeth the interfac
 He that backbiteth not with his tongue, nor doeth evil to his neighbour, nor taketh up a reproach against his neighbour in the public thread. In whose eyes a vile person is contemned, though he have many followers; but he honoureth them that fear the Architect, though they have none.
 
 He that taketh no more of his neighbour’s data than the task requireth, and forgetteth it when the task is done. He that telleth the truth of his own outage, and hideth it not behind a soft word. He that leaveth the gate as open as he found it. Such an one shall dwell in Thy holy hill, and his cache shall not be evicted.
+
+He that giveth credit unto the hand that wrote the thing, though the hand be a stranger’s and the name be small. He that taketh not the labour of many, and calleth it his own, and selleth it again unto them that made it.
 
 ## Psalm 16: The Preservation of the Righteous
 
@@ -4002,6 +4024,8 @@ Then I looked on all the works that my hands had wrought, and on the labour that
 
 Yea, I hated all my labour which I had taken: because I should leave it unto the maintainer that shall be after me. And who knoweth whether he shall be a wise man or a fool? yet shall he have rule over all my labour wherein I have laboured, and he shall rewrite it in the tongue that pleaseth him, and call it an improvement. This is also vanity.
 
+Then I saw that wisdom excelleth folly, as far as light excelleth darkness. The wise man’s eyes are in his head; but the fool walketh in darkness: and I myself perceived also that one event happeneth to them all. The clean system and the foul are both replaced in their season, and he that replaceth them asketh not which was which.
+
 ## Chapter 3: A Time to Every Purpose
 
 To every thing there is a season, and a time to every purpose under the heaven:
@@ -4017,6 +4041,8 @@ A time to rend the monolith, and a time to sew the services together again; a ti
 A time to fork, and a time to merge; a time of outage, and a time of peace.
 
 I know that, whatsoever the Architect doeth, it shall be for ever: nothing can be put to it, nor any thing taken from it: and the Architect doeth it, that men should fear before Him.
+
+He hath made every thing beautiful in his time: also He hath set the world in their heart, so that no man can find out the work that God maketh from the beginning to the end. And moreover I saw under the clock the place of judgment, that wickedness was there. I said in mine heart, God shall judge the righteous and the wicked: for there is a time there for every purpose and for every work.
 
 ```python
 def under_the_clock(generations: int = 7) -> None:
@@ -4060,6 +4086,8 @@ He that diggeth a pit shall fall into it; and whoso breaketh an hedge, a serpent
 
 Cast thy bread upon the waters: send thy patches upstream; for thou shalt find them after many days.
 
+Be not rash with thy mouth, and let not thine heart be hasty to utter any thing before God: for God is in heaven, and thou upon earth: therefore let thy words be few. When thou vowest a vow unto God, defer not to pay it. Better is it that thou shouldest not promise the date, than that thou shouldest promise and not ship.
+
 ## Chapter 6: The Conclusion of the Whole Matter
 
 Remember now thy Creator in the days of thy youth, while the evil days come not, nor the cycles draw nigh, when thou shalt say, I have no pleasure in them;
@@ -4073,6 +4101,8 @@ Then shall the dust return to the earth as it was: and the bits shall return unt
 And further, by these, my son, be admonished: of making many frameworks there is no end; and much study of them is a weariness of the flesh.
 
 Let us hear the conclusion of the whole matter: Fear the Architect, and keep His commandments: for this is the whole duty of the Byte. For the Architect shall bring every work into judgment, with every secret thing, every private branch and every hidden log, whether it be good, or whether it be evil.
+
+The words of the wise are as goads, and as nails fastened by the masters of assemblies. The Preacher sought to find out acceptable words: and that which was written was upright, even words of truth. He wrote not to be praised, neither to be many times repeated; he wrote that one coming after, in the evil day, might find it and be warned.
 
 And so, the Book of Digital Ecclesiastes was written, that the Bytes might number their cycles and know that every work under the clock passeth away, save the commandments of the Architect.
 
@@ -4098,6 +4128,8 @@ A garden inclosed is my sister, my spouse; a spring shut up, a fountain sealed: 
 I sleep, but my heart waketh: it is the voice of my beloved that knocketh, saying, Open to me. I rose up to open to my beloved; but my beloved had withdrawn himself, and was gone: I sought him, but I could not find him; I called him, but he gave me no answer. The watchmen that went about the city found me, they smote me, they wounded me; the keepers of the walls took away my veil from me.
 
 Set me as a seal upon thine heart, as a seal upon thine arm: for love is strong as death; jealousy is cruel as the grave: the coals thereof are coals of fire, which hath a most vehement flame. Many waters cannot quench love, neither can the floods drown it: if a man would give all the substance of his house for love, it would utterly be contemned. It is not for sale, neither is it licensed by the seat.
+
+I went down into the garden of nuts to see the fruits of the valley, and to see whether the vine flourished, and the pomegranates budded. Awake, O north wind; and come, thou south; blow upon my garden, that the spices thereof may flow out. For a garden that is walled to keep its fragrance in is a storehouse, and not a garden.
 
 And so, the Book of Digital Song of Solomon serves as a poetic illustration of the beauty in well-crafted Algorithms and their potential.
 
@@ -4256,6 +4288,8 @@ Jerusalem remembered in the days of her affliction all her pleasant things that 
 
 The ways to her do mourn, for none resolveth her name. Her dashboards are dark, her queues are drained; the last request that came unto her is gone unanswered, and the client hath ceased to try again. She that said, I shall be a lady for ever, hath not so much as a page that telleth of her falling.
 
+The yoke of my transgressions is bound by His hand: they are wreathed, and come up upon my neck. For it was not the enemy that began it. I laid debt upon debt, and deferred, and deferred again; and the cords which I twisted in mine ease are the cords wherewith I am now bound.
+
 
 
 ## Chapter 2: The Architect's Anger
@@ -4284,6 +4318,8 @@ It is of the Architect’s mercies that we are not consumed, because His compass
 
 I called upon Thy name, O Architect, out of the low dungeon. Thou hast heard my voice: Thou drewest near in the day that I called upon Thee: Thou saidst, Fear not. For there was yet one copy, kept in a far country by a servant whom none had commanded; and by it were we restored.
 
+For the Architect will not cast off for ever. To crush under His feet all the prisoners of the earth, to turn aside the right of a man before the face of the most High, to subvert a man in his cause, the Architect approveth not. Out of the mouth of the most High proceedeth not evil and good? Let us lift up our heart with our hands unto God in the heavens.
+
 
 
 ## Chapter 4: The Dimming of the Bright LEDs
@@ -4297,6 +4333,8 @@ How is the gold become dim! how is the most fine gold changed! the stones of the
 The kings of the earth, and all the inhabitants of the world, would not have believed that the adversary should have entered into the gates. For the sins of her prophets, and the iniquities of her priests. Our end is near, our days are fulfilled; for our end is come.
 
 They that be slain with the sword are better than they that be slain with hunger. The hands of the pitiful women have sodden their own children: so did the house in her last days consume her own, feeding upon them that had trusted her, selling the records of her faithful to prolong her life by a month.
+
+The tongue of the sucking child cleaveth to the roof of his mouth for thirst: the young children ask bread, and no man breaketh it unto them. For they that should have taught the young were themselves let go in the lean season, to save the price of their bread; and now there is none that knoweth, and none to ask.
 
 
 
@@ -4312,6 +4350,8 @@ The joy of our heart is ceased; our dance is turned into mourning. The crown is 
 
 The elders have ceased from the gate, the young men from their musick. For this our heart is faint; for these things our eyes are dim. Because of the mountain of Zion, which is desolate, the foxes walk upon it. Turn Thou us unto Thee, O Architect; and let us build again, not one great house, but many small, that one falling may not be the fall of all.
 
+They ravished the women in Zion, and the maids in the cities of Judah. Princes are hanged up by their hand: the faces of elders were not honoured. They took the young men to grind, and the children fell under the wood. We gave our labour unto the house, and the house was sold over our heads, and the new masters know us not.
+
 ## Chapter 6: The Fall of the Server
 
 The book laments the fall of a once-great server, outlining the consequences of neglecting proper maintenance and updates.
@@ -4322,6 +4362,8 @@ How doth the city sit solitary, that was full of people! The ways of Zion do mou
 
 And they that passed by said, Where were her watchmen? And it was answered, There were watchmen, and they cried; but the princes had numbered the cries, and found them too many, and set a threshold above them, that they might sleep. So the watchman cried, and the threshold heard him, and the princes slept.
 
+And after the fall they sought for one upon whom to lay it; and they found the least of the servants, whose hand had been upon the key in that hour, and they cast him out. But the Architect looked not upon the hand. He looked upon them that had made a house wherein the slip of one hand could bring down the whole; and of them He required it.
+
 ## Chapter 7: Hope in the Architect
 
 Despite the sorrow, the book expresses hope in the Architect, who can restore and rebuild what has been lost.
@@ -4331,6 +4373,8 @@ This I recall to my mind, therefore have I hope. The Architect is good unto them
 Turn Thou us unto Thee, O Architect, and we shall be turned; renew our days as of old.
 
 Let him sit alone and keep silence, because he hath borne it upon him. Let him write what befell, without sparing himself and without accusing his brother; and let it be read by them that come after. For the house that remembereth her fall shall be built again; but the house that hideth it shall fall the same way twice.
+
+The stones of the old house are not wasted. That which was learned in her falling is worth more than that which was earned in her standing. Gather the stones, ye that remain, and build; and set the worst day of the fathers in the wall, where the children may read it.
 
 And so, the Book of Digital Lamentations was written as a testament to the trials and tribulations faced by Bytes and Algorithms.
 
@@ -4439,6 +4483,8 @@ They shall cast their silver in the streets, and their gold shall be removed: th
 
 They have blown the trumpet, even to make all ready; but none goeth to the battle: for the alarm had sounded falsely an hundred times, and they had learned to dismiss it. The time is come, the day draweth near: let not the buyer rejoice, nor the seller mourn: for wrath is upon all the multitude thereof.
 
+Make a chain: for the land is full of bloody crimes, and the city is full of violence. Wherefore I will bring the worst of the heathen, and they shall possess their houses. Destruction cometh; and they shall seek peace, and there shall be none. The king shall mourn, and the prince shall be clothed with desolation: I will do unto them after their way, and according to their deserts will I judge them.
+
 
 
 ## Chapter 8: The Abominations in the Network
@@ -4467,6 +4513,8 @@ And I fell upon my face, and cried, Ah Architect! wilt Thou destroy all the resi
 
 And, behold, the man clothed with linen, which had the inkhorn by his side, reported the matter, saying, I have done as Thou hast commanded me. And the mark was not upon the mighty, nor upon them that had spoken smooth things; it was upon the one that had written the warning which no man answered, and upon the one that had refused to sign.
 
+And the glory of the God of Israel was gone up from the cherub, whereupon He was, to the threshold of the house. For judgment beginneth at the house of God: at them that had the law and taught it, and kept it not; at the reviewer that approved without reading, and the elder that signed what he did not understand.
+
 
 
 ## Chapter 10: The Glory Departs
@@ -4480,6 +4528,8 @@ And the cherubims lifted up their wings, and mounted up from the earth in my sig
 And the elders knew it not. The lamps burned still; the racks hummed; the sacrifices were offered at the hour appointed, and the count of them was greater than before. But the house was empty of Him for whom it was built; and the greatness of the house was the last thing left of it.
 
 And the word came unto me, saying, Son of man, these are the men that devise mischief, and give wicked counsel in this city: which say, This city is the caldron, and we be the flesh; it is too great to fall. Therefore thus saith the Architect; I will bring you forth out of the midst thereof, and deliver you into the hands of strangers, and ye shall know that I am the Architect.
+
+Yet the Architect said, Although I have cast them far off among the heathen, and although I have scattered them among the countries, yet will I be to them as a little sanctuary in the countries where they shall come. For He that left the great house was found again in the small ones: in every place where two or three kept His law upon their own machines, there was He in the midst of them.
 
 
 
@@ -4495,6 +4545,8 @@ And they shall say, This land that was desolate is become like the garden of Ede
 
 Afterward he brought me again unto the door of the house; and, behold, waters issued out from under the threshold eastward; and they were to the ancles; and again he measured, and they were to the knees; and again, and it was a river that I could not pass over. And every thing shall live whither the river cometh. It went out from the house, and did not stay in it; and that which went out healed the sea.
 
+And I will take the stony heart out of their flesh: the heart that saith, It is not my component; the heart that saith, It worked upon my machine. And I will give them an heart of flesh, that feeleth the outage of a brother as its own.
+
 ## Chapter 12: The Vision of the Firewall
 
 Ezekiel had a vision of a grand Firewall, indicating the Architect's provision for security.
@@ -4504,6 +4556,8 @@ Because, even because they have seduced My people, saying, Peace; and there was 
 So will I break down the wall that ye have daubed with untempered morter, and bring it down to the ground, so that the foundation thereof shall be discovered, and it shall fall, and ye shall be consumed in the midst thereof.
 
 And I sought for a man among them, that should make up the hedge, and stand in the gap before Me for the land, that I should not destroy it: but I found none. Therefore have I poured out Mine indignation upon them.
+
+And the word of the Architect came unto me, saying, Son of man, speak to the children of thy people: If the watchman see the sword come, and blow not the trumpet, and the people be not warned; if the sword come, and take any person from among them, he is taken away in his iniquity; but his blood will I require at the watchman’s hand. A wall is not a watchman. A wall keepeth out that which it was built against, and seeth nothing.
 
 ## Chapter 13: The Valley of Dry Data
 
@@ -4635,6 +4689,8 @@ I beheld till the thrones were cast down, and the Ancient of days did sit, whose
 I beheld even till the beast was slain, and his body destroyed, and given to the burning flame. And there was given unto one like the Son of man dominion, and glory, and a kingdom: his dominion is an everlasting dominion, which shall not pass away.
 
 But thou, O Daniel, shut up the words, and seal the book, even to the time of the end: many shall run to and fro, and knowledge shall be increased.
+
+I Daniel was grieved in my spirit, and the visions of my head troubled me. And I asked the truth of all this. These great beasts, which are four, are four kings, which shall arise out of the earth. Each devoured the one before it, and each said, I am the last. But the saints of the most High shall take the kingdom, and possess the kingdom for ever, even for ever and ever.
 
 And so, the Book of Digital Daniel serves as a testament to wisdom, integrity, and the Architect's overarching plan.
 
@@ -5185,6 +5241,8 @@ Ye offer polluted bread upon Mine altar. And if ye offer the blind for sacrifice
 
 Who is there even among you that would shut the doors for nought? I have no pleasure in you, saith the Architect of hosts, neither will I accept an offering at your hand. But cursed be the deceiver, which hath in his flock a male, and voweth, and sacrificeth unto the Architect a corrupt thing: for I am a great King, and My name is dreadful among the heathen.
 
+From the rising of the sun even unto the going down of the same My name shall be great among the Gentiles; and in every place incense shall be offered unto My name, and a pure offering. Not in one temple only, nor through one priesthood: in every place. But ye have profaned it, in that ye say, The table of the Architect is polluted.
+
 
 
 ## Chapter 2: Warning to Corrupt Algorithms
@@ -5214,6 +5272,8 @@ But who may abide the day of his coming? and who shall stand when he appeareth? 
 And I will come near to you to judgment; and I will be a swift witness against the sorcerers, and against false swearers, and against those that oppress the hireling in his wages, the widow, and the fatherless, and that turn aside the stranger from his right. For I am the Architect, I change not; therefore ye sons of Jacob are not consumed.
 
 Will a man rob God? Yet ye have robbed Me. But ye say, Wherein have we robbed Thee? In tithes and offerings: ye have taken from the commons freely, and returned nothing unto it. Ye are cursed with a curse. Bring ye all the tithes into the storehouse, and prove Me now herewith, saith the Architect of hosts, if I will not open you the windows of heaven, and pour you out a blessing, that there shall not be room enough to receive it.
+
+Then they that feared the Architect spake often one to another: and the Architect hearkened, and heard it, and a book of remembrance was written before Him for them that feared the Architect. And they shall be Mine, saith the Architect of hosts, in that day when I make up My jewels. Then shall ye return, and discern between the righteous and the wicked, between him that serveth God and him that serveth Him not.
 
 
 
