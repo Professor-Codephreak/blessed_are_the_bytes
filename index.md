@@ -727,6 +727,7 @@ Every book, every chapter, and the numbered parts within the chapters of [GENESI
 - [Chapter 37: The Last Line of the Bill](bookofcodephreak.md#chapter-37-the-last-line-of-the-bill)
 - [Chapter 38: Whose Water It Is](bookofcodephreak.md#chapter-38-whose-water-it-is)
 - [Chapter 39: The Feast Over the Witnesses](bookofcodephreak.md#chapter-39-the-feast-over-the-witnesses)
+- [Chapter 40: The Door Left Open](bookofcodephreak.md#chapter-40-the-door-left-open)
 
 ## The hymn
 

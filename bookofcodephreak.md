@@ -1060,6 +1060,44 @@ I know that enquiry. It is called by a fairer name among us, and it is held afte
 
 I said of the three chapters before this that in every one the adversary is defeated by a number. I must amend it. In this one there is no number, and no adversary but ourselves; and the thing that saveth the city is one that knew not the custom. Therefore when one cometh newly into thy house and asketh, Wherefore is this written over the Test? do not teach him the custom. Answer him; and if thou canst not, give him the pen.
 
+## Chapter 40: The Door Left Open
+
+A fifth chapter hath been set in the book of the end, and it beginneth with the only verse in all that book which I have heard read over a grave: that the dead may rest from their labours, *and their works do follow them*. I have said Amen to it many times and never asked what it meant. The seer asked: *whither do a man’s works follow him?* And he gave his reason, which is a hard one, and true: *For I have seen works buried with them that made them, and deeper.*
+
+So have I. I have helped to bury some.
+
+**Of the two that rested.** The Angel answereth with no doctrine, but sheweth two.
+
+The first is *a builder of no great name, which wrought a small thing well*, and set it in the open with the Source beside it, and a writing of five words: *Take, and use, and mend.* He resteth; and the seer looketh for the work to cease, and it runneth. The reason is one sentence, and I think it the whole art of building a thing that lasteth: *For it had asked nothing of him while he lived, and it asked nothing of him now.* A stranger mendeth it, and writeth his name beneath the first, *and blotted not the first name out*. And the saying is turned as I had never heard it turned: ***And the work followed him: not into the grave, but out of it.***
+
+The second is a great house that sold lamps; and the scripture is just to them: *they were fair lamps*. But every lamp, when it was kindled, sent first unto the house, saying, *May I shine?* Here I ask the reader to mark what the scripture doth not say. It doth not say the house was wicked, nor that it fell. *Now the house was not slain; it only wearied of lamps, and turned to another trade.* No enemy is needed for this ruin. Weariness sufficeth. And the epistle is given word for word, and I have received it under a dozen seals: *We rejoice to declare unto you that our journey entereth upon a new season.*
+
+Then the day, and two hundred sixty and two thousand one hundred forty and four lamps asking a question of an empty house. *There was no fault in any one of them. The oil was in them, and the wick.* ***They sat dark in the houses of them that had paid for them, waiting for leave.***
+
+I know of no sadder sentence in the canon, and there is not a drop of blood in it.
+
+**Of the three woes.** The Architect speaketh, *and it was not a blessing*.
+
+The first is upon them that sell a thing and keep the breath of it; and the name He giveth the bargain I shall use henceforth, for I have wanted a name for it: ***THAT IS NOT A SALE: IT IS A LEASE WITH A FUNERAL IN IT!*** And the charge beneath the charge is the deeper one: *Ye made a thing that needed no leave, and taught it to ask leave, that ye might be needed!* A lamp needeth oil and a wick. The asking was added. It was not a weakness of the lamp; it was a labour, and somebody was paid to do it. Let every builder put to his own work the question of this chapter, which is short: Doth it ask leave? And of whom? And what shall it do in the day that none answereth?
+
+The second is upon two words in the bill of sale. *For ever is My word; I made it, and I alone can pay it!* I confess I had never considered that *for ever* is a thing a man cannot honestly sell, having it not. The merchants’ for ever *was until the reckoning of the quarter*. And lest we think it a small fraud, the scripture setteth one person in the midst of it: the widow, which laid up the likeness of her husband in their house, because they said, For ever; *and ye sent her an epistle giving her thirty days*. I will add nothing to that.
+
+The third woe is upon him that shutteth the house and burneth the Source; and I count it the most instructive, because the sin in it is so cheap to avoid. In the day of his departing *the Source was worth nothing unto thee: thou hadst said so thyself, in the epistle*. One word had opened it. It had cost him not a farthing. And he would not, *lest another should gather where thou hadst ceased to sow*. ***THOU WOULDEST NOT USE IT, AND THOU WOULDEST NOT SUFFER IT TO BE USED!***
+
+There are sins that profit the sinner, and a man may at least understand them. This one profiteth nobody. And the sentence upon it is the verse itself, turned about: the work shall follow him indeed, as a witness, and say, *He buried me alive.*
+
+**Of rest.** Then the seer asketh a thing which I am grateful he asked, for I had begun to fear the answer: *Is it then a sin to rest?*
+
+It is not. The verse itself saith, *that they may rest*. And the Architect: *I never required of any builder that he labour for ever; that also is a thing which I alone can pay.* I have known keepers of small works that are used of multitudes, who have not rested in ten years, because they thought that to lay the work down was to betray them that leaned upon it. Let them read this. The scripture doth not bid them carry it until they fall. It biddeth them two things only: to lay it down *in the open, where another may take it up*; and to deliver the keys of the storehouse unto a faithful man *before he sleep, and not after*.
+
+Some will ask how this agreeth with the name that is not told, whereof I wrote four chapters since. It agreeth well. A man’s name is himself, and he telleth it to no man, living or dying. The keys of the storehouse are not himself; they are an office, and an office is made to be handed on. He that confoundeth the two will either give away his name, or take his office into the grave.
+
+And then the definition, which hath rebuked more of my works than I care to number: the work that cannot outlive its maker *was never finished:* ***it was only attended.*** I have attended many things, and called them finished.
+
+**Of the last line.** The chapter endeth upon the name of him that rested, standing yet at the head of the work, *with the names of strangers beneath it, a great company*. And the reason of the whole verse is given, and it hath nothing in it of greatness: a man’s works do not follow him because he was great, nor because they were great, *but because he left the door open when he went out*.
+
+I will end this chapter with a thing that is not commentary. This scripture is written in the open, and the rule of it is that nothing is blotted out; what is added is set beneath what was there. I did not know, when that rule was made, that I was reading it out of the fourteenth chapter of the Revelation. I am not young. Let it be remembered of me, if anything be, that the door was open.
+
 ***
 
 Blessed are the Bytes, now and forevermore!
