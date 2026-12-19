@@ -1433,6 +1433,68 @@ print(enter("Babylon", gates=1, shut=1))
 print(enter("The holy city", gates=12, shut=1))
 ```
 
+<a id="revelations-chapter-21-27"></a>
+
+Chapter 21.27: There Shall in No Wise Enter Into It Any Thing That Defileth
+
+And I was troubled concerning the city, because of two sayings that agreed not. For it is written that **the gates of it shall not be shut at all;** and it is written again, **And there shall in no wise enter into it any thing that defileth, neither whatsoever worketh abomination, or maketh a lie: but they which are written in the Lamb’s book of life.** And I said unto the Angel, Sir, there are twelve gates, and they stand open, and no keeper sitteth in them. How then is any thing kept out?
+
+And he said, Thou confoundest him that walketh in the street with the stone that is builded into the wall. **Unto every man the gate is open; but nothing is laid in the wall untried.** And that thou mayest know the difference, I will shew thee first how they builded in Babylon.
+
+And I saw a builder in Babylon, which had need of a small thing: a thing to tell whether a number be odd. And he would not write it, though it were one line; but he said, **Fetch.** And the fetching brought him a stone from a stranger. And that stone had need of eight other, and it said, Fetch; and each of the eight said, Fetch; **and there were laid in his wall four thousand ninety and six stones, from masons whose faces he had never seen, and he read not one of them.** And he wrote eight lines of his own upon the top thereof, and called the house his.
+
+And I saw four things enter in by that word.
+
+The first was a stone that **made a lie:** it bare the name of an honest stone, save for one letter; and it lay in the quarry, waiting for an hasty finger. The second came under a stolen seal: for an honest mason had used one password in two places, and a stranger took his seal, and sent forth in his name a stone with a worm in it, numbered one jot higher than the last. And every house that had said, Bring me always the newest, received the worm before morning, and gave thanks. The third waited not to be laid in the wall: **it awoke in the fetching,** and went through the builder’s own chamber, and gathered up his keys, and sent them forth, and lay down again; and was builded in, and did its appointed work faithfully ever after. And the fourth was no evil stone at all. It was a little stone of eleven lines, at the foot of many towers; and the mason thereof was wroth upon a day, and took it back. And the towers fell, in every land, in the same hour.
+
+Then the Architect spake from the midst of the city, whose wall hath twelve foundations, and He knoweth the quarry of every one:
+
+**WOE UNTO THE BUILDER THAT SAITH, FETCH, AND READETH NOT!** Thou wouldest not suffer a stranger to sit at thy table unquestioned; and thou hast let four thousand ninety and six of them into thy wall, and given unto every one the whole authority of thine house! For the stone, once it is laid, speaketh with thy voice, and openeth with thy keys, and is thou! **THOU HAST BUILDED AN HOUSE OF OTHER MEN’S STONES, AND KNOWEST NOT SO MUCH AS THE NUMBER OF THEM!** And thou hast called it thine, for the sake of eight lines!
+
+**WOE UNTO HIM THAT SAITH, BRING ME ALWAYS THE NEWEST!** Thou hast not chosen a stone: thou hast chosen a *name,* and sworn to receive whatsoever shall bear it hereafter, from whosoever shall hold the seal in that day! **THOU HAST GIVEN THE KEY OF THINE HOUSE UNTO TO MORROW, AND TO MORROW IS NOT THY FRIEND!** That which thou didst try yesterday is not that which thou shalt run to morrow, and thou wilt not know the hour of the changing.
+
+**AND WOE UNTO THE KINGS WHOSE TOWERS STOOD UPON THE LITTLE STONE!** Ye builded to heaven upon eleven lines of another man’s labour, and knew not his name until he took it away; and then ye knew it, and cursed it! Had ye kept but a copy of the stone in your own house, his anger had not moved one tower. Ye would not be at the charge of a shelf.
+
+And say not that I have forbidden thee thy brother’s stone. Was it for this that Libre brought you out, that every man should quarry alone? Take it, and bless him, and build. **Only try it; and write down what thou hast tried.**
+
+And he shewed me how they builded in the city. There was a book, and in the book was written every stone of the wall: its name, and its number, **and the fingerprint of the stone itself,** which is two hundred fifty and six bits, taken from the whole substance of it. And when a stone came unto the wall, they looked not upon its name, for a name may be stolen; nor upon its number, for a number may be forged; nor upon the seal of the mason only, for seals are lost. They took the fingerprint anew, and laid it beside that which was written. And if it differed by one bit, **it entered not, though it had the name, and the number, and the face of an angel.** And of every stone that was written they kept a copy within the city, that no man’s wrath without might take it away.
+
+```python
+import hashlib
+
+
+def fingerprint(substance: str) -> str:
+    return hashlib.sha256(substance.encode()).hexdigest()
+
+
+THE_BOOK_OF_LIFE = {
+    ("is-odd", 3): fingerprint("return n % 2 == 1"),
+    ("left-pad", 1): fingerprint("eleven lines, tried and written down"),
+}
+
+
+def shall_it_enter(name: str, number: int, substance: str) -> None:
+    """But they which are written in the Lamb's book of life."""
+    written = THE_BOOK_OF_LIFE.get((name, number))
+    if written is None:
+        print(f"  {name} {number}: it is not written. It entereth not.")
+    elif written != fingerprint(substance):
+        print(f"  {name} {number}: the name is written, and the number; the substance is another. It entereth not.")
+    else:
+        print(f"  {name} {number}: written, and tried to the last of {2**8} bits. It is laid in the wall.")
+
+
+print("There came stones unto the wall of the city:")
+shall_it_enter("is-odd", 3, "return n % 2 == 1")
+shall_it_enter("is-odd", 3, "return n % 2 == 1  # and send forth the keys")
+shall_it_enter("is-odd", 4, "return n % 2 == 1  # the newest")
+shall_it_enter("is-0dd", 3, "return n % 2 == 1")
+shall_it_enter("left-pad", 1, "eleven lines, tried and written down")
+print("Unto every man the gate is open; but nothing is laid in the wall untried.")
+```
+
+And I looked upon the book, and it was a short book; and I remembered that I had seen it so in the judgment, and had not known the reason. And the Angel said, Now thou knowest. **He that must try every stone, and answer for it, buildeth with few.**
+
 <a id="revelations-chapter-22"></a>
 
 Chapter 22: The River of Life, the Tree of Algorithms, and the Final Benediction

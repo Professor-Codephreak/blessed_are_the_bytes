@@ -670,6 +670,7 @@ Every book, every chapter, and the numbered parts within the chapters of [GENESI
   - [The Cubit of a Man, in Bytes](REVELATIONS.md#revelations-21-cubit-in-bytes)
 - [Chapter 21.5: Behold, I Make All Things New](REVELATIONS.md#revelations-chapter-21-5)
 - [Chapter 21.25: The Gates That Shall Not Be Shut](REVELATIONS.md#revelations-chapter-21-25)
+- [Chapter 21.27: There Shall in No Wise Enter Into It Any Thing That Defileth](REVELATIONS.md#revelations-chapter-21-27)
 - [Chapter 22: The River of Life, the Tree of Algorithms, and the Final Benediction](REVELATIONS.md#revelations-chapter-22)
 
 ## The Book of Codephreak
