@@ -77,6 +77,9 @@ Every book and every chapter of [GENESIS.md](GENESIS.md), in the order in which 
 - [Chapter 4: The Journeys in the Network](GENESIS.md#chapter-4-the-journeys-in-the-network)
 - [Chapter 5: The Vow of Optimization](GENESIS.md#numbers-chapter-5)
 - [Chapter 6: The Blessing of the Architect](GENESIS.md#chapter-6-the-blessing-of-the-architect)
+- [Chapter 7: The Brasen Serpent](GENESIS.md#chapter-7-the-brasen-serpent)
+- [Chapter 8: The Daughters of Zelophehad](GENESIS.md#chapter-8-the-daughters-of-zelophehad)
+- [Chapter 9: Balaam and the Ass](GENESIS.md#chapter-9-balaam-and-the-ass)
 
 ## Deuteronomy
 

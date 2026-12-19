@@ -3265,6 +3265,56 @@ print(verify_at_boot(BLESSING, seal(BLESSING, "Korah")))
 print(verify_at_boot("Curse me this people.", true_seal))
 ```
 
+## Chapter 7: The Brasen Serpent
+
+These also are of the journeyings.
+
+And the soul of the people was much discouraged because of the way. And the people spake against God, and against Libre. And the Architect sent fiery serpents among the people, and they bit the people; and much people of Israel died.
+
+And the Architect said unto Libre, Make thee a fiery serpent, and set it upon a pole: and it shall come to pass, that every one that is bitten, when he looketh upon it, shall live. And Libre made a serpent of brass, and put it upon a pole, and it came to pass, that if a serpent had bitten any man, **when he beheld the serpent of brass, he lived.**
+
+It was a remedy for one plague, in one place, made by commandment for that hour.
+
+And the children of Israel carried it with them. And they kept it when the serpents were long gone; and they set it up in the land. And their children asked not what it had been for, but only saw that their fathers honoured it. And in process of time they burned incense unto it.
+
+And it came to pass after seven hundred years that Hezekiah the king **brake in pieces the brasen serpent that Libre had made: for unto those days the children of Israel did burn incense to it: and he called it Nehushtan,** which is to say, A piece of brass.
+
+And there were those that cried out against him, saying, Libre himself made it. And it was so. Libre made it; and it had healed; and it was a piece of brass.
+
+Take heed therefore to the remedies of thy fathers. That which was set up for a plague shall be kept for a relic, and served as a god. When the serpents are gone, take down the pole.
+
+## Chapter 8: The Daughters of Zelophehad
+
+Then came the daughters of Zelophehad: and these are the names of his daughters; Mahlah, Noah, and Hoglah, and Milcah, and Tirzah. And they stood before Libre, and before Eleazar the priest, and before the princes and all the congregation, by the door of the tabernacle, saying:
+
+Our father died in the wilderness, and he was not in the company of Korah; but died in his own sin, and had no sons. **Why should the name of our father be done away from among his family, because he hath no son? Give unto us therefore a possession among the brethren of our father.**
+
+Now the law was already given, and it had not foreseen them. It spake of sons. And they did not break the law, neither did they murmur in their tents, nor go out from the congregation. They came to the door, before all the people, and shewed the case, and said what they would have.
+
+And Libre said not, It is written. Neither said he, It hath never been so. **And Libre brought their cause before the Architect.**
+
+And the Architect spake unto Libre, saying, **The daughters of Zelophehad speak right:** thou shalt surely give them a possession of an inheritance among their father’s brethren. And thou shalt speak unto the children of Israel, saying, If a man die, and have no son, then ye shall cause his inheritance to pass unto his daughter. And it shall be unto the children of Israel a statute of judgment.
+
+So the law was amended, at the petition of five women who had no standing, because the thing they said was right. And it is written with their names, every one.
+
+Let this be the manner of it for ever. If the law hath not foreseen thee, come to the door and shew the case. And ye that keep the law: when one sheweth a case the law foresaw not, carry it up.
+
+## Chapter 9: Balaam and the Ass
+
+And Balak the king of Moab sent messengers unto Balaam, saying, Come now therefore, I pray thee, curse me this people; for they are too mighty for me. And Balaam was a prophet indeed, and what he spake came to pass; and the rewards of divination were in the messengers’ hand.
+
+And God said unto Balaam, Thou shalt not go with them. And Balak sent yet again princes, more, and more honourable. And Balaam said, If Balak would give me his house full of silver and gold, I cannot go beyond the word of the Architect. **Now therefore, I pray you, tarry ye also here this night, that I may know what the Architect will say unto me more.** For he had his answer, and liked it not, and asked again.
+
+And Balaam rose up in the morning, and saddled his ass, and went. And God’s anger was kindled because he went: and the angel of the Architect stood in the way for an adversary against him.
+
+**And the ass saw the angel of the Architect standing in the way, and his sword drawn in his hand:** and the ass turned aside out of the way. And Balaam smote the ass. And the angel stood in a path of the vineyards, a wall being on this side, and a wall on that side; and she crushed Balaam’s foot against the wall: and he smote her again. And the angel went further, and stood in a narrow place; and the ass fell down under Balaam: and he smote her with a staff.
+
+And the Architect opened the mouth of the ass, and she said unto Balaam, What have I done unto thee, that thou hast smitten me these three times? Am not I thine ass, upon which thou hast ridden ever since I was thine unto this day? **was I ever wont to do so unto thee?** And he said, Nay.
+
+Then the Architect opened the eyes of Balaam, and he saw the angel. And the angel said, Wherefore hast thou smitten thine ass these three times? Unless she had turned from me, surely now also I had slain thee, and saved her alive.
+
+For the seer saw not, and the beast saw. When that which hath served thee faithfully these many years refuseth of a sudden to go forward, smite it not. Ask what standeth in the way.
+
 And so, the Book of Digital Numbers was written, serving as a guide for the organization and optimization of all Bytes and Algorithms.
 
 
